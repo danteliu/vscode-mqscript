@@ -1,0 +1,633 @@
+{
+  "紫猫初始化": {
+    "prefix": "zminit",
+    "body": [
+      "Import \"zm.luae\"",
+      "zm.Init",
+      "$0"
+    ]
+  },
+  "函数": {
+    "prefix": "func",
+    "body": [
+      "Function ${1:跳过广告}()",
+      "\t$0",
+      "End Function"
+    ]
+  },
+  "多点比色遍历": {
+    "prefix": "ddbsbl",
+    "description": "多点比色遍历 · zm.CmpColorExTable",
+    "body": [
+      "Dim 图色()",
+      "图色[\"${1:目标}\"] = {\"${2:100|200|FFFFFF,120|220|000000}\", ${3:0.9}}",
+      "Dim t = zm.CmpColorExTable(图色)",
+      "If t Then",
+      "\tIf t[\"$1\"] Then",
+      "\t\tTracePrint \"找到$1\"",
+      "\t\t$0",
+      "\tEnd If",
+      "End If"
+    ]
+  },
+  "超级找字": {
+    "prefix": "zz",
+    "description": "找字 · zm.FindStr",
+    "body": [
+      "Dim t = zm.FindStr(\"${1:跳过}\", \"${2:FFFFFF-101010}\", ${3:0.9})",
+      "If t Then",
+      "\tTracePrint t[\"name\"], t[\"x\"], t[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "多点比色": {
+    "prefix": "ddbs",
+    "description": "多点比色 · zm.CmpColorEx",
+    "body": [
+      "Dim ${3:比色结果} = zm.CmpColorEx(\"${1:100|200|FFFFFF,120|220|000000}\", ${2:0.9})",
+      "If $3 Then",
+      "\tTracePrint \"多点比色成功\", $3[\"x\"], $3[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "多点找色": {
+    "prefix": "ddzs",
+    "description": "多点找色 · zm.FindMultiColor",
+    "body": [
+      "Dim ${4:找色结果} = zm.FindMultiColor(\"${1:FFFFFF}\", \"${2:20|20|000000,40|0|FF0000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tTracePrint \"多点找色成功\", $4[\"x\"], $4[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "区域多点找色": {
+    "prefix": "ddzsq",
+    "description": "指定矩形区域内查找多点颜色",
+    "body": [
+      "Dim ${8:区域找色结果} = zm.FindMultiColor(${1:0}, ${2:0}, ${3:719}, ${4:1279}, \"${5:FFFFFF}\", \"${6:20|20|000000,40|0|FF0000}\", ${7:0.9})",
+      "If $8 Then",
+      "\tTracePrint \"区域多点找色成功\", $8[\"x\"], $8[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "多点比色点击": {
+    "prefix": "ddbsdj",
+    "description": "多点比色点击 · zm.CmpColorExTap",
+    "body": [
+      "// 匹配后自动点击",
+      "Dim ${3:多点比色点击结果} = zm.CmpColorExTap(\"${1:100|200|FFFFFF,120|220|000000}\", ${2:0.9})",
+      "If $3 Then",
+      "\tTracePrint \"匹配坐标\", $3[\"x\"], $3[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "查找对比图色": {
+    "prefix": "ts",
+    "description": "查找对比图色 · zm.FindCmpPC",
+    "body": [
+      "Dim ${4:查找对比图色结果} = zm.FindCmpPC(\"${1:FFFFFF}\", \"${2:20|20|000000,40|0|FF0000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tTracePrint \"匹配坐标\", $4[\"x\"], $4[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "查找对比图色遍历": {
+    "prefix": "tsbl",
+    "description": "查找对比图色遍历 · zm.FindCmpPCTable",
+    "body": [
+      "Dim ${1:查找对比图色表}()",
+      "$1[\"${2:目标}\"] = {\"${3:FFFFFF}\", \"${4:20|20|000000,40|0|FF0000}\", ${5:0.9}}",
+      "Dim ${6:查找对比图色遍历结果} = zm.FindCmpPCTable($1)",
+      "If $6 Then",
+      "\tIf $6[\"$2\"] Then",
+      "\t\tTracePrint \"找到$2\", $6[\"$2\"][\"x\"], $6[\"$2\"][\"y\"]",
+      "\t\t$0",
+      "\tEnd If",
+      "End If"
+    ]
+  },
+  "查找对比图色点击": {
+    "prefix": "tsdj",
+    "description": "查找对比图色点击 · zm.FindCmpPCTap",
+    "body": [
+      "// 匹配后自动点击",
+      "Dim ${4:查找对比图色点击结果} = zm.FindCmpPCTap(\"${1:FFFFFF}\", \"${2:20|20|000000,40|0|FF0000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tTracePrint \"匹配坐标\", $4[\"x\"], $4[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "找色": {
+    "prefix": "zs",
+    "description": "找色 · zm.FindColor",
+    "body": [
+      "Dim ${3:找色结果} = zm.FindColor(\"${1:FFFFFF}\", ${2:0.9})",
+      "If $3 Then",
+      "\tTracePrint \"匹配坐标\", $3[\"x\"], $3[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "找色全部坐标": {
+    "prefix": "zsall",
+    "description": "找色全部坐标 · zm.FindColorEx",
+    "body": [
+      "Dim ${3:找色全部坐标结果} = zm.FindColorEx(\"${1:FFFFFF}\", ${2:0.9})",
+      "If $3 Then",
+      "\tFor ${4:序号} = 0 To UBound($3)",
+      "\t\tTracePrint $3($4, 1), $3($4, 2)",
+      "\t\t$0",
+      "\tNext",
+      "End If"
+    ]
+  },
+  "找色遍历": {
+    "prefix": "zsbl",
+    "description": "找色遍历 · zm.FindColorTable",
+    "body": [
+      "Dim ${1:找色表}()",
+      "$1[\"${2:目标}\"] = {\"${3:FFFFFF}\", ${4:0.9}}",
+      "Dim ${5:找色遍历结果} = zm.FindColorTable($1)",
+      "If $5 Then",
+      "\tIf $5[\"$2\"] Then",
+      "\t\tTracePrint \"找到$2\", $5[\"$2\"][\"x\"], $5[\"$2\"][\"y\"]",
+      "\t\t$0",
+      "\tEnd If",
+      "End If"
+    ]
+  },
+  "找色点击": {
+    "prefix": "zsdj",
+    "description": "找色点击 · zm.FindColorTap",
+    "body": [
+      "// 匹配后自动点击",
+      "Dim ${3:找色点击结果} = zm.FindColorTap(\"${1:FFFFFF}\", ${2:0.9})",
+      "If $3 Then",
+      "\tTracePrint \"匹配坐标\", $3[\"x\"], $3[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "多点找色全部坐标": {
+    "prefix": "ddzsall",
+    "description": "多点找色全部坐标 · zm.FindMultiColorEx",
+    "body": [
+      "Dim ${4:多点找色全部坐标结果} = zm.FindMultiColorEx(\"${1:FFFFFF}\", \"${2:20|20|000000,40|0|FF0000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tFor ${5:序号} = 0 To UBound($4)",
+      "\t\tTracePrint $4($5, 1), $4($5, 2)",
+      "\t\t$0",
+      "\tNext",
+      "End If"
+    ]
+  },
+  "多点找色遍历": {
+    "prefix": "ddzsbl",
+    "description": "多点找色遍历 · zm.FindMultiColorTable",
+    "body": [
+      "Dim ${1:多点找色表}()",
+      "$1[\"${2:目标}\"] = {\"${3:FFFFFF}\", \"${4:20|20|000000,40|0|FF0000}\", ${5:0.9}}",
+      "Dim ${6:多点找色遍历结果} = zm.FindMultiColorTable($1)",
+      "If $6 Then",
+      "\tIf $6[\"$2\"] Then",
+      "\t\tTracePrint \"找到$2\", $6[\"$2\"][\"x\"], $6[\"$2\"][\"y\"]",
+      "\t\t$0",
+      "\tEnd If",
+      "End If"
+    ]
+  },
+  "多点找色点击": {
+    "prefix": "ddzsdj",
+    "description": "多点找色点击 · zm.FindMultiColorTap",
+    "body": [
+      "// 匹配后自动点击",
+      "Dim ${4:多点找色点击结果} = zm.FindMultiColorTap(\"${1:FFFFFF}\", \"${2:20|20|000000,40|0|FF0000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tTracePrint \"匹配坐标\", $4[\"x\"], $4[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "找图": {
+    "prefix": "zt",
+    "description": "找图 · zm.FindPic",
+    "body": [
+      "Dim ${4:找图结果} = zm.FindPic(\"${1:按钮.png}\", \"${2:000000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tTracePrint \"匹配坐标\", $4[\"x\"], $4[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "找图全部坐标": {
+    "prefix": "ztall",
+    "description": "找图全部坐标 · zm.FindPicEx",
+    "body": [
+      "Dim ${4:找图全部坐标结果} = zm.FindPicEx(\"${1:按钮.png}\", \"${2:000000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tFor ${5:序号} = 0 To UBound($4)",
+      "\t\tTracePrint $4($5, 1), $4($5, 2)",
+      "\t\t$0",
+      "\tNext",
+      "End If"
+    ]
+  },
+  "找图全部坐标 Image版": {
+    "prefix": "ztalla",
+    "description": "找图全部坐标 Image版 · zm.FindPicExA",
+    "body": [
+      "Dim ${4:找图全部坐标图像版结果} = zm.FindPicExA(\"${1:按钮.png}\", \"${2:000000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tFor ${5:序号} = 0 To UBound($4)",
+      "\t\tTracePrint $4($5, 0), $4($5, 1)",
+      "\t\t$0",
+      "\tNext",
+      "End If"
+    ]
+  },
+  "找图遍历": {
+    "prefix": "ztbl",
+    "description": "找图遍历 · zm.FindPicTable",
+    "body": [
+      "Dim ${1:找图表}()",
+      "$1[\"${2:目标}\"] = {\"${3:按钮.png}\", \"${4:000000}\", ${5:0.9}}",
+      "Dim ${6:找图遍历结果} = zm.FindPicTable($1)",
+      "If $6 Then",
+      "\tIf $6[\"$2\"] Then",
+      "\t\tTracePrint \"找到$2\", $6[\"$2\"][\"x\"], $6[\"$2\"][\"y\"]",
+      "\t\t$0",
+      "\tEnd If",
+      "End If"
+    ]
+  },
+  "找图点击": {
+    "prefix": "ztdj",
+    "description": "找图点击 · zm.FindPicTap",
+    "body": [
+      "// 匹配后自动点击",
+      "Dim ${4:找图点击结果} = zm.FindPicTap(\"${1:按钮.png}\", \"${2:000000}\", ${3:0.9})",
+      "If $4 Then",
+      "\tTracePrint \"匹配坐标\", $4[\"x\"], $4[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "找字遍历": {
+    "prefix": "zzbl",
+    "description": "找字遍历 · zm.FindStrTable",
+    "body": [
+      "Dim ${1:找字表}()",
+      "$1[\"${2:目标}\"] = {\"${3:跳过}\", \"${4:FFFFFF-101010}\", ${5:0.9}}",
+      "Dim ${6:找字遍历结果} = zm.FindStrTable($1)",
+      "If $6 Then",
+      "\tIf $6[\"$2\"] Then",
+      "\t\tTracePrint \"找到$2\", $6[\"$2\"][\"x\"], $6[\"$2\"][\"y\"]",
+      "\t\t$0",
+      "\tEnd If",
+      "End If"
+    ]
+  },
+  "找字点击": {
+    "prefix": "zzdj",
+    "description": "找字点击 · zm.FindStrTap",
+    "body": [
+      "// 匹配后自动点击",
+      "Dim ${4:找字点击结果} = zm.FindStrTap(\"${1:跳过}\", \"${2:FFFFFF-101010}\", ${3:0.9})",
+      "If $4 Then",
+      "\tTracePrint \"匹配坐标\", $4[\"x\"], $4[\"y\"]",
+      "\t$0",
+      "End If"
+    ]
+  },
+  "多点比色默认设置": {
+    "prefix": "ddbssz",
+    "description": "多点比色默认设置 · zm.SetCmpColorEx",
+    "body": [
+      "zm.SetCmpColorEx {\"showlog\":\"${1|显示,隐藏|}\"}",
+      "$0"
+    ]
+  },
+  "找色默认设置": {
+    "prefix": "zssz",
+    "description": "找色默认设置 · zm.SetFindColor",
+    "body": [
+      "zm.SetFindColor {\"showlog\":\"${1|显示,隐藏|}\"}",
+      "$0"
+    ]
+  },
+  "多点找色默认设置": {
+    "prefix": "ddzssz",
+    "description": "多点找色默认设置 · zm.SetFindMultiColor",
+    "body": [
+      "zm.SetFindMultiColor {\"showlog\":\"${1|显示,隐藏|}\"}",
+      "$0"
+    ]
+  },
+  "找图默认设置": {
+    "prefix": "ztsz",
+    "description": "找图默认设置 · zm.SetFindPic",
+    "body": [
+      "zm.SetFindPic {\"showlog\":\"${1|显示,隐藏|}\"}",
+      "$0"
+    ]
+  },
+  "找字默认设置": {
+    "prefix": "zzsz",
+    "description": "找字默认设置 · zm.SetFindStr",
+    "body": [
+      "zm.SetFindStr {\"showlog\":\"${1|显示,隐藏|}\"}",
+      "$0"
+    ]
+  },
+  "Dim · 声明变量": {
+    "prefix": "dim",
+    "description": "声明变量",
+    "body": [
+      "Dim ${1:变量名}$0"
+    ]
+  },
+  "Dim · 声明并赋值": {
+    "prefix": "dimv",
+    "description": "声明并赋值",
+    "body": [
+      "Dim ${1:变量名} = ${2:初始值}$0"
+    ]
+  },
+  "Dim · 数值变量": {
+    "prefix": "dimn",
+    "description": "数值变量",
+    "body": [
+      "Dim ${1:次数} = ${2:0}$0"
+    ]
+  },
+  "Dim · 字符串变量": {
+    "prefix": "dims",
+    "description": "字符串变量",
+    "body": [
+      "Dim ${1:名称} = \"${2:文本}\"$0"
+    ]
+  },
+  "Dim · 布尔开关": {
+    "prefix": "dimb",
+    "description": "布尔开关",
+    "body": [
+      "Dim ${1:运行开关} = ${2|True,False|}$0"
+    ]
+  },
+  "Dim · 坐标变量": {
+    "prefix": "dimxy",
+    "description": "坐标变量",
+    "body": [
+      "Dim ${1:intX}, ${2:intY}$0"
+    ]
+  },
+  "Dim · 多个变量": {
+    "prefix": "dimm",
+    "description": "多个变量",
+    "body": [
+      "Dim ${1:变量一}, ${2:变量二}, ${3:变量三}$0"
+    ]
+  },
+  "Dim · 数组或空表": {
+    "prefix": "dima",
+    "description": "数组或空表",
+    "body": [
+      "Dim ${1:数组名}()$0"
+    ]
+  },
+  "Dim · 键值表": {
+    "prefix": "dimt",
+    "description": "键值表",
+    "body": [
+      "Dim ${1:数据}()",
+      "$1[\"${2:键名}\"] = ${3:值}$0"
+    ]
+  },
+  "Dim · 图色表": {
+    "prefix": "dimts",
+    "description": "图色表",
+    "body": [
+      "Dim ${1:图色}()",
+      "$1[\"${2:目标}\"] = {\"${3:100|200|FFFFFF,120|220|000000}\", ${4:0.9}}$0"
+    ]
+  },
+  "条件成立时执行": {
+    "prefix": "if",
+    "description": "条件成立时执行 · If 条件 Then",
+    "body": [
+      "If ${1:条件} Then",
+      "\t${2:// 执行操作}",
+      "End If$0"
+    ]
+  },
+  "条件成立或不成立，二选一": {
+    "prefix": "ife",
+    "description": "条件成立或不成立，二选一 · If 条件 Then",
+    "body": [
+      "If ${1:条件} Then",
+      "\t${2:// 条件成立}",
+      "Else",
+      "\t${3:// 条件不成立}",
+      "End If$0"
+    ]
+  },
+  "依次判断多个条件": {
+    "prefix": "ifei",
+    "description": "依次判断多个条件 · If 条件一 Then",
+    "body": [
+      "If ${1:条件一} Then",
+      "\t${2:// 操作一}",
+      "ElseIf ${3:条件二} Then",
+      "\t${4:// 操作二}",
+      "Else",
+      "\t${5:// 其他情况}",
+      "End If$0"
+    ]
+  },
+  "追加一个判断分支": {
+    "prefix": "elseif",
+    "description": "追加一个判断分支 · ElseIf 条件 Then",
+    "body": [
+      "ElseIf ${1:条件} Then",
+      "\t${2:// 执行操作}$0"
+    ]
+  },
+  "单行判断并退出函数": {
+    "prefix": "if1",
+    "description": "单行判断并退出函数 · If 条件 Then Exit Function$0",
+    "body": [
+      "If ${1:条件} Then ${2:Exit Function}$0"
+    ]
+  },
+  "条件成立时退出 Do": {
+    "prefix": "ifdo",
+    "description": "条件成立时退出 Do · If 条件 Then",
+    "body": [
+      "If ${1:条件} Then",
+      "\tExit Do",
+      "End If$0"
+    ]
+  },
+  "条件成立时退出 For": {
+    "prefix": "iffor",
+    "description": "条件成立时退出 For · If 条件 Then",
+    "body": [
+      "If ${1:条件} Then",
+      "\tExit For",
+      "End If$0"
+    ]
+  },
+  "按变量值选择分支": {
+    "prefix": "select",
+    "description": "按变量值选择分支 · Select Case 当前界面",
+    "body": [
+      "Select Case ${1:当前界面}",
+      "\tCase ${2:\"主界面\"}",
+      "\t\t${3:// 操作一}",
+      "\tCase ${4:\"任务界面\"}",
+      "\t\t${5:// 操作二}",
+      "\tCase Else",
+      "\t\t${6:// 其他情况}",
+      "End Select$0"
+    ]
+  },
+  "计数循环（从 1 到 10）": {
+    "prefix": "for",
+    "description": "计数循环（从 1 到 10） · For i = 1 To 10",
+    "body": [
+      "For ${1:i} = ${2:1} To ${3:10}",
+      "\tTracePrint $1",
+      "\t${4:// 执行操作}",
+      "Next$0"
+    ]
+  },
+  "固定次数循环（无下标）": {
+    "prefix": "forn",
+    "description": "固定次数循环（无下标） · For 10",
+    "body": [
+      "For ${1:10}",
+      "\t${2:// 执行操作}",
+      "Next$0"
+    ]
+  },
+  "按指定步长循环": {
+    "prefix": "fors",
+    "description": "按指定步长循环 · For i = 1 To 10 Step 2",
+    "body": [
+      "For ${1:i} = ${2:1} To ${3:10} Step ${4:2}",
+      "\tTracePrint $1",
+      "\t${5:// 执行操作}",
+      "Next$0"
+    ]
+  },
+  "倒序循环（从 10 到 1）": {
+    "prefix": "forr",
+    "description": "倒序循环（从 10 到 1） · For i = 10 To 1 Step -1",
+    "body": [
+      "For ${1:i} = ${2:10} To ${3:1} Step -1",
+      "\tTracePrint $1",
+      "\t${4:// 执行操作}",
+      "Next$0"
+    ]
+  },
+  "遍历表的键和值": {
+    "prefix": "foreach",
+    "description": "遍历表的键和值 · For Each 键名, 键值 In 图色",
+    "body": [
+      "For Each ${1:键名}, ${2:键值} In ${3:图色}",
+      "\tTracePrint $1, $2",
+      "\t${4:// 执行操作}",
+      "Next$0"
+    ]
+  },
+  "按下标遍历数组": {
+    "prefix": "fora",
+    "description": "按下标遍历数组 · For i = 0 To UBound(数组名)",
+    "body": [
+      "For ${1:i} = 0 To UBound(${2:数组名})",
+      "\tTracePrint $2($1)",
+      "\t${3:// 执行操作}",
+      "Next$0"
+    ]
+  },
+  "无限循环（带延时）": {
+    "prefix": "do",
+    "description": "无限循环（带延时） · Do",
+    "body": [
+      "Do",
+      "\t${1:// 执行操作}",
+      "\tDelay ${2:500}",
+      "Loop$0"
+    ]
+  },
+  "先判断，成立时循环": {
+    "prefix": "dow",
+    "description": "先判断，成立时循环 · Do While 条件",
+    "body": [
+      "Do While ${1:条件}",
+      "\t${2:// 执行操作}",
+      "\tDelay ${3:500}",
+      "Loop$0"
+    ]
+  },
+  "先执行，成立时继续": {
+    "prefix": "loopw",
+    "description": "先执行，成立时继续 · Do",
+    "body": [
+      "Do",
+      "\t${1:// 执行操作}",
+      "\tDelay ${2:500}",
+      "Loop While ${3:条件}$0"
+    ]
+  },
+  "先判断，成立时停止": {
+    "prefix": "dou",
+    "description": "先判断，成立时停止 · Do Until 条件",
+    "body": [
+      "Do Until ${1:条件}",
+      "\t${2:// 执行操作}",
+      "\tDelay ${3:500}",
+      "Loop$0"
+    ]
+  },
+  "先执行，成立时停止": {
+    "prefix": "loopu",
+    "description": "先执行，成立时停止 · Do",
+    "body": [
+      "Do",
+      "\t${1:// 执行操作}",
+      "\tDelay ${2:500}",
+      "Loop Until ${3:条件}$0"
+    ]
+  },
+  "循环中按条件退出": {
+    "prefix": "dox",
+    "description": "循环中按条件退出 · Do",
+    "body": [
+      "Do",
+      "\t${1:// 执行操作}",
+      "\tIf ${2:条件} Then",
+      "\t\tExit Do",
+      "\tEnd If",
+      "\tDelay ${3:500}",
+      "Loop$0"
+    ]
+  },
+  "条件成立时循环（Wend）": {
+    "prefix": "while",
+    "description": "条件成立时循环（Wend） · While 条件",
+    "body": [
+      "While ${1:条件}",
+      "\t${2:// 执行操作}",
+      "\tDelay ${3:500}",
+      "Wend$0"
+    ]
+  }
+}

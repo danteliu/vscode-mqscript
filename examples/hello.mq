@@ -1,0 +1,5 @@
+Function 问候(名字)
+    TracePrint "你好，" & 名字
+End Function
+
+Call 问候("MQScript")

@@ -1,0 +1,6069 @@
+{
+  "Abs": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Array": {
+    "parens": true,
+    "args": [
+      [
+        "元素1",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "Asc": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Atn": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "CatchTouchPoint": {
+    "parens": true,
+    "args": [
+      [
+        "次数",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "CBool": {
+    "parens": true,
+    "args": [
+      [
+        "表达式",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "CDbl": {
+    "parens": true,
+    "args": [
+      [
+        "表达式",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "Chr": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "CInt": {
+    "parens": true,
+    "args": [
+      [
+        "表达式",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "Cjson.Decode": {
+    "parens": true,
+    "args": [
+      [
+        "json文本",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Cjson.Encode": {
+    "parens": true,
+    "args": [
+      [
+        "table数据",
+        "表",
+        false
+      ]
+    ]
+  },
+  "ClearKeyChain": {
+    "parens": false,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "CLng": {
+    "parens": true,
+    "args": [
+      [
+        "表达式",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "Clone": {
+    "parens": true,
+    "args": [
+      [
+        "旧数组",
+        "数组",
+        false
+      ]
+    ]
+  },
+  "CmpColor": {
+    "parens": true,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "CmpColorEx": {
+    "parens": true,
+    "args": [
+      [
+        "对比颜色组",
+        "字符串",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "ColorDiff": {
+    "parens": true,
+    "args": [
+      [
+        "颜色1",
+        "字符串 或 数值型",
+        false
+      ],
+      [
+        "颜色2",
+        "字符串 或 数值型",
+        false
+      ]
+    ]
+  },
+  "ColorToRGB": {
+    "parens": false,
+    "args": [
+      [
+        "颜色",
+        "字符串 或 数值型",
+        false
+      ],
+      [
+        "R",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "G",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "B",
+        "数值型变参指针",
+        false
+      ]
+    ]
+  },
+  "Contacts.Add": {
+    "parens": true,
+    "args": [
+      [
+        "姓",
+        "字符串",
+        false
+      ],
+      [
+        "名",
+        "字符串",
+        false
+      ],
+      [
+        "电话号码",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Contacts.Clear": {
+    "parens": true,
+    "args": []
+  },
+  "Contacts.Delete": {
+    "parens": true,
+    "args": [
+      [
+        "电话号码",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Cos": {
+    "parens": true,
+    "args": [
+      [
+        "弧度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "CSng": {
+    "parens": true,
+    "args": [
+      [
+        "表达式",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "CStr": {
+    "parens": true,
+    "args": [
+      [
+        "表达式",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "Date": {
+    "parens": true,
+    "args": []
+  },
+  "DateTime.Day": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.Format": {
+    "parens": true,
+    "args": [
+      [
+        "格式",
+        "字符串",
+        true
+      ],
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.Hour": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.Minute": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.Month": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.Second": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.WeekDay": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.Year": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "DateTime.YearDay": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "Delay": {
+    "parens": false,
+    "args": [
+      [
+        "时长",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Device.GetAppType": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetBacklightLevel": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetDPI": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetIccid": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetImsi": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetIP": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetModel": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetName": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetOSType": {
+    "parens": true,
+    "args": []
+  },
+  "Device.GetVPNStatus": {
+    "parens": true,
+    "args": []
+  },
+  "Device.IsLock": {
+    "parens": true,
+    "args": []
+  },
+  "Device.Lock": {
+    "parens": true,
+    "args": []
+  },
+  "Device.PowerOff": {
+    "parens": true,
+    "args": []
+  },
+  "Device.Reboot": {
+    "parens": true,
+    "args": []
+  },
+  "Device.SetAirplaneMode": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.SetAssistiveTouchEnable": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.SetAutoLockTime": {
+    "parens": true,
+    "args": [
+      [
+        "时间",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Device.SetBacklightLevel": {
+    "parens": true,
+    "args": [
+      [
+        "亮度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Device.SetBTEnable": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.SetCellularDataEnable": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.SetReduceMotionEnable": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.SetRotationLockEnable": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.SetVolumeLevel": {
+    "parens": true,
+    "args": [
+      [
+        "音量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Device.SetVPNEnable": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.SetWifiEnable": {
+    "parens": true,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Device.UnLock": {
+    "parens": true,
+    "args": []
+  },
+  "Dialog.InputBox": {
+    "parens": true,
+    "args": [
+      [
+        "提示文本",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Dialog.MsgBox": {
+    "parens": true,
+    "args": [
+      [
+        "内容",
+        "字符串",
+        false
+      ],
+      [
+        "按钮",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Dir.Copy": {
+    "parens": true,
+    "args": [
+      [
+        "原路径",
+        "字符串",
+        false
+      ],
+      [
+        "新路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Dir.Create": {
+    "parens": true,
+    "args": [
+      [
+        "路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Dir.Delete": {
+    "parens": true,
+    "args": [
+      [
+        "路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Dir.Exist": {
+    "parens": true,
+    "args": [
+      [
+        "路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Dir.Move": {
+    "parens": true,
+    "args": [
+      [
+        "原路径",
+        "字符串",
+        false
+      ],
+      [
+        "新路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Dir.Rename": {
+    "parens": true,
+    "args": [
+      [
+        "原路径",
+        "字符串",
+        false
+      ],
+      [
+        "新路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Element.Find": {
+    "parens": true,
+    "args": [
+      [
+        "class",
+        "字符串",
+        false
+      ],
+      [
+        "text",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Element.GetAll": {
+    "parens": true,
+    "args": []
+  },
+  "Element.GetAllInJson": {
+    "parens": true,
+    "args": []
+  },
+  "Element.GetText": {
+    "parens": true,
+    "args": [
+      [
+        "界面json",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Element.GetWebView": {
+    "parens": true,
+    "args": [
+      [
+        "JavaScript",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "Element.InjectWebView": {
+    "parens": true,
+    "args": [
+      [
+        "应用包名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "EnableFastCapture": {
+    "parens": true,
+    "args": [
+      [
+        "状态",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "Encode.JsonToTable": {
+    "parens": true,
+    "args": [
+      [
+        "Json",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Encode.Md5": {
+    "parens": true,
+    "args": [
+      [
+        "明文",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Encode.TableToJson": {
+    "parens": true,
+    "args": [
+      [
+        "键值表",
+        "键值表",
+        false
+      ]
+    ]
+  },
+  "EndScript": {
+    "parens": false,
+    "args": []
+  },
+  "Exp": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "File.Append": {
+    "parens": false,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ],
+      [
+        "内容1",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "File.Bytes": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "File.DeleteLine": {
+    "parens": false,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ],
+      [
+        "指定行",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "File.Length": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "File.LinesNumber": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "File.Read": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "File.ReadLine": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ],
+      [
+        "指定行",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "File.ReadLines": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "File.Write": {
+    "parens": false,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ],
+      [
+        "内容1",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "File.WriteLine": {
+    "parens": false,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ],
+      [
+        "指定行",
+        "数值型",
+        false
+      ],
+      [
+        "内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "File.WriteLines": {
+    "parens": false,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ],
+      [
+        "内容数组",
+        "字符串数组",
+        false
+      ]
+    ]
+  },
+  "FindColor": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ],
+      [
+        "返回x坐标",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "返回y坐标",
+        "数值型变参指针",
+        false
+      ]
+    ]
+  },
+  "FindMultiColor": {
+    "parens": false,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "第一点颜色",
+        "字符串",
+        false
+      ],
+      [
+        "偏移颜色组",
+        "字符串",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ],
+      [
+        "返回x坐标",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "返回y坐标",
+        "数值型变参指针",
+        false
+      ]
+    ]
+  },
+  "FindPic": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "图片",
+        "字符串",
+        false
+      ],
+      [
+        "偏色",
+        "字符串",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ],
+      [
+        "返回x坐标",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "返回y坐标",
+        "数值型变参指针",
+        false
+      ]
+    ]
+  },
+  "FindStr": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "文字",
+        "字符串",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ],
+      [
+        "返回x坐标",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "返回y坐标",
+        "数值型变参指针",
+        false
+      ]
+    ]
+  },
+  "Fix": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.AddButton": {
+    "parens": true,
+    "args": [
+      [
+        "父窗口",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.AddImageView": {
+    "parens": true,
+    "args": [
+      [
+        "父窗口",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "图片路径",
+        "字符串",
+        false
+      ],
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.AddTextView": {
+    "parens": true,
+    "args": [
+      [
+        "父窗口",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.Close": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.GetEnabled": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.GetTextColor": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.GetValue": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗或控件",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.GetVisible": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.Hide": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.IsTouchMove": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "锁定状态",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.NewFWindow": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.Opacity": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "透明百分比",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetBackColor": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.SetButton": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetEnabled": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "可用状态",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetHeight": {
+    "parens": false,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "高度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetImageView": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "图片路径",
+        "字符串",
+        false
+      ],
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetLeft": {
+    "parens": false,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "左边位置",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetOnClick": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗或控件",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "函数型",
+        false
+      ]
+    ]
+  },
+  "FW.SetOnClose": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "函数型",
+        false
+      ]
+    ]
+  },
+  "FW.SetOnShow": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "函数型",
+        false
+      ]
+    ]
+  },
+  "FW.SetOnTouch": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "函数型",
+        false
+      ]
+    ]
+  },
+  "FW.SetOnTouchDown": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "函数型",
+        false
+      ]
+    ]
+  },
+  "FW.SetOnTouchMove": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "函数型",
+        false
+      ]
+    ]
+  },
+  "FW.SetOnTouchUp": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "函数型",
+        false
+      ]
+    ]
+  },
+  "FW.SetPicture": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "图片路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.SetSmoothing": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ],
+      [
+        "圆角半径",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetText": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.SetTextColor": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.SetTextSize": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字大小",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetTextView": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetTop": {
+    "parens": false,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "上边位置",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetVisible": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "可见状态",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.SetWidth": {
+    "parens": false,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "宽度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "FW.Show": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "FW.zOrder": {
+    "parens": true,
+    "args": [
+      [
+        "浮窗或控件",
+        "字符串",
+        false
+      ],
+      [
+        "是否置前",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "GetAppDataPath": {
+    "parens": true,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "GetAppPath": {
+    "parens": true,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "GetColorNum": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "GetDeviceID": {
+    "parens": true,
+    "args": []
+  },
+  "GetKeepState": {
+    "parens": true,
+    "args": []
+  },
+  "GetNetType": {
+    "parens": true,
+    "args": []
+  },
+  "GetNetworkTime": {
+    "parens": true,
+    "args": []
+  },
+  "GetPixelColor": {
+    "parens": true,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ],
+      [
+        "返回类型",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "GetPixelRGB": {
+    "parens": false,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ],
+      [
+        "R分量",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "G分量",
+        "数值型变参指针",
+        false
+      ],
+      [
+        "B分量",
+        "数值型变参指针",
+        false
+      ]
+    ]
+  },
+  "GetRegKeyInfo": {
+    "parens": true,
+    "args": []
+  },
+  "GetRemoteConfig": {
+    "parens": true,
+    "args": []
+  },
+  "GetRunningApp": {
+    "parens": true,
+    "args": []
+  },
+  "GetScreenColorDep": {
+    "parens": true,
+    "args": []
+  },
+  "GetScreenRotation": {
+    "parens": true,
+    "args": []
+  },
+  "GetScreenX": {
+    "parens": true,
+    "args": []
+  },
+  "GetScreenY": {
+    "parens": true,
+    "args": []
+  },
+  "GetSdcardDir": {
+    "parens": true,
+    "args": []
+  },
+  "GetTempDir": {
+    "parens": true,
+    "args": []
+  },
+  "Goto": {
+    "parens": false,
+    "args": [
+      [
+        "标记",
+        "标识符",
+        false
+      ]
+    ]
+  },
+  "Hex": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "HideControlBar": {
+    "parens": false,
+    "args": []
+  },
+  "iconv.Transcoding": {
+    "parens": true,
+    "args": [
+      [
+        "目标编码",
+        "字符串",
+        false
+      ],
+      [
+        "待转换编码",
+        "字符串",
+        false
+      ],
+      [
+        "待转换内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Image.Binaryzation": {
+    "parens": true,
+    "args": [
+      [
+        "x1",
+        "数值型",
+        false
+      ],
+      [
+        "y1",
+        "数值型",
+        false
+      ],
+      [
+        "x2",
+        "数值型",
+        false
+      ],
+      [
+        "y2",
+        "数值型",
+        false
+      ],
+      [
+        "阈值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.BinaryzationImg": {
+    "parens": true,
+    "args": [
+      [
+        "图片路径",
+        "字符串",
+        false
+      ],
+      [
+        "阈值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.ClearAlbum": {
+    "parens": true,
+    "args": []
+  },
+  "Image.FindColorBlock": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "颜色",
+        "字符串",
+        false
+      ],
+      [
+        "宽度",
+        "数值型",
+        false
+      ],
+      [
+        "高度",
+        "数值型",
+        false
+      ],
+      [
+        "数量",
+        "数值型",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.FindMultiColor": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "第一点颜色",
+        "字符串",
+        false
+      ],
+      [
+        "偏移颜色组",
+        "字符串",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.FindPic": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "图片路径",
+        "字符串",
+        false
+      ],
+      [
+        "偏色",
+        "字符串",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.GetPicData": {
+    "parens": true,
+    "args": [
+      [
+        "图片路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Image.GetScreenData": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.OcrText": {
+    "parens": true,
+    "args": [
+      [
+        "x1",
+        "数值型",
+        false
+      ],
+      [
+        "y1",
+        "数值型",
+        false
+      ],
+      [
+        "x2",
+        "数值型",
+        false
+      ],
+      [
+        "y2",
+        "数值型",
+        false
+      ],
+      [
+        "语言",
+        "数值型",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.PicFindMultiColor": {
+    "parens": true,
+    "args": [
+      [
+        "图片路径",
+        "字符串",
+        false
+      ],
+      [
+        "x1",
+        "数值型",
+        false
+      ],
+      [
+        "y1",
+        "数值型",
+        false
+      ],
+      [
+        "x2",
+        "数值型",
+        false
+      ],
+      [
+        "y2",
+        "数值型",
+        false
+      ],
+      [
+        "第一个点颜色",
+        "数值型",
+        false
+      ],
+      [
+        "偏移颜色组",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Image.QrDecode": {
+    "parens": true,
+    "args": [
+      [
+        "图片路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Image.QrEncode": {
+    "parens": true,
+    "args": [
+      [
+        "图片路径",
+        "字符串",
+        false
+      ],
+      [
+        "文本内容",
+        "字符串",
+        false
+      ],
+      [
+        "图片大小",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.SavePixelData": {
+    "parens": true,
+    "args": [
+      [
+        "图像数据",
+        "表",
+        false
+      ],
+      [
+        "保存路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Image.SaveVideoToAlbum": {
+    "parens": false,
+    "args": [
+      [
+        "视频路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Image.SetRotation": {
+    "parens": true,
+    "args": [
+      [
+        "图片路径",
+        "字符串",
+        false
+      ],
+      [
+        "角度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Image.Size": {
+    "parens": true,
+    "args": [
+      [
+        "图片路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Image.SnapAndSave": {
+    "parens": false,
+    "args": [
+      [
+        "x1",
+        "数值型",
+        false
+      ],
+      [
+        "y1",
+        "数值型",
+        false
+      ],
+      [
+        "x2",
+        "数值型",
+        false
+      ],
+      [
+        "y2",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Import": {
+    "parens": false,
+    "args": [
+      [
+        "文件名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "InputText": {
+    "parens": false,
+    "args": [
+      [
+        "内容",
+        "字符串",
+        false
+      ],
+      [
+        "模式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "Instr": {
+    "parens": true,
+    "args": [
+      [
+        "起始位置",
+        "数值型",
+        false
+      ],
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "搜索字符串",
+        "字符串",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "InStrRev": {
+    "parens": true,
+    "args": [
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "搜索字符串",
+        "字符串",
+        false
+      ],
+      [
+        "起始位置",
+        "数值型",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "Int": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Is64Bit": {
+    "parens": true,
+    "args": []
+  },
+  "IsArray": {
+    "parens": true,
+    "args": [
+      [
+        "参数",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "IsNull": {
+    "parens": true,
+    "args": [
+      [
+        "参数",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "IsNumeric": {
+    "parens": true,
+    "args": [
+      [
+        "参数",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "IsRoot": {
+    "parens": true,
+    "args": []
+  },
+  "Join": {
+    "parens": true,
+    "args": [
+      [
+        "数组",
+        "数组",
+        false
+      ],
+      [
+        "分隔符",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "KeepCapture": {
+    "parens": false,
+    "args": []
+  },
+  "KeepScreen": {
+    "parens": false,
+    "args": [
+      [
+        "开关",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "KeyDown": {
+    "parens": false,
+    "args": [
+      [
+        "按键名",
+        "字符串型 或 数值型",
+        false
+      ]
+    ]
+  },
+  "KeyPress": {
+    "parens": false,
+    "args": [
+      [
+        "按键名",
+        "字符串型 或 数值型",
+        false
+      ]
+    ]
+  },
+  "KeyUp": {
+    "parens": false,
+    "args": [
+      [
+        "按键名",
+        "字符串型 或 数值型",
+        false
+      ]
+    ]
+  },
+  "KillApp": {
+    "parens": false,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ],
+      [
+        "方式",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "LCase": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Left": {
+    "parens": true,
+    "args": [
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Len": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "lfs.Attributes": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "lfs.Chdir": {
+    "parens": true,
+    "args": [
+      [
+        "目录路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "lfs.Currentdir": {
+    "parens": true,
+    "args": []
+  },
+  "lfs.Mkdir": {
+    "parens": true,
+    "args": [
+      [
+        "目录路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "lfs.Rmdir": {
+    "parens": true,
+    "args": [
+      [
+        "目录路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "lfs.ScanPath": {
+    "parens": true,
+    "args": [
+      [
+        "目录路径",
+        "字符串",
+        false
+      ],
+      [
+        "遍历类型",
+        "数值型",
+        true
+      ],
+      [
+        "是否递归遍历",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "lfs.Touch": {
+    "parens": true,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ],
+      [
+        "访问时间",
+        "时间",
+        true
+      ],
+      [
+        "修改时间",
+        "时间",
+        true
+      ]
+    ]
+  },
+  "Ln": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Log.Close": {
+    "parens": false,
+    "args": []
+  },
+  "Log.Open": {
+    "parens": true,
+    "args": [
+      [
+        "文件名",
+        "字符串",
+        true
+      ],
+      [
+        "行数",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "lpeg.LPeg_match": {
+    "parens": true,
+    "args": [
+      [
+        "模式",
+        "userdata",
+        false
+      ],
+      [
+        "待匹配文本",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "lpeg.LPeg_P": {
+    "parens": true,
+    "args": [
+      [
+        "匹配内容",
+        "字符串",
+        false
+      ],
+      [
+        "匹配次数",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "lpeg.LPeg_R": {
+    "parens": true,
+    "args": [
+      [
+        "匹配范围",
+        "字符串",
+        false
+      ],
+      [
+        "匹配次数",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "lpeg.LPeg_S": {
+    "parens": true,
+    "args": [
+      [
+        "匹配集合",
+        "字符串",
+        false
+      ],
+      [
+        "匹配次数",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "LTrim": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Mid": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ],
+      [
+        "开始位置",
+        "数值型",
+        false
+      ],
+      [
+        "截取数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "MoveZoomIn": {
+    "parens": false,
+    "args": [
+      [
+        "x1",
+        "数值型",
+        false
+      ],
+      [
+        "y1",
+        "数值型",
+        false
+      ],
+      [
+        "x2",
+        "数值型",
+        false
+      ],
+      [
+        "y2",
+        "数值型",
+        false
+      ],
+      [
+        "速度",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "MoveZoomOut": {
+    "parens": false,
+    "args": [
+      [
+        "x1",
+        "数值型",
+        false
+      ],
+      [
+        "y1",
+        "数值型",
+        false
+      ],
+      [
+        "x2",
+        "数值型",
+        false
+      ],
+      [
+        "y2",
+        "数值型",
+        false
+      ],
+      [
+        "速度",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "Now": {
+    "parens": true,
+    "args": []
+  },
+  "Ocr": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ],
+      [
+        "相似度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Oct": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Phone.Dial": {
+    "parens": false,
+    "args": [
+      [
+        "号码",
+        "数值型 或 字符串",
+        false
+      ]
+    ]
+  },
+  "Phone.DialOut": {
+    "parens": false,
+    "args": [
+      [
+        "号码",
+        "数值型 或 字符串",
+        false
+      ]
+    ]
+  },
+  "Phone.Message": {
+    "parens": false,
+    "args": [
+      [
+        "号码",
+        "数值型 或 字符串",
+        false
+      ],
+      [
+        "内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "PlaySound": {
+    "parens": false,
+    "args": [
+      [
+        "文件路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "PutAttachment": {
+    "parens": false,
+    "args": [
+      [
+        "路径",
+        "字符串",
+        false
+      ],
+      [
+        "文件名",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "Randomize": {
+    "parens": false,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "RandomsTap": {
+    "parens": false,
+    "args": [
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "随机范围",
+        "数值型",
+        true
+      ],
+      [
+        "显示图片",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "RandomTap": {
+    "parens": false,
+    "args": [
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "随机范围",
+        "数值型",
+        true
+      ],
+      [
+        "显示图片",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "ReadConfig": {
+    "parens": true,
+    "args": [
+      [
+        "配置名称",
+        "字符串",
+        false
+      ],
+      [
+        "默认值",
+        "任意类型",
+        true
+      ],
+      [
+        "模式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "ReadUIConfig": {
+    "parens": true,
+    "args": [
+      [
+        "界面元素名",
+        "字符串",
+        false
+      ],
+      [
+        "默认值",
+        "任意类型",
+        true
+      ]
+    ]
+  },
+  "ReleaseCapture": {
+    "parens": false,
+    "args": []
+  },
+  "RemoteRunLog": {
+    "parens": true,
+    "args": [
+      [
+        "日志表",
+        "表",
+        false
+      ]
+    ]
+  },
+  "Replace": {
+    "parens": true,
+    "args": [
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "被替换字符",
+        "字符串",
+        false
+      ],
+      [
+        "用于替换字符",
+        "字符串",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "ResetScreenScale": {
+    "parens": false,
+    "args": []
+  },
+  "RestartScript": {
+    "parens": false,
+    "args": []
+  },
+  "RGB": {
+    "parens": true,
+    "args": [
+      [
+        "R",
+        "数值型",
+        false
+      ],
+      [
+        "G",
+        "数值型",
+        false
+      ],
+      [
+        "B",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Right": {
+    "parens": true,
+    "args": [
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Rnd": {
+    "parens": true,
+    "args": []
+  },
+  "Round": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ],
+      [
+        "位数",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "RTrim": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "RunApp": {
+    "parens": false,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ],
+      [
+        "组件名",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "SendSimpleEmail": {
+    "parens": true,
+    "args": [
+      [
+        "SMTP服务器",
+        "字符串",
+        false
+      ],
+      [
+        "发件人邮箱",
+        "字符串",
+        false
+      ],
+      [
+        "发件人密码",
+        "字符串",
+        false
+      ],
+      [
+        "邮件主题",
+        "字符串",
+        false
+      ],
+      [
+        "邮件内容",
+        "字符串",
+        false
+      ],
+      [
+        "收件人邮箱",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "SetAppSpeed": {
+    "parens": false,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ],
+      [
+        "速率",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "SetCaptureMode": {
+    "parens": false,
+    "args": [
+      [
+        "模式",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "SetControlBarPos": {
+    "parens": false,
+    "args": [
+      [
+        "位置比例",
+        "数值型",
+        false
+      ],
+      [
+        "锁定状态",
+        "数值型",
+        true
+      ],
+      [
+        "靠边",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "SetDict": {
+    "parens": true,
+    "args": [
+      [
+        "序号",
+        "数值型",
+        false
+      ],
+      [
+        "字库",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "SetDictEx": {
+    "parens": true,
+    "args": [
+      [
+        "序号",
+        "数值型",
+        false
+      ],
+      [
+        "字库",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "SetOffsetInterval": {
+    "parens": true,
+    "args": [
+      [
+        "对比间隔",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "SetRowsNumber": {
+    "parens": true,
+    "args": [
+      [
+        "匹配行数",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "SetScreenScale": {
+    "parens": false,
+    "args": [
+      [
+        "开发宽度",
+        "数值型",
+        false
+      ],
+      [
+        "开发高度",
+        "数值型",
+        false
+      ],
+      [
+        "输出缩放",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "Sgn": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Shake": {
+    "parens": false,
+    "args": []
+  },
+  "ShowMessage": {
+    "parens": false,
+    "args": [
+      [
+        "信息",
+        "字符串",
+        false
+      ],
+      [
+        "显示时间",
+        "数值型",
+        true
+      ],
+      [
+        "X",
+        "数值型",
+        true
+      ],
+      [
+        "Y",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "Sin": {
+    "parens": true,
+    "args": [
+      [
+        "弧度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "SmartOcr": {
+    "parens": true,
+    "args": [
+      [
+        "左上角x",
+        "数值型",
+        false
+      ],
+      [
+        "左上角y",
+        "数值型",
+        false
+      ],
+      [
+        "右下角x",
+        "数值型",
+        false
+      ],
+      [
+        "右下角y",
+        "数值型",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "SnapShot": {
+    "parens": false,
+    "args": [
+      [
+        "保存路径",
+        "字符串",
+        false
+      ],
+      [
+        "左上角x",
+        "数值型",
+        true
+      ],
+      [
+        "左上角y",
+        "数值型",
+        true
+      ],
+      [
+        "右下角x",
+        "数值型",
+        true
+      ],
+      [
+        "右下角y",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "SnapShotEx": {
+    "parens": false,
+    "args": [
+      [
+        "保存路径",
+        "字符串",
+        false
+      ],
+      [
+        "x1",
+        "数值型",
+        true
+      ],
+      [
+        "y1",
+        "数值型",
+        true
+      ],
+      [
+        "x2",
+        "数值型",
+        true
+      ],
+      [
+        "y2",
+        "数值型",
+        true
+      ],
+      [
+        "压缩比",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "socket.CliendConnect": {
+    "parens": true,
+    "args": [
+      [
+        "主机IP",
+        "字符串",
+        false
+      ],
+      [
+        "主机端口",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "socket.ClientReceive": {
+    "parens": true,
+    "args": []
+  },
+  "socket.ClientSend": {
+    "parens": true,
+    "args": [
+      [
+        "消息文本",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Space": {
+    "parens": true,
+    "args": [
+      [
+        "数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Split": {
+    "parens": true,
+    "args": [
+      [
+        "原内容",
+        "字符串",
+        false
+      ],
+      [
+        "分隔符",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "sqlite3.Execute": {
+    "parens": true,
+    "args": [
+      [
+        "数据库",
+        "字符串",
+        false
+      ],
+      [
+        "SQL语句",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "sqlite3.SQLCreate": {
+    "parens": true,
+    "args": [
+      [
+        "数据库",
+        "字符串",
+        false
+      ],
+      [
+        "数据表",
+        "字符串",
+        false
+      ],
+      [
+        "字段表",
+        "表",
+        false
+      ]
+    ]
+  },
+  "sqlite3.SQLDelete": {
+    "parens": true,
+    "args": [
+      [
+        "数据库",
+        "字符串",
+        false
+      ],
+      [
+        "数据表",
+        "字符串",
+        false
+      ],
+      [
+        "条件",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "sqlite3.SQLInsert": {
+    "parens": true,
+    "args": [
+      [
+        "数据库",
+        "字符串",
+        false
+      ],
+      [
+        "数据表",
+        "字符串",
+        false
+      ],
+      [
+        "数据",
+        "表",
+        false
+      ]
+    ]
+  },
+  "sqlite3.SQLSelect": {
+    "parens": true,
+    "args": [
+      [
+        "数据库",
+        "字符串",
+        false
+      ],
+      [
+        "数据表",
+        "字符串",
+        false
+      ],
+      [
+        "字段名",
+        "字符串",
+        true
+      ],
+      [
+        "条件",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "sqlite3.SQLUpdate": {
+    "parens": true,
+    "args": [
+      [
+        "数据库",
+        "字符串",
+        false
+      ],
+      [
+        "数据表",
+        "字符串",
+        false
+      ],
+      [
+        "数据",
+        "表",
+        false
+      ],
+      [
+        "条件",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Sqr": {
+    "parens": true,
+    "args": [
+      [
+        "数值",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "StopPlay": {
+    "parens": false,
+    "args": []
+  },
+  "StrComp": {
+    "parens": true,
+    "args": [
+      [
+        "字符串1",
+        "字符串",
+        false
+      ],
+      [
+        "字符串2",
+        "字符串",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "StrCut": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ],
+      [
+        "开始位置",
+        "数值型",
+        false
+      ],
+      [
+        "截取数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "StrGetAt": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ],
+      [
+        "截取位置",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "String": {
+    "parens": true,
+    "args": [
+      [
+        "数量",
+        "数值型",
+        false
+      ],
+      [
+        "字符",
+        "字符串 或 数值型",
+        false
+      ]
+    ]
+  },
+  "StrnComp": {
+    "parens": true,
+    "args": [
+      [
+        "字符串1",
+        "字符串",
+        false
+      ],
+      [
+        "字符串2",
+        "字符串",
+        false
+      ],
+      [
+        "位数",
+        "数值型",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "StrReverse": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Swipe": {
+    "parens": false,
+    "args": [
+      [
+        "横坐标x1",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y1",
+        "数值型",
+        false
+      ],
+      [
+        "横坐标x2",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y2",
+        "数值型",
+        false
+      ],
+      [
+        "划动耗时",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "Sys.AppIsFront": {
+    "parens": true,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Sys.AppVersion": {
+    "parens": true,
+    "args": []
+  },
+  "Sys.ClearAppCache": {
+    "parens": false,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Sys.ClearMemory": {
+    "parens": true,
+    "args": []
+  },
+  "Sys.GetBatteryLevel": {
+    "parens": true,
+    "args": []
+  },
+  "Sys.GetClipText": {
+    "parens": true,
+    "args": []
+  },
+  "Sys.GetFront": {
+    "parens": true,
+    "args": []
+  },
+  "Sys.isRunning": {
+    "parens": true,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Sys.MemoryRead": {
+    "parens": true,
+    "args": [
+      [
+        "应用名称",
+        "字符串",
+        false
+      ],
+      [
+        "内存地址",
+        "字符串",
+        false
+      ],
+      [
+        "数据类型",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Sys.MemorySearch": {
+    "parens": true,
+    "args": [
+      [
+        "应用名称",
+        "字符串",
+        false
+      ],
+      [
+        "是否新搜索",
+        "布尔型",
+        false
+      ],
+      [
+        "内存起始地址",
+        "字符串",
+        false
+      ],
+      [
+        "待搜索数据",
+        "键表型",
+        false
+      ],
+      [
+        "数据类型",
+        "字符串",
+        false
+      ],
+      [
+        "搜索精度",
+        "数值型",
+        false
+      ],
+      [
+        "搜索次数",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "Sys.MemoryWrite": {
+    "parens": true,
+    "args": [
+      [
+        "应用名称",
+        "字符串",
+        false
+      ],
+      [
+        "内存地址",
+        "字符串",
+        false
+      ],
+      [
+        "写入值",
+        "字符串",
+        false
+      ],
+      [
+        "数据类型",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Sys.OsVersion": {
+    "parens": true,
+    "args": []
+  },
+  "Sys.SetClipText": {
+    "parens": false,
+    "args": [
+      [
+        "内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Sys.Version": {
+    "parens": true,
+    "args": []
+  },
+  "Tan": {
+    "parens": true,
+    "args": [
+      [
+        "弧度",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Tap": {
+    "parens": false,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Thread.GetShareVar": {
+    "parens": true,
+    "args": [
+      [
+        "键名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Thread.Lock": {
+    "parens": true,
+    "args": []
+  },
+  "Thread.Release": {
+    "parens": true,
+    "args": []
+  },
+  "Thread.SetShareVar": {
+    "parens": false,
+    "args": [
+      [
+        "键名",
+        "字符串",
+        false
+      ],
+      [
+        "键值",
+        "任意类型",
+        false
+      ]
+    ]
+  },
+  "Thread.Start": {
+    "parens": true,
+    "args": [
+      [
+        "线程名",
+        "标识符",
+        false
+      ],
+      [
+        "参数1",
+        "任意类型",
+        true
+      ]
+    ]
+  },
+  "Thread.Stop": {
+    "parens": false,
+    "args": [
+      [
+        "线程ID",
+        "userdata",
+        false
+      ]
+    ]
+  },
+  "Thread.Wait": {
+    "parens": false,
+    "args": [
+      [
+        "线程ID",
+        "userdata",
+        false
+      ]
+    ]
+  },
+  "TickCount": {
+    "parens": true,
+    "args": []
+  },
+  "Time": {
+    "parens": true,
+    "args": []
+  },
+  "Touch": {
+    "parens": false,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ],
+      [
+        "持续时间",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "TouchDown": {
+    "parens": false,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ],
+      [
+        "触点ID",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "TouchMove": {
+    "parens": false,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ],
+      [
+        "触点ID",
+        "数值型",
+        true
+      ],
+      [
+        "滑动耗时",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "TouchMoveEx": {
+    "parens": false,
+    "args": [
+      [
+        "横坐标x",
+        "数值型",
+        false
+      ],
+      [
+        "纵坐标y",
+        "数值型",
+        false
+      ],
+      [
+        "触点ID",
+        "数值型",
+        true
+      ],
+      [
+        "滑动耗时",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "TouchUp": {
+    "parens": false,
+    "args": [
+      [
+        "触点ID",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "TracePrint": {
+    "parens": false,
+    "args": [
+      [
+        "信息1",
+        "非数组",
+        false
+      ]
+    ]
+  },
+  "Trim": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "TURING.About": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.AngleCalc": {
+    "parens": true,
+    "args": [
+      [
+        "aX",
+        "整数型",
+        false
+      ],
+      [
+        "aY",
+        "整数型",
+        false
+      ],
+      [
+        "bX",
+        "整数型",
+        false
+      ],
+      [
+        "bY",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Developer": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.Filter_Binaryzation": {
+    "parens": true,
+    "args": [
+      [
+        "value",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_Despeckle": {
+    "parens": true,
+    "args": [
+      [
+        "Value",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_ExtractBlock": {
+    "parens": true,
+    "args": [
+      [
+        "width",
+        "整数型",
+        false
+      ],
+      [
+        "height",
+        "整数型",
+        false
+      ],
+      [
+        "num",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_Mirror": {
+    "parens": true,
+    "args": [
+      [
+        "Direction",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_Negative": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.Filter_Outline": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.Filter_Posterization": {
+    "parens": true,
+    "args": [
+      [
+        "value",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_Rotate": {
+    "parens": true,
+    "args": [
+      [
+        "angle",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_ZoomIn": {
+    "parens": true,
+    "args": [
+      [
+        "xTimes",
+        "整数型",
+        false
+      ],
+      [
+        "yTimes",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_ZoomOne": {
+    "parens": true,
+    "args": [
+      [
+        "width",
+        "整数型",
+        false
+      ],
+      [
+        "height",
+        "整数型",
+        false
+      ],
+      [
+        "model",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Filter_ZoomOut": {
+    "parens": true,
+    "args": [
+      [
+        "xTimes",
+        "整数型",
+        false
+      ],
+      [
+        "yTimes",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.GetImageData": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.Incise_CharSizeOne": {
+    "parens": true,
+    "args": [
+      [
+        "iWidth",
+        "整数型",
+        false
+      ],
+      [
+        "iHeight",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Incise_FixedLocation": {
+    "parens": true,
+    "args": [
+      [
+        "qx",
+        "整数型",
+        false
+      ],
+      [
+        "qy",
+        "整数型",
+        false
+      ],
+      [
+        "width",
+        "整数型",
+        false
+      ],
+      [
+        "height",
+        "整数型",
+        false
+      ],
+      [
+        "interval",
+        "整数型",
+        false
+      ],
+      [
+        "num",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Incise_GetCharData": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.Incise_Preview": {
+    "parens": true,
+    "args": [
+      [
+        "index",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Incise_ScopeAisle": {
+    "parens": true,
+    "args": [
+      [
+        "Row",
+        "整数型",
+        false
+      ],
+      [
+        "Column",
+        "整数型",
+        false
+      ],
+      [
+        "Width",
+        "字符串",
+        true
+      ],
+      [
+        "Height",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "TURING.Lib_Load": {
+    "parens": true,
+    "args": [
+      [
+        "LibPath",
+        "字符串",
+        false
+      ],
+      [
+        "iText",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "TURING.OCR": {
+    "parens": true,
+    "args": [
+      [
+        "Similar",
+        "整数型",
+        true
+      ],
+      [
+        "Mode",
+        "整数型",
+        true
+      ],
+      [
+        "Interval",
+        "整数型",
+        true
+      ]
+    ]
+  },
+  "TURING.Pixel_FromPicture": {
+    "parens": true,
+    "args": [
+      [
+        "ImagePath",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "TURING.Pixel_FromScreen": {
+    "parens": true,
+    "args": [
+      [
+        "left",
+        "整数型",
+        false
+      ],
+      [
+        "top",
+        "整数型",
+        false
+      ],
+      [
+        "right",
+        "整数型",
+        false
+      ],
+      [
+        "bottom",
+        "整数型",
+        false
+      ]
+    ]
+  },
+  "TURING.Pixel_Preview": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.SaveImageData": {
+    "parens": true,
+    "args": [
+      [
+        "ImagePath",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "TURING.Version": {
+    "parens": true,
+    "args": []
+  },
+  "TURING.xyRotate": {
+    "parens": true,
+    "args": [
+      [
+        "qx",
+        "整数型",
+        false
+      ],
+      [
+        "qy",
+        "整数型",
+        false
+      ],
+      [
+        "sWidth",
+        "整数型",
+        true
+      ],
+      [
+        "sHeight",
+        "整数型",
+        true
+      ],
+      [
+        "degree",
+        "整数型",
+        true
+      ]
+    ]
+  },
+  "UBound": {
+    "parens": true,
+    "args": [
+      [
+        "数组",
+        "数组",
+        false
+      ]
+    ]
+  },
+  "UCase": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.AddButton": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "标题内容",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddCheckBox": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "值",
+        "布尔型",
+        true
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddEditText": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddImageView": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "图像完整路径",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddLine": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddRadioGroup": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "选项列表",
+        "表",
+        false
+      ],
+      [
+        "值",
+        "数值型",
+        true
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddSpinner": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "选项列表",
+        "表",
+        false
+      ],
+      [
+        "值",
+        "数值型",
+        true
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddTab": {
+    "parens": true,
+    "args": [
+      [
+        "标签页名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.AddTabHost": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddTextView": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.AddWebView": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "网址",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.Close": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.GetEnabled": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.GetText": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.GetTextColor": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.GetTitleText": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.GetValue": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.GetVisible": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.LoadProfile": {
+    "parens": true,
+    "args": [
+      [
+        "配置路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.Newlayout": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "布局样式",
+        "数值型",
+        true
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.NewRow": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SaveProfile": {
+    "parens": true,
+    "args": [
+      [
+        "配置路径",
+        "字符串",
+        true
+      ]
+    ]
+  },
+  "UI.SetBackColor": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.SetButton": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "标题内容",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetCheckBox": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "值",
+        "布尔型",
+        true
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetEditInputType": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "输入类型",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UI.SetEditText": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetEnabled": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "禁用状态",
+        "布尔型",
+        false
+      ]
+    ]
+  },
+  "UI.SetFullScreen": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.SetGravity": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "对齐方式",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UI.SetImageView": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "图像绝对路径",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetLine": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetOnChange": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "标识符",
+        false
+      ]
+    ]
+  },
+  "UI.SetOnClick": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "标识符",
+        false
+      ]
+    ]
+  },
+  "UI.SetOnClose": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "标识符",
+        false
+      ]
+    ]
+  },
+  "UI.SetOnShow": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "事件函数名",
+        "标识符",
+        false
+      ]
+    ]
+  },
+  "UI.SetPadding": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "左边距",
+        "数值型",
+        false
+      ],
+      [
+        "上边距",
+        "数值型",
+        false
+      ],
+      [
+        "右边距",
+        "数值型",
+        false
+      ],
+      [
+        "下边距",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UI.SetRadioGroup": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "选项列表",
+        "表",
+        false
+      ],
+      [
+        "值",
+        "数值型",
+        true
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetSpinner": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "选项列表",
+        "表",
+        false
+      ],
+      [
+        "值",
+        "数值型",
+        true
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetText": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.SetTextColor": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.SetTextSize": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "大小",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.SetTextView": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "文字内容",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.SetTitleBackColor": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "颜色值",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.SetTitleText": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ],
+      [
+        "标题内容",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UI.SetVisible": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "显示方式",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UI.SetWebView": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ],
+      [
+        "网址",
+        "字符串",
+        false
+      ],
+      [
+        "宽",
+        "数值型",
+        true
+      ],
+      [
+        "高",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UI.Show": {
+    "parens": true,
+    "args": [
+      [
+        "布局名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UIP.GetAttribute": {
+    "parens": true,
+    "args": [
+      [
+        "控件名称",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UIP.SetAttribute": {
+    "parens": false,
+    "args": [
+      [
+        "控件名",
+        "字符串",
+        false
+      ],
+      [
+        "属性列表",
+        "表",
+        false
+      ]
+    ]
+  },
+  "UninstallApp": {
+    "parens": true,
+    "args": [
+      [
+        "包名",
+        "字符串",
+        false
+      ],
+      [
+        "文件格式",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UnZip": {
+    "parens": false,
+    "args": [
+      [
+        "压缩文件",
+        "字符串",
+        false
+      ],
+      [
+        "释放路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Url.Get": {
+    "parens": true,
+    "args": [
+      [
+        "网址",
+        "字符串",
+        false
+      ],
+      [
+        "超时时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "Url.HttpGet": {
+    "parens": true,
+    "args": [
+      [
+        "对象",
+        "table",
+        true
+      ],
+      [
+        "网址",
+        "string",
+        true
+      ],
+      [
+        "网页编码",
+        "string",
+        true
+      ],
+      [
+        "保存cookie",
+        "string",
+        true
+      ],
+      [
+        "提交cookie",
+        "string",
+        true
+      ],
+      [
+        "请求头信息",
+        "string 或 table",
+        true
+      ]
+    ]
+  },
+  "Url.HttpPost": {
+    "parens": true,
+    "args": [
+      [
+        "对象",
+        "table",
+        true
+      ],
+      [
+        "网址",
+        "string",
+        true
+      ],
+      [
+        "提交数据",
+        "string",
+        true
+      ],
+      [
+        "网页编码",
+        "string",
+        true
+      ],
+      [
+        "保存cookie",
+        "string",
+        true
+      ],
+      [
+        "提交cookie",
+        "string",
+        true
+      ],
+      [
+        "请求头信息",
+        "string 或 table",
+        true
+      ]
+    ]
+  },
+  "Url.Post": {
+    "parens": true,
+    "args": [
+      [
+        "网址",
+        "字符串",
+        false
+      ],
+      [
+        "数据",
+        "字符串",
+        false
+      ],
+      [
+        "超时时间",
+        "数值型",
+        true
+      ]
+    ]
+  },
+  "UseDict": {
+    "parens": true,
+    "args": [
+      [
+        "序号",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UsePortraitMode": {
+    "parens": true,
+    "args": []
+  },
+  "UTF8.InStr": {
+    "parens": true,
+    "args": [
+      [
+        "起始位置",
+        "数值型",
+        false
+      ],
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "搜索字符串",
+        "字符串",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "UTF8.InStrRev": {
+    "parens": true,
+    "args": [
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "搜索字符串",
+        "字符串",
+        false
+      ],
+      [
+        "起始位置",
+        "数值型",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "UTF8.Left": {
+    "parens": true,
+    "args": [
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UTF8.Len": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "UTF8.Mid": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ],
+      [
+        "开始位置",
+        "数值型",
+        false
+      ],
+      [
+        "截取数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UTF8.Right": {
+    "parens": true,
+    "args": [
+      [
+        "原字符串",
+        "字符串",
+        false
+      ],
+      [
+        "数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UTF8.StrCut": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ],
+      [
+        "开始位置",
+        "数值型",
+        false
+      ],
+      [
+        "截取数量",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UTF8.StrGetAt": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ],
+      [
+        "截取位置",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "UTF8.StrnComp": {
+    "parens": true,
+    "args": [
+      [
+        "字符串1",
+        "字符串",
+        false
+      ],
+      [
+        "字符串2",
+        "字符串",
+        false
+      ],
+      [
+        "位数",
+        "数值型",
+        false
+      ],
+      [
+        "对比方式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "UTF8.StrReverse": {
+    "parens": true,
+    "args": [
+      [
+        "字符串",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Vibrate": {
+    "parens": false,
+    "args": [
+      [
+        "震动时间",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "WriteConfig": {
+    "parens": false,
+    "args": [
+      [
+        "配置名称",
+        "字符串",
+        false
+      ],
+      [
+        "写入值",
+        "任意类型",
+        false
+      ],
+      [
+        "模式",
+        "布尔型",
+        true
+      ]
+    ]
+  },
+  "Xml.Append": {
+    "parens": true,
+    "args": [
+      [
+        "数据",
+        "表",
+        false
+      ],
+      [
+        "键名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Xml.Find": {
+    "parens": true,
+    "args": [
+      [
+        "xml",
+        "表",
+        false
+      ],
+      [
+        "节点名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Xml.New": {
+    "parens": true,
+    "args": [
+      [
+        "节点名",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Xml.ParseByXmlFile": {
+    "parens": true,
+    "args": [
+      [
+        "路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Xml.ParseByXmlStr": {
+    "parens": true,
+    "args": [
+      [
+        "文本",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "Xml.Save": {
+    "parens": true,
+    "args": [
+      [
+        "xml",
+        "表",
+        false
+      ],
+      [
+        "路径",
+        "字符串",
+        false
+      ]
+    ]
+  },
+  "xyRotate": {
+    "parens": true,
+    "args": [
+      [
+        "x",
+        "数值型",
+        false
+      ],
+      [
+        "y",
+        "数值型",
+        false
+      ],
+      [
+        "方向",
+        "数值型",
+        false
+      ]
+    ]
+  },
+  "Zip": {
+    "parens": false,
+    "args": [
+      [
+        "原路径",
+        "字符串",
+        false
+      ],
+      [
+        "保存路径",
+        "字符串",
+        false
+      ]
+    ]
+  }
+}

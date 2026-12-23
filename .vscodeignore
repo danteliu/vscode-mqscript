@@ -1,0 +1,10 @@
+.vscode/**
+.github/**
+test/**
+docs/**
+examples/**
+downloads/**
+node_modules/**
+.gitignore
+.gitattributes
+package-lock.json

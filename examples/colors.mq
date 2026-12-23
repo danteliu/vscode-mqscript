@@ -1,0 +1,15 @@
+// 在按键精灵手机助手中安装紫猫插件后运行。
+// 请替换为设备上的实际坐标和颜色。示例只打印结果。
+Import "zm.luae"
+zm.Init
+
+Dim 图色()
+图色["目标"] = {"100|200|FFFFFF,120|220|000000", 0.9}
+Dim 结果 = zm.CmpColorExTable(图色)
+If 结果 Then
+    If 结果["目标"] Then
+        TracePrint "匹配坐标", 结果["目标"]["x"], 结果["目标"]["y"]
+    End If
+Else
+    TracePrint "未匹配或比色失败"
+End If

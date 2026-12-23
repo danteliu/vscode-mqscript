@@ -1,0 +1,753 @@
+# MQScript 手机版命令索引
+
+共 735 个补全项，含语法和扩展库。点名称查看来源。标注仅名称的条目请核对本机帮助。
+
+## 紫猫 zm（244）
+
+- [zm.About](https://zimaoxy.com/docs/mqscript/zm.about/)　介绍与下载　`结果 = zm.About([命令])`
+- [zm.ArrayInsert](https://zimaoxy.com/docs/mqscript/zm.arrayinsert/)　插入数组元素　`数组 = zm.ArrayInsert(一维数组, 待插入值[, 下标位置[, 是否传值调用]])`
+- [zm.ArrayRemove](https://zimaoxy.com/docs/mqscript/zm.arrayremove/)　删除数组元素　`数组 = zm.ArrayRemove(一维数组, 下标位置[, 是否传值调用])`
+- [zm.ArrayRemoveDuplicate](https://zimaoxy.com/docs/mqscript/zm.arrayremoveduplicate/)　数组去重　`数组 = zm.ArrayRemoveDuplicate(一维数组[, 是否忽略大小写[, 是否传值调用]])`
+- [zm.ArrayReplace](https://zimaoxy.com/docs/mqscript/zm.arrayreplace/)　替换数组元素　`结果 = zm.ArrayReplace(一维数组, 查找内容, 替换内容[, 是否模糊搜索[, 是否忽略大小写[, 替换数量]]])`
+- [zm.ArraySearch](https://zimaoxy.com/docs/mqscript/zm.arraysearch/)　搜索数组元素　`结果 = zm.ArraySearch(一维数组, 搜索内容[, 是否模糊搜索[, 是否忽略大小写[, 返回个数]]])`
+- [zm.ArraySort](https://zimaoxy.com/docs/mqscript/zm.arraysort/)　数组元素排序　`结果 = zm.ArraySort(一维数组[, 是否降序[, 是否转数值[, 是否传值调用]]])`
+- [zm.BGRToColor](https://zimaoxy.com/docs/mqscript/zm.bgrtocolor/)　合成BGR颜色　`结果 = zm.BGRToColor(b, g, r)`
+- [zm.BGRToRGB](https://zimaoxy.com/docs/mqscript/zm.bgrtorgb/)　BGR转RGB　`结果 = zm.BGRToRGB(bgr)`
+- [zm.Calculator](https://zimaoxy.com/docs/mqscript/zm.calculator/)　计算器　`结果 = zm.Calculator(算式)`
+- [zm.CatchTouchPoint](https://zimaoxy.com/docs/mqscript/zm.catchtouchpoint/)　获取点击坐标　`结果 = zm.CatchTouchPoint([次数])`
+- [zm.CheckForUpdates](https://zimaoxy.com/docs/mqscript/zm.checkforupdates/)　检查插件更新　`结果 = zm.CheckForUpdates()`
+- [zm.ClearBOM](https://zimaoxy.com/docs/mqscript/zm.clearbom/)　清除BOM字符串　`结果 = zm.ClearBOM(文本)`
+- [zm.Clone](https://zimaoxy.com/docs/mqscript/zm.clone/)　超级克隆　`结果 = zm.Clone(原表)`
+- [zm.CmpColorEx](https://zimaoxy.com/docs/mqscript/zm.cmpcolorex/)　超级多点比色　`结果 = zm.CmpColorEx([对象][颜色组, ...][, 颜色相似度[, 智能颜色相似度[, 颜色相似度步长]]][, 数量相似度][, 对比超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.CmpColorExTable](https://zimaoxy.com/docs/mqscript/zm.cmpcolorextable/)　超级多点比色遍历　`结果 = zm.CmpColorExTable(对象table)`
+- [zm.CmpColorExTap](https://zimaoxy.com/docs/mqscript/zm.cmpcolorextap/)　超级多点比色点击　`结果 = zm.CmpColorExTap([对象][颜色组, ...][, 颜色相似度[, 智能颜色相似度[, 颜色相似度步长]]][, 数量相似度][, 对比超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.CollectGarbage](https://zimaoxy.com/docs/mqscript/zm.collectgarbage/)　清理脚本内存　`结果 = zm.CollectGarbage([操作类型[, 附加参数]])`
+- [zm.ColorSim](https://zimaoxy.com/docs/mqscript/zm.colorsim/)　计算颜色相似度　`结果 = zm.ColorSim(颜色1, 颜色2)`
+- [zm.ColorToHSV](https://zimaoxy.com/docs/mqscript/zm.colortohsv/)　分解HSV颜色　`结果 = zm.ColorToHSV(HSV[, 返回表])`
+- [zm.ColorToRGB](https://zimaoxy.com/docs/mqscript/zm.colortorgb/)　分解RGB颜色　`结果 = zm.ColorToRGB(RGB[, 返回表])`
+- [zm.ConvBase](https://zimaoxy.com/docs/mqscript/zm.convbase/)　任意进制转换　`结果 = zm.ConvBase(原数值, 原进制, 目标进制)`
+- [zm.ConvCoding](https://zimaoxy.com/docs/mqscript/zm.convcoding/)　转换任意编码　`结果 = zm.ConvCoding(转换内容, 原来编码, 目标编码)`
+- [zm.ConvCP1252ToUTF8](https://zimaoxy.com/docs/mqscript/zm.convcp1252toutf8/)　CP1252转UTF8　`结果 = zm.ConvCP1252ToUTF8(CP1252码)`
+- [zm.ConvUnicodeToUTF16](https://zimaoxy.com/docs/mqscript/zm.convunicodetoutf16/)　Unicode转UTF16　`结果 = zm.ConvUnicodeToUTF16(unicode值)`
+- [zm.ConvUnicodeToUTF8](https://zimaoxy.com/docs/mqscript/zm.convunicodetoutf8/)　Unicode转UTF8　`结果 = zm.ConvUnicodeToUTF8(unicode值)`
+- [zm.ConvUTF8ToCP1252](https://zimaoxy.com/docs/mqscript/zm.convutf8tocp1252/)　UTF8转CP1252　`结果 = zm.ConvUTF8ToCP1252(UTF8)`
+- [zm.ConvUTF8ToUnicode](https://zimaoxy.com/docs/mqscript/zm.convutf8tounicode/)　UTF8转Unicode　`结果 = zm.ConvUTF8ToUnicode(UTF8)`
+- [zm.DecodeAES](https://zimaoxy.com/docs/mqscript/zm.decodeaes/)　AES解密　`结果 = zm.DecodeAES(密文, 密钥[, 高级属性])`
+- [zm.DecodeBase64](https://zimaoxy.com/docs/mqscript/zm.decodebase64/)　快速Base64文本解密　`结果 = zm.DecodeBase64(密文)`
+- [zm.DecodeBase64File](https://zimaoxy.com/docs/mqscript/zm.decodebase64file/)　快速Base64文件解密　`结果 = zm.DecodeBase64File(加密文件路径, 解密保存路径)`
+- [zm.DecodeDES](https://zimaoxy.com/docs/mqscript/zm.decodedes/)　DES解密　`结果 = zm.DecodeDES(密文, 密钥[, 高级属性])`
+- [zm.DecodeTEA](https://zimaoxy.com/docs/mqscript/zm.decodetea/)　TEA解密　`结果 = zm.DecodeTEA(密文, 密钥[, 高级属性])`
+- [zm.DecodeURL](https://zimaoxy.com/docs/mqscript/zm.decodeurl/)　URL解码　`结果 = zm.DecodeURL(密文)`
+- [zm.Delay](https://zimaoxy.com/docs/mqscript/zm.delay/)　超级延时　`结果 = zm.Delay(时长1[, 时长2])`
+- [zm.DirCopy](https://zimaoxy.com/docs/mqscript/zm.dircopy/)　复制文件或目录　`zm.DirCopy(源路径, 目标路径[, 模式])`
+- [zm.DirCreate](https://zimaoxy.com/docs/mqscript/zm.dircreate/)　创建目录　`zm.DirCreate(目录路径[, 强制创建])`
+- [zm.DirDelete](https://zimaoxy.com/docs/mqscript/zm.dirdelete/)　删除文件或目录　`zm.DirDelete(路径[, 模式])`
+- [zm.DirMove](https://zimaoxy.com/docs/mqscript/zm.dirmove/)　移动文件或目录　`zm.DirMove(源路径, 目标路径[, 模式])`
+- [zm.DirScan](https://zimaoxy.com/docs/mqscript/zm.dirscan/)　遍历文件或目录　`结果 = zm.DirScan(目录路径[, 文件名或目录名[, 遍历类型[, 遍历深度[, 是否区分大小写]]]])`
+- [zm.ElementFind](https://zimaoxy.com/docs/mqscript/zm.elementfind/)　超级查找元素　`结果 = zm.ElementFind([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])`
+- [zm.ElementFindEx](https://zimaoxy.com/docs/mqscript/zm.elementfindex/)　超级查找元素返回全部　`结果 = zm.ElementFindEx([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])`
+- [zm.ElementFindExTap](https://zimaoxy.com/docs/mqscript/zm.elementfindextap/)　超级查找元素返回全部并点击　`结果 = zm.ElementFindExTap([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])`
+- [zm.ElementFindS](https://zimaoxy.com/docs/mqscript/zm.elementfinds/)　超级查找元素(专业版)　`结果 = zm.ElementFindS(元素对象[, ...][, 超时时间])`
+- [zm.ElementFindSTap](https://zimaoxy.com/docs/mqscript/zm.elementfindstap/)　超级查找元素并点击(专业版)　`结果 = zm.ElementFindSTap(元素对象[, ...][, 超时时间])`
+- [zm.ElementFindTap](https://zimaoxy.com/docs/mqscript/zm.elementfindtap/)　超级查找元素点击　`结果 = zm.ElementFindTap([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])`
+- [zm.ElementRotation](https://zimaoxy.com/docs/mqscript/zm.elementrotation/)　设置元素旋转方向　`结果 = zm.ElementRotation(方向[, x, y][, ...])`
+- [zm.EncodeAES](https://zimaoxy.com/docs/mqscript/zm.encodeaes/)　AES加密　`结果 = zm.EncodeAES(明文, 密钥[, 高级属性])`
+- [zm.EncodeBase64](https://zimaoxy.com/docs/mqscript/zm.encodebase64/)　快速Base64文本加密　`结果 = zm.EncodeBase64(原文)`
+- [zm.EncodeBase64File](https://zimaoxy.com/docs/mqscript/zm.encodebase64file/)　快速Base64文件加密　`结果 = zm.EncodeBase64File(原文件路径, 加密保存路径)`
+- [zm.EncodeDES](https://zimaoxy.com/docs/mqscript/zm.encodedes/)　DES加密　`结果 = zm.EncodeDES(明文, 密钥[, 高级属性])`
+- [zm.EncodeHMAC](https://zimaoxy.com/docs/mqscript/zm.encodehmac/)　HMAC签名　`结果 = zm.EncodeHMAC(消息, 密钥[, 算法[, 返回格式]])`
+- [zm.EncodeMD5](https://zimaoxy.com/docs/mqscript/zm.encodemd5/)　MD5计算　`结果 = zm.EncodeMD5(数据[, 算法])`
+- [zm.EncodeMD5File](https://zimaoxy.com/docs/mqscript/zm.encodemd5file/)　计算文件MD5值　`结果 = zm.EncodeMD5File(文件路径)`
+- [zm.EncodeRIPEMD](https://zimaoxy.com/docs/mqscript/zm.encoderipemd/)　RIPEMD计算　`结果 = zm.EncodeRIPEMD(数据[, 算法])`
+- [zm.EncodeRsaSign](https://zimaoxy.com/docs/mqscript/zm.encodersasign/)　RSA签名　`签名结果 = zm.EncodeRsaSign(数据, 私钥)`
+- [zm.EncodeRsaVerifySign](https://zimaoxy.com/docs/mqscript/zm.encodersaverifysign/)　RSA签名验证　`结果 = zm.EncodeRsaVerifySign(源数据, 签名数据, 公钥)`
+- [zm.EncodeSHA](https://zimaoxy.com/docs/mqscript/zm.encodesha/)　SHA计算　`结果 = zm.EncodeSHA(数据[, 算法])`
+- [zm.EncodeTEA](https://zimaoxy.com/docs/mqscript/zm.encodetea/)　TEA加密　`结果 = zm.EncodeTEA(明文, 密钥[, 高级属性])`
+- [zm.EncodeURL](https://zimaoxy.com/docs/mqscript/zm.encodeurl/)　URL编码　`结果 = zm.EncodeURL(明文)`
+- [zm.Execute](https://zimaoxy.com/docs/mqscript/zm.execute/)　执行shell命令　`结果 = zm.Execute(shell命令)`
+- [zm.FileBytes](https://zimaoxy.com/docs/mqscript/zm.filebytes/)　获取文件字节大小　`结果 = zm.FileBytes(文件路径)`
+- [zm.FileCreate](https://zimaoxy.com/docs/mqscript/zm.filecreate/)　创建文件　`zm.FileCreate(文件路径)`
+- [zm.FileDeleteLine](https://zimaoxy.com/docs/mqscript/zm.filedeleteline/)　删除指定行文本　`结果 = zm.FileDeleteLine(文件路径, 指定行)`
+- [zm.FileEncode](https://zimaoxy.com/docs/mqscript/zm.fileencode/)　文件编码　`结果 = zm.FileEncode(文件路径[, 是否设置编码])`
+- [zm.FileInit](https://zimaoxy.com/docs/mqscript/zm.fileinit/)　初始化设置File参数　`结果 = zm.FileInit(属性表)`
+- [zm.FileLinesNumber](https://zimaoxy.com/docs/mqscript/zm.filelinesnumber/)　获取文件总行数　`结果 = zm.FileLinesNumber(文件路径)`
+- [zm.FileLoadINI](https://zimaoxy.com/docs/mqscript/zm.fileloadini/)　加载并解析INI　`结果 = zm.FileLoadINI(INI路径[, 文件编码][, 自动转换类型])`
+- [zm.FileRead](https://zimaoxy.com/docs/mqscript/zm.fileread/)　读取文本文件　`结果 = zm.FileRead(文件路径[, 文件编码])`
+- [zm.FileReadBinary](https://zimaoxy.com/docs/mqscript/zm.filereadbinary/)　读取二进制文件　`结果 = zm.FileReadBinary(文件路径)`
+- [zm.FileReadBinaryBase64](https://zimaoxy.com/docs/mqscript/zm.filereadbinarybase64/)　以Base64读取二进制文件　`结果 = zm.FileReadBinaryBase64(路径)`
+- [zm.FileReadForm](https://zimaoxy.com/docs/mqscript/zm.filereadform/)　读取文本文件表格　`结果 = zm.FileReadForm(文件路径, 分隔符[, 文件编码])`
+- [zm.FileReadLine](https://zimaoxy.com/docs/mqscript/zm.filereadline/)　读取指定行文本　`结果 = zm.FileReadLine(文本路径, 指定行[, 文件编码])`
+- [zm.FileReadLines](https://zimaoxy.com/docs/mqscript/zm.filereadlines/)　读取文本数组　`结果 = zm.FileReadLines(文件路径[, 文件编码])`
+- [zm.FileReplaceLine](https://zimaoxy.com/docs/mqscript/zm.filereplaceline/)　替换指定行文本　`结果 = zm.FileReplaceLine(文件路径, 指定行, 文本内容, ...)`
+- [zm.FileSaveINI](https://zimaoxy.com/docs/mqscript/zm.filesaveini/)　保存INI文件　`结果 = zm.FileSaveINI(INI路径, INI数据[, 文件编码])`
+- [zm.FileTemp](https://zimaoxy.com/docs/mqscript/zm.filetemp/)　生成一个临时文件路径　`结果 = zm.FileTemp([文件名])`
+- [zm.FileWrite](https://zimaoxy.com/docs/mqscript/zm.filewrite/)　覆盖写入文本　`结果 = zm.FileWrite(文件路径, 文本内容, ...)`
+- [zm.FileWriteAppend](https://zimaoxy.com/docs/mqscript/zm.filewriteappend/)　追加写入文本　`结果 = zm.FileWriteAppend(文件路径, 文本内容, ...)`
+- [zm.FileWriteBinary](https://zimaoxy.com/docs/mqscript/zm.filewritebinary/)　写入二进制文件　`结果 = zm.FileWriteBinary(文件路径, 二进制文本)`
+- [zm.FileWriteBinaryBase64](https://zimaoxy.com/docs/mqscript/zm.filewritebinarybase64/)　覆盖写入Base64解密二进制　`结果 = zm.FileWriteBinaryBase64(路径, Base64文本)`
+- [zm.FileWriteForm](https://zimaoxy.com/docs/mqscript/zm.filewriteform/)　写入文本表格　`结果 = zm.FileWriteForm(文件路径, 表格内容, 分隔符)`
+- [zm.FileWriteLine](https://zimaoxy.com/docs/mqscript/zm.filewriteline/)　插入指定行文本　`结果 = zm.FileWriteLine(文件路径, 指定行, 文本内容, ...)`
+- [zm.FindCmpPC](https://zimaoxy.com/docs/mqscript/zm.findcmppc/)　超级查找对比图色　`结果 = zm.FindCmpPC([对象][x1, y1, x2, y2, ][图色数据][, 方向][, 相似度[, 智能相似度[, 相似度步长]]][, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.FindCmpPCTable](https://zimaoxy.com/docs/mqscript/zm.findcmppctable/)　遍历超级查找对比图色　`结果 = zm.FindCmpPCTable(对象)`
+- [zm.FindCmpPCTap](https://zimaoxy.com/docs/mqscript/zm.findcmppctap/)　超级查找对比图色点击　`结果 = zm.FindCmpPCTap([对象][x1, y1, x2, y2, ][图色数据][, 方向][, 相似度[, 智能相似度[, 相似度步长]]][, 查找超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.FindColor](https://zimaoxy.com/docs/mqscript/zm.findcolor/)　超级找色　`序号坐标颜色 = zm.FindColor([对象,][x1,y1,x2,y2,][颜色][,方向][,相似度[,智能相似度[,相似度步长]]][,查找次数][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindColorEx](https://zimaoxy.com/docs/mqscript/zm.findcolorex/)　超级找色返回所有坐标　`结果 = zm.FindColorEx([对象][x1, y1, x2, y2, ]颜色[, 相似度[, 智能相似度[, 相似度步长]]][, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.FindColorTable](https://zimaoxy.com/docs/mqscript/zm.findcolortable/)　超级找色遍历　`结果 = zm.FindColorTable(对象table)`
+- [zm.FindColorTap](https://zimaoxy.com/docs/mqscript/zm.findcolortap/)　超级找色点击　`序号坐标颜色 = zm.FindColorTap([对象,][x1,y1,x2,y2,][颜色][,方向][,相似度[,智能相似度[,相似度步长]]][,查找次数][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindMultiColor](https://zimaoxy.com/docs/mqscript/zm.findmulticolor/)　超级多点找色　`序号坐标颜色 = zm.FindMultiColor([对象,][x1,y1,x2,y2,][第一点颜色,偏移颜色组][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindMultiColorEx](https://zimaoxy.com/docs/mqscript/zm.findmulticolorex/)　超级多点找色返回所有坐标　`序号坐标颜色 = zm.FindMultiColorEx([对象,][x1,y1,x2,y2,][第一点颜色,偏移颜色组][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击坐标][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindMultiColorTable](https://zimaoxy.com/docs/mqscript/zm.findmulticolortable/)　超级多点找色遍历　`结果 = zm.FindMultiColorTable(对象table)`
+- [zm.FindMultiColorTap](https://zimaoxy.com/docs/mqscript/zm.findmulticolortap/)　超级多点找色点击　`序号坐标颜色 = zm.FindMultiColorTap([对象,][x1,y1,x2,y2,][第一点颜色,偏移颜色组][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindPic](https://zimaoxy.com/docs/mqscript/zm.findpic/)　超级找图　`序号坐标图片名 = zm.FindPic([对象,][x1,y1,x2,y2,][图片][,偏色][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindPicEx](https://zimaoxy.com/docs/mqscript/zm.findpicex/)　超级找图返回所有坐标　`结果 = zm.FindPicEx([对象,][x1,y1,x2,y2,][图片][,偏色][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindPicExA](https://zimaoxy.com/docs/mqscript/zm.findpicexa/)　超级找图返回所有坐标(Image版)　`结果 = zm.FindPicExA([对象,][x1,y1,x2,y2,][图片][,偏色][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindPicTable](https://zimaoxy.com/docs/mqscript/zm.findpictable/)　超级找图遍历　`结果 = zm.FindPicTable(对象table)`
+- [zm.FindPicTap](https://zimaoxy.com/docs/mqscript/zm.findpictap/)　超级找图点击　`序号坐标图片名 = zm.FindPicTap([对象,][x1,y1,x2,y2,][图片][,偏色][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindStr](https://zimaoxy.com/docs/mqscript/zm.findstr/)　超级找字　`序号与坐标 = zm.FindStr([对象,][x1,y1,x2,y2,][文字][,颜色][,相似度[,智能相似度[,相似度步长]]][,超时时间][,字库文件名][,字库序号][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindStrBaiDu](https://zimaoxy.com/docs/mqscript/zm.findstrbaidu/)　百度云找字　`结果 = zm.FindStrBaiDu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.FindStrTable](https://zimaoxy.com/docs/mqscript/zm.findstrtable/)　超级找字遍历　`结果 = zm.FindStrTable(对象table)`
+- [zm.FindStrTableBaiDu](https://zimaoxy.com/docs/mqscript/zm.findstrtablebaidu/)　百度云找字遍历　`结果 = zm.FindStrTableBaiDu([对象table])`
+- [zm.FindStrTableYouTu](https://zimaoxy.com/docs/mqscript/zm.findstrtableyoutu/)　优图找字遍历　`结果 = zm.FindStrTableYouTu([对象table])`
+- [zm.FindStrTap](https://zimaoxy.com/docs/mqscript/zm.findstrtap/)　超级找字点击　`序号与坐标 = zm.FindStrTap([对象,][x1,y1,x2,y2,][文字][,颜色][,相似度[,智能相似度[,相似度步长]]][,超时时间][,字库文件名][,字库序号][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])`
+- [zm.FindStrTapBaiDu](https://zimaoxy.com/docs/mqscript/zm.findstrtapbaidu/)　百度云找字点击　`结果 = zm.FindStrTapBaiDu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.FindStrTapYouTu](https://zimaoxy.com/docs/mqscript/zm.findstrtapyoutu/)　优图找字点击　`结果 = zm.FindStrTapYouTu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.FindStrYouTu](https://zimaoxy.com/docs/mqscript/zm.findstryoutu/)　优图找字　`结果 = zm.FindStrYouTu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])`
+- [zm.GetGateway](https://zimaoxy.com/docs/mqscript/zm.getgateway/)　获取默认网关地址　`结果 = zm.GetGateway()`
+- [zm.GetIPNet](https://zimaoxy.com/docs/mqscript/zm.getipnet/)　获取外网IP　`结果 = zm.GetIPNet([返回格式[, 接口[, 缓存 ] ] ])`
+- [zm.GetLuaVersion](https://zimaoxy.com/docs/mqscript/zm.getluaversion/)　获取Lua版本　`结果 = zm.GetLuaVersion()`
+- [zm.GetNetworkTime](https://zimaoxy.com/docs/mqscript/zm.getnetworktime/)　获取精准网络时间　`结果 = zm.GetNetworkTime([格式[, 接口] ])`
+- [zm.GetPicSize](https://zimaoxy.com/docs/mqscript/zm.getpicsize/)　获取图片宽高　`结果 = zm.GetPicSize(图片路径)`
+- [zm.GetPixelHSV](https://zimaoxy.com/docs/mqscript/zm.getpixelhsv/)　得到指定点HSV颜色　`结果 = zm.GetPixelHSV(横坐标x, 纵坐标y[, hsv数组])`
+- [zm.GetScreenScale](https://zimaoxy.com/docs/mqscript/zm.getscreenscale/)　获取超级缩放状态　`结果 = zm.GetScreenScale()`
+- [zm.GetScriptMemory](https://zimaoxy.com/docs/mqscript/zm.getscriptmemory/)　获取脚本占用内存　`结果 = zm.GetScriptMemory()`
+- [zm.GetUIValue](https://zimaoxy.com/docs/mqscript/zm.getuivalue/)　读取UI控件值　`结果 = zm.GetUIValue(控件名)`
+- [zm.GetVersion](https://zimaoxy.com/docs/mqscript/zm.getversion/)　获取插件版本　`结果 = zm.GetVersion()`
+- [zm.HSVToRGB](https://zimaoxy.com/docs/mqscript/zm.hsvtorgb/)　HSV转RGB　`结果 = zm.HSVToRGB(HSV[, 是否BGR])`
+- [zm.HttpDownload](https://zimaoxy.com/docs/mqscript/zm.httpdownload/)　下载文件　`结果 = zm.HttpDownload([对象][网址][,保存路径][,提交cookie][,请求头信息][,自定义])`
+- [zm.HttpGet](https://zimaoxy.com/docs/mqscript/zm.httpget/)　获取网页源码　`结果 = zm.HttpGet([对象][网址][,网页编码][,保存cookie][,提交cookie][,请求头信息][,自定义])`
+- [zm.HttpPost](https://zimaoxy.com/docs/mqscript/zm.httppost/)　提交网页数据　`结果 = zm.HttpPost([对象][网址][,提交数据][,网页编码][,保存cookie][,提交cookie][,请求头信息][,自定义])`
+- [zm.Init](https://zimaoxy.com/docs/mqscript/zm.init/)　初始化插件环境　`结果 = zm.Init()`
+- [zm.InitBase64](https://zimaoxy.com/docs/mqscript/zm.initbase64/)　初始化Base64模式　`结果 = zm.InitBase64([字符表[, 填充符]])`
+- [zm.IsDisplayDead](https://zimaoxy.com/docs/mqscript/zm.isdisplaydead/)　是否卡屏　`结果 = zm.IsDisplayDead(x1, y1, x2, y2, 时长[, 相似度][, 判断间隔][, 判断模式])`
+- [zm.KeyPress](https://zimaoxy.com/docs/mqscript/zm.keypress/)　超级按键　`结果 = zm.KeyPress([对象][按键[, 间隔毫秒[, 随机毫秒]]][, 显示日志][, 输出行号][, 备注])`
+- [zm.KeyPressCopy](https://zimaoxy.com/docs/mqscript/zm.keypresscopy/)　按下复制键　`结果 = zm.KeyPressCopy(是否关闭菜单)`
+- [zm.KeyPressCut](https://zimaoxy.com/docs/mqscript/zm.keypresscut/)　按下剪贴键　`结果 = zm.KeyPressCut(是否关闭菜单)`
+- [zm.KeyPressDel](https://zimaoxy.com/docs/mqscript/zm.keypressdel/)　按下删除键　`结果 = zm.KeyPressDel([方向])`
+- [zm.KeyPressPaste](https://zimaoxy.com/docs/mqscript/zm.keypresspaste/)　按下粘贴键　`结果 = zm.KeyPressPaste(是否关闭菜单)`
+- [zm.KeyPressScreenShot](https://zimaoxy.com/docs/mqscript/zm.keypressscreenshot/)　按下截图键　`结果 = zm.KeyPressScreenShot([截图文件夹][, 保存路径])`
+- [zm.KeyPressSelectAll](https://zimaoxy.com/docs/mqscript/zm.keypressselectall/)　按下全选键　`结果 = zm.KeyPressSelectAll([是否关闭菜单])`
+- [zm.KeyPressStr](https://zimaoxy.com/docs/mqscript/zm.keypressstr/)　模拟按键输入　`结果 = zm.KeyPressStr(按键字符串[, 间隔毫秒])`
+- [zm.KeyPressSwitch](https://zimaoxy.com/docs/mqscript/zm.keypressswitch/)　打开运行程序列表　`结果 = zm.KeyPressSwitch()`
+- [zm.LTrim](https://zimaoxy.com/docs/mqscript/zm.ltrim/)　删除前导字符　`结果 = zm.LTrim(原字符串[, 前导字符])`
+- [zm.NetDataClear](https://zimaoxy.com/docs/mqscript/zm.netdataclear/)　清空数据　`结果 = zm.NetDataClear([数据表名])`
+- [zm.NetDataCount](https://zimaoxy.com/docs/mqscript/zm.netdatacount/)　网络数据行数　`结果 = zm.NetDataCount([数据表名])`
+- [zm.NetDataDel](https://zimaoxy.com/docs/mqscript/zm.netdatadel/)　删除网络数据　`结果 = zm.NetDataDel(键名[, 数据表名])`
+- [zm.NetDataGet](https://zimaoxy.com/docs/mqscript/zm.netdataget/)　获取网络数据　`结果 = zm.NetDataGet(键名[, 数据表名][, 是否删除])`
+- [zm.NetDataGetRows](https://zimaoxy.com/docs/mqscript/zm.netdatagetrows/)　获取多行网络数据　`结果 = zm.NetDataGetRows(行数[, 起始行][, 数据表名][, 是否删除])`
+- [zm.NetDataInit](https://zimaoxy.com/docs/mqscript/zm.netdatainit/)　初始化网络数据　`结果 = zm.NetDataInit([网址][, 数据表名[, 通信密钥]][, 是否清空][, 超时时间])`
+- [zm.NetDataQuery](https://zimaoxy.com/docs/mqscript/zm.netdataquery/)　执行SQL语句　`结果 = zm.NetDataQuery(SQL)`
+- [zm.NetDataSet](https://zimaoxy.com/docs/mqscript/zm.netdataset/)　设置网络数据　`结果 = zm.NetDataSet(键名, 键值[, 数据表名])`
+- [zm.NumToStr](https://zimaoxy.com/docs/mqscript/zm.numtostr/)　数值转字符串　`结果 = zm.NumToStr(数值)`
+- [zm.OcrBaiDu](https://zimaoxy.com/docs/mqscript/zm.ocrbaidu/)　百度云通用文字识别　`结果 = zm.OcrBaiDu([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuAll](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduall/)　百度云文字识别　`结果 = zm.OcrBaiDuAll([x1, y1, x2, y2][, 图片路径])`
+- [zm.OcrBaiDuBankCard](https://zimaoxy.com/docs/mqscript/zm.ocrbaidubankcard/)　百度云银行卡识别　`结果 = zm.OcrBaiDuBankCard([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuBusiness](https://zimaoxy.com/docs/mqscript/zm.ocrbaidubusiness/)　百度云营业执照识别　`结果 = zm.OcrBaiDuBusiness([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuDriving](https://zimaoxy.com/docs/mqscript/zm.ocrbaidudriving/)　百度云驾驶证识别　`结果 = zm.OcrBaiDuDriving([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuForm](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduform/)　百度云表格文字识别　`结果 = zm.OcrBaiDuForm([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuHandWriting](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduhandwriting/)　百度云手写识别　`结果 = zm.OcrBaiDuHandWriting([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrBaiDuIDCard](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduidcard/)　百度云身份证识别　`结果 = zm.OcrBaiDuIDCard(正背面, [x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuInit](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduinit/)　设置百度云文字识别　`结果 = zm.OcrBaiDuInit([高级属性, ][apikey, seckey][, 图片朝向][, posturl])`
+- [zm.OcrBaiDuNumbers](https://zimaoxy.com/docs/mqscript/zm.ocrbaidunumbers/)　百度云数字识别　`结果 = zm.OcrBaiDuNumbers([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrBaiDuPlate](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduplate/)　百度云车牌识别　`结果 = zm.OcrBaiDuPlate([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuQRCode](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduqrcode/)　百度云二维码识别　`结果 = zm.OcrBaiDuQRCode([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuReceipt](https://zimaoxy.com/docs/mqscript/zm.ocrbaidureceipt/)　百度云通用票据识别　`结果 = zm.OcrBaiDuReceipt([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrBaiDuVehicle](https://zimaoxy.com/docs/mqscript/zm.ocrbaiduvehicle/)　百度云行驶证识别　`结果 = zm.OcrBaiDuVehicle(正背面, [x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrNumbers](https://zimaoxy.com/docs/mqscript/zm.ocrnumbers/)　免字库识别数字　`结果 = zm.OcrNumbers(x1, y1, x2, y2, 颜色, 识别模式, 旋转方向)`
+- [zm.OcrYouDao](https://zimaoxy.com/docs/mqscript/zm.ocryoudao/)　有道智云OCR　`结果 = zm.OcrYouDao([x1, y1, x2, y2][, 图片路径][, 返回json])`
+- [zm.OcrYouDaoInit](https://zimaoxy.com/docs/mqscript/zm.ocryoudaoinit/)　设置有道智云OCR　`结果 = zm.OcrYouDaoInit([列表, ][应用ID, 应用密钥])`
+- [zm.OcrYouTu](https://zimaoxy.com/docs/mqscript/zm.ocryoutu/)　优图通用OCR　`结果 = zm.OcrYouTu([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrYouTuBankCard](https://zimaoxy.com/docs/mqscript/zm.ocryoutubankcard/)　优图银行卡OCR　`结果 = zm.OcrYouTuBankCard([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrYouTuBC](https://zimaoxy.com/docs/mqscript/zm.ocryoutubc/)　优图名片OCR　`结果 = zm.OcrYouTuBC([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrYouTuBusiness](https://zimaoxy.com/docs/mqscript/zm.ocryoutubusiness/)　优图营业执照OCR　`结果 = zm.OcrYouTuBusiness([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrYouTuDriverLicense](https://zimaoxy.com/docs/mqscript/zm.ocryoutudriverlicense/)　优图行驶证驾驶证OCR　`结果 = zm.OcrYouTuDriverLicense(类型, [x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrYouTuHandWriting](https://zimaoxy.com/docs/mqscript/zm.ocryoutuhandwriting/)　优图手写OCR　`结果 = zm.OcrYouTuHandWriting([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrYouTuIDCard](https://zimaoxy.com/docs/mqscript/zm.ocryoutuidcard/)　优图身份证OCR　`结果 = zm.OcrYouTuIDCard(正反面, [x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OcrYouTuInit](https://zimaoxy.com/docs/mqscript/zm.ocryoutuinit/)　初始化优图OCR　`结果 = zm.OcrYouTuInit(AppID, AppKey)`
+- [zm.OcrYouTuPlate](https://zimaoxy.com/docs/mqscript/zm.ocryoutuplate/)　优图车牌OCR　`结果 = zm.OcrYouTuPlate([x1, y1, x2, y2][图片路径][, 返回json])`
+- [zm.OpenURL](https://zimaoxy.com/docs/mqscript/zm.openurl/)　打开网页　`结果 = zm.OpenURL(网址[, 自动补全])`
+- [zm.PCall](https://zimaoxy.com/docs/mqscript/zm.pcall/)　保护执行函数　`结果 = zm.PCall(执行函数名[, 任意数量参数][, 错误处理函数名[, 任意数量参数][, 必定执行函数名[, 任意数量参数] ] ])`
+- [zm.PosExclude](https://zimaoxy.com/docs/mqscript/zm.posexclude/)　排除指定范围坐标　`结果 = zm.PosExclude(原坐标数组, x1, y1[, 半径或x2[, y2]])`
+- [zm.PosInclude](https://zimaoxy.com/docs/mqscript/zm.posinclude/)　获取包含范围坐标　`结果 = zm.PosInclude(原坐标数组, x1, y1[, 半径或x2[, y2]])`
+- [zm.PosSort](https://zimaoxy.com/docs/mqscript/zm.possort/)　坐标排序　`结果 = zm.PosSort(坐标数组[, x, y][, 是否降序])`
+- [zm.RegExMatch](https://zimaoxy.com/docs/mqscript/zm.regexmatch/)　正则匹配　`结果 = zm.RegExMatch(源字符串, 正则表达式[, 返回表])`
+- [zm.RegExMatchEx](https://zimaoxy.com/docs/mqscript/zm.regexmatchex/)　正则子匹配　`结果 = zm.RegExMatchEx(源字符串, 正则表达式[, 返回表])`
+- [zm.RegExMatchExSingle](https://zimaoxy.com/docs/mqscript/zm.regexmatchexsingle/)　单个正则子匹配　`结果 = zm.RegExMatchExSingle(源字符串, 正则表达式[, 序号])`
+- [zm.RegExMatchSingle](https://zimaoxy.com/docs/mqscript/zm.regexmatchsingle/)　单个正则匹配　`结果 = zm.RegExMatchSingle(源字符串, 正则表达式[, 序号])`
+- [zm.RegExReplace](https://zimaoxy.com/docs/mqscript/zm.regexreplace/)　正则替换　`结果 = zm.RegExReplace(源字符串, 正则表达式, 替换内容[, 替换次数])`
+- [zm.ResetScreenScale](https://zimaoxy.com/docs/mqscript/zm.resetscreenscale/)　取消超级缩放　`结果 = zm.ResetScreenScale()`
+- [zm.RGBToBGR](https://zimaoxy.com/docs/mqscript/zm.rgbtobgr/)　RGB转BGR　`结果 = zm.RGBToBGR(RGB)`
+- [zm.RGBToColor](https://zimaoxy.com/docs/mqscript/zm.rgbtocolor/)　合成RGB颜色　`结果 = zm.RGBToColor(r, g, b)`
+- [zm.RGBToHSV](https://zimaoxy.com/docs/mqscript/zm.rgbtohsv/)　RGB转HSV　`结果 = zm.RGBToHSV(RGB[, 是否BGR])`
+- [zm.RndArrElement](https://zimaoxy.com/docs/mqscript/zm.rndarrelement/)　随机数组元素　`结果 = zm.RndArrElement(一维数组[, 起始下标[, 终止下标]])`
+- [zm.RndInitSeed](https://zimaoxy.com/docs/mqscript/zm.rndinitseed/)　初始化随机种子　`结果 = zm.RndInitSeed([种子])`
+- [zm.RndInitSeedNet](https://zimaoxy.com/docs/mqscript/zm.rndinitseednet/)　初始化随机种子网络版　`结果 = zm.RndInitSeedNet([接口])`
+- [zm.RndName](https://zimaoxy.com/docs/mqscript/zm.rndname/)　随机取姓名　`结果 = zm.RndName([性别])`
+- [zm.RndNum](https://zimaoxy.com/docs/mqscript/zm.rndnum/)　随机整数　`结果 = zm.RndNum(m, n)`
+- [zm.RndPos](https://zimaoxy.com/docs/mqscript/zm.rndpos/)　随机坐标　`结果 = zm.RndPos([x,y,...][坐标数组,...])`
+- [zm.RndStr](https://zimaoxy.com/docs/mqscript/zm.rndstr/)　随机字符串　`结果 = zm.RndStr(个数[, 随机池[, 模式]])`
+- [zm.RndUniqueArr](https://zimaoxy.com/docs/mqscript/zm.rnduniquearr/)　不重复随机数　`结果 = zm.RndUniqueArr([数组,][ 最小值, 最大值,] 个数)`
+- [zm.RTrim](https://zimaoxy.com/docs/mqscript/zm.rtrim/)　删除后导字符　`结果 = zm.RTrim(原字符串[, 后导字符])`
+- [zm.SetCmpColorEx](https://zimaoxy.com/docs/mqscript/zm.setcmpcolorex/)　设置CmpColorEx默认参数　`默认值 = zm.SetCmpColorEx(属性表)`
+- [zm.SetDelay](https://zimaoxy.com/docs/mqscript/zm.setdelay/)　设置超级延时　`结果 = zm.SetDelay(属性表)`
+- [zm.SetFindColor](https://zimaoxy.com/docs/mqscript/zm.setfindcolor/)　设置FindColor默认参数　`默认值 = zm.SetFindColor(属性表)`
+- [zm.SetFindMultiColor](https://zimaoxy.com/docs/mqscript/zm.setfindmulticolor/)　设置FindMultiColor默认参数　`默认值 = zm.SetFindMultiColor(属性表)`
+- [zm.SetFindPic](https://zimaoxy.com/docs/mqscript/zm.setfindpic/)　设置FindPic默认参数　`默认值 = zm.SetFindPic(属性表)`
+- [zm.SetFindStr](https://zimaoxy.com/docs/mqscript/zm.setfindstr/)　设置FindStr默认参数　`默认值 = zm.SetFindStr(属性表)`
+- [zm.SetKeyPress](https://zimaoxy.com/docs/mqscript/zm.setkeypress/)　设置超级按键　`结果 = zm.SetKeyPress(属性表)`
+- [zm.SetPCall](https://zimaoxy.com/docs/mqscript/zm.setpcall/)　设置保护执行日志路径　`结果 = zm.SetPCall(日志路径)`
+- [zm.SetScreenScale](https://zimaoxy.com/docs/mqscript/zm.setscreenscale/)　超级缩放　`结果 = zm.SetScreenScale(开发宽度, 开发高度[, 输出缩放])`
+- [zm.SetShowLog](https://zimaoxy.com/docs/mqscript/zm.setshowlog/)　设置日志输出　`默认值 = zm.SetShowLog(显示隐藏)`
+- [zm.SetTap](https://zimaoxy.com/docs/mqscript/zm.settap/)　设置超级点击　`结果 = zm.SetTap(属性表)`
+- [zm.ShowMessage](https://zimaoxy.com/docs/mqscript/zm.showmessage/)　超级浮窗　`结果 = zm.ShowMessage(信息[, 显示时长][, x, y][, 倒计间隔])`
+- [zm.SnapShot](https://zimaoxy.com/docs/mqscript/zm.snapshot/)　无限截图　`结果 = zm.SnapShot(截图目录[, 文件名规则][, x1, y1, x2, y2][, 压缩比率])`
+- [zm.SpeechSsYouTu](https://zimaoxy.com/docs/mqscript/zm.speechssyoutu/)　优图语音合成播放　`结果 = zm.SpeechSsYouTu(文本内容[, 是否播放[, 是否删除]])`
+- [zm.SpeechSsYouTuInit](https://zimaoxy.com/docs/mqscript/zm.speechssyoutuinit/)　初始化优图语音合成　`结果 = zm.SpeechSsYouTuInit([高级属性][AppID, AppKey])`
+- [zm.Split](https://zimaoxy.com/docs/mqscript/zm.split/)　超级分割　`结果 = zm.Split(原内容, 分隔符[, 模式匹配[, 转数值型] ])`
+- [zm.SQLiteAddField](https://zimaoxy.com/docs/mqscript/zm.sqliteaddfield/)　追加SQLite3字段　`结果 = zm.SQLiteAddField(数据库路径, 表名, 字段名)`
+- [zm.SQLiteCreateTbl](https://zimaoxy.com/docs/mqscript/zm.sqlitecreatetbl/)　创建SQLite3数据表　`结果 = zm.SQLiteCreateTbl(数据库路径, 表名, 字段[, 扩展])`
+- [zm.SQLiteDelete](https://zimaoxy.com/docs/mqscript/zm.sqlitedelete/)　删除SQLite3数据　`结果 = zm.SQLiteDelete(数据库路径, 数据表名, 条件[, 数量])`
+- [zm.SQLiteDropTbl](https://zimaoxy.com/docs/mqscript/zm.sqlitedroptbl/)　删除SQLite3数据表　`结果 = zm.SQLiteDropTbl(数据库路径, 表名[, 扩展])`
+- [zm.SQLiteExecute](https://zimaoxy.com/docs/mqscript/zm.sqliteexecute/)　执行SQL语句　`结果 = zm.SQLiteExecute(数据库路径, SQL语句)`
+- [zm.SQLiteInsert](https://zimaoxy.com/docs/mqscript/zm.sqliteinsert/)　插入SQLite3数据　`结果 = zm.SQLiteInsert(数据库路径, 数据表名, 数据[, 值])`
+- [zm.SQLiteSelect](https://zimaoxy.com/docs/mqscript/zm.sqliteselect/)　查询SQLite3数据　`结果 = zm.SQLiteSelect(数据库路径, 数据表名, 字段[, 条件][, 数量[, 序号]])`
+- [zm.SQLiteUpdate](https://zimaoxy.com/docs/mqscript/zm.sqliteupdate/)　更新SQLite3数据　`结果 = zm.SQLiteUpdate(数据库路径, 数据表名, 数据, 条件)`
+- [zm.SQLiteVersion](https://zimaoxy.com/docs/mqscript/zm.sqliteversion/)　获取SQLite版本　`结果 = zm.SQLiteVersion()`
+- [zm.Swipe](https://zimaoxy.com/docs/mqscript/zm.swipe/)　超级划动　`结果 = zm.Swipe(横坐标x1, 纵坐标y1, 横坐标x2, 纵坐标y2[, 划动耗时[, 轨迹次数]][, 按住时间][, 模式][, 禁用轨迹])`
+- [zm.SwipeEx](https://zimaoxy.com/docs/mqscript/zm.swipeex/)　多次划动　`结果 = zm.SwipeEx([xy, ...][, 偏移量][, 划动耗时[, 轨迹次数]][, 按住时间][, 模式][, 禁用轨迹])`
+- [zm.TableClear](https://zimaoxy.com/docs/mqscript/zm.tableclear/)　清空表　`结果 = zm.TableClear(表)`
+- [zm.TableIsEmpty](https://zimaoxy.com/docs/mqscript/zm.tableisempty/)　Table是否为空　`结果 = zm.TableIsEmpty(任意表)`
+- [zm.TableIsSame](https://zimaoxy.com/docs/mqscript/zm.tableissame/)　表成员是否相同　`结果 = zm.TableIsSame(表1, 表2)`
+- [zm.TableUnpack](https://zimaoxy.com/docs/mqscript/zm.tableunpack/)　数组解包　`结果 = zm.TableUnpack([数组, ...][, 起始[, 终止]])`
+- [zm.Tap](https://zimaoxy.com/docs/mqscript/zm.tap/)　超级点击　`结果 = zm.Tap([对象,][坐标字符串][,x, y][, rx, ry][, 延时毫秒][, 禁用随机][, 显示日志][, 输出行号][, 备注])`
+- [zm.TCPClose](https://zimaoxy.com/docs/mqscript/zm.tcpclose/)　关闭TCP连接　`结果 = zm.TCPClose()`
+- [zm.TCPConnect](https://zimaoxy.com/docs/mqscript/zm.tcpconnect/)　连接TCP服务端　`结果 = zm.TCPConnect(目标IP, 目标端口[, 超时时间])`
+- [zm.TCPReceive](https://zimaoxy.com/docs/mqscript/zm.tcpreceive/)　接收TCP数据　`结果 = zm.TCPReceive([超时时间[, 接收模式]])`
+- [zm.TCPSend](https://zimaoxy.com/docs/mqscript/zm.tcpsend/)　发送TCP数据　`结果 = zm.TCPSend(数据[, 超时时间[, 追加换行符]])`
+- [zm.ThreadStatus](https://zimaoxy.com/docs/mqscript/zm.threadstatus/)　获取线程状态　`结果 = zm.ThreadStatus(线程ID)`
+- [zm.ThreadWait](https://zimaoxy.com/docs/mqscript/zm.threadwait/)　等待线程　`结果 = zm.ThreadWait(线程ID[, 超时时间])`
+- [zm.TimeAdd](https://zimaoxy.com/docs/mqscript/zm.timeadd/)　时间计算　`结果 = zm.TimeAdd([时间, ]数值[, 单位])`
+- [zm.TimeDiff](https://zimaoxy.com/docs/mqscript/zm.timediff/)　计算时间差　`结果 = zm.TimeDiff(时间1[, 时间2][, 单位][, 是否取整])`
+- [zm.Timestamp](https://zimaoxy.com/docs/mqscript/zm.timestamp/)　转时间戳　`结果 = zm.Timestamp([时间])`
+- [zm.TracePrint](https://zimaoxy.com/docs/mqscript/zm.traceprint/)　超级调试输出　`结果 = zm.TracePrint(...)`
+- [zm.TranslateError](https://zimaoxy.com/docs/mqscript/zm.translateerror/)　翻译错误　`结果 = zm.TranslateError(错误文本)`
+- [zm.Trim](https://zimaoxy.com/docs/mqscript/zm.trim/)　删除前后导字符　`结果 = zm.Trim(原字符串[, 前后导字符])`
+- [zm.Type](https://zimaoxy.com/docs/mqscript/zm.type/)　获取数据类型　`结果 = zm.Type(数据)`
+- [zm.UDPBind](https://zimaoxy.com/docs/mqscript/zm.udpbind/)　绑定UDP　`结果 = zm.UDPBind(IP, 端口[, 超时时间])`
+- [zm.UDPClose](https://zimaoxy.com/docs/mqscript/zm.udpclose/)　关闭UDP　`结果 = zm.UDPClose()`
+- [zm.UDPReceive](https://zimaoxy.com/docs/mqscript/zm.udpreceive/)　接收UDP数据　`结果 = zm.UDPReceive([超时时间])`
+- [zm.UDPSend](https://zimaoxy.com/docs/mqscript/zm.udpsend/)　发送UDP数据　`结果 = zm.UDPSend(数据, IP, 端口)`
+- [zm.UUID](https://zimaoxy.com/docs/mqscript/zm.uuid/)　生成UUID　`结果 = zm.UUID([格式])`
+- [zm.VarInfo](https://zimaoxy.com/docs/mqscript/zm.varinfo/)　获取参数信息　`结果 = zm.VarInfo(...)`
+
+## 紫猫 zmFile（18）
+
+- [zmFile.Bytes](https://zimaoxy.com/docs/mqscript/zmfile.bytes/)　获取文件字节大小　`结果 = zmFile.Bytes(文件路径)`
+- [zmFile.Create](https://zimaoxy.com/docs/mqscript/zmfile.create/)　创建文件　`结果 = zmFile.Create([文件路径])`
+- [zmFile.DeleteLine](https://zimaoxy.com/docs/mqscript/zmfile.deleteline/)　删除指定行　`结果 = zmFile.DeleteLine(文件路径, 指定行)`
+- [zmFile.GetEncoding](https://zimaoxy.com/docs/mqscript/zmfile.getencoding/)　获取读写编码　`结果 = zmFile.GetEncoding([文件路径])`
+- [zmFile.LinesNumber](https://zimaoxy.com/docs/mqscript/zmfile.linesnumber/)　获取文件总行数　`结果 = zmFile.LinesNumber(文件路径)`
+- [zmFile.Read](https://zimaoxy.com/docs/mqscript/zmfile.read/)　读取文本文件　`结果 = zmFile.Read(文件路径[, 文件编码])`
+- [zmFile.ReadBinary](https://zimaoxy.com/docs/mqscript/zmfile.readbinary/)　读取二进制文件　`结果 = zmFile.ReadBinary(文件路径[, 读取长度][, 返回十六进制数组])`
+- [zmFile.ReadForm](https://zimaoxy.com/docs/mqscript/zmfile.readform/)　读取文本表格　`结果 = zmFile.ReadForm(文件路径, 分隔符[, 文件编码])`
+- [zmFile.ReadLine](https://zimaoxy.com/docs/mqscript/zmfile.readline/)　读取指定行　`结果 = zmFile.ReadLine(文件路径, 指定行[, 文件编码])`
+- [zmFile.ReadLines](https://zimaoxy.com/docs/mqscript/zmfile.readlines/)　读取文件到数组　`结果 = zmFile.ReadLines(文件路径[, 文件编码])`
+- [zmFile.ReplaceLine](https://zimaoxy.com/docs/mqscript/zmfile.replaceline/)　替换指定行　`结果 = zmFile.ReplaceLine(文件路径, 指定行, 内容[, ...])`
+- [zmFile.SetEncoding](https://zimaoxy.com/docs/mqscript/zmfile.setencoding/)　设置读写编码　`结果 = zmFile.SetEncoding(文件编码[, 文件路径])`
+- [zmFile.Write](https://zimaoxy.com/docs/mqscript/zmfile.write/)　覆盖写入文本　`结果 = zmFile.Write(文件路径, 内容[, ...])`
+- [zmFile.WriteAppend](https://zimaoxy.com/docs/mqscript/zmfile.writeappend/)　追加写入文本　`结果 = zmFile.WriteAppend(文件路径, 内容[, ...])`
+- [zmFile.WriteBinary](https://zimaoxy.com/docs/mqscript/zmfile.writebinary/)　覆盖写入二进制　`结果 = zmFile.WriteBinary(文件路径, 二进制文本)`
+- [zmFile.WriteForm](https://zimaoxy.com/docs/mqscript/zmfile.writeform/)　以表格方式写入　`结果 = zmFile.WriteForm(文件路径, 二维数组, 分隔符)`
+- [zmFile.WriteLine](https://zimaoxy.com/docs/mqscript/zmfile.writeline/)　插入指定行　`结果 = zmFile.WriteLine(文件路径, 指定行, 内容[, ...])`
+- [zmFile.WriteLines](https://zimaoxy.com/docs/mqscript/zmfile.writelines/)　覆盖写入文本数组　`结果 = zmFile.WriteLines(文件路径, 内容数组)`
+
+## 手机版参考（342）
+
+- [Abs](https://zimaoxy.com/docs/mqscript/abs/)　绝对值　`结果 = Abs(数值)`
+- [And](https://zimaoxy.com/docs/mqscript/and/)　逻辑与 And　`结果 = 表达式1 And 表达式2`
+- [Array](https://zimaoxy.com/docs/mqscript/array/)　合成数组　`数组 = Array(元素1, 元素2, ...)`
+- [Asc](https://zimaoxy.com/docs/mqscript/asc/)　获得ANSI码　`结果 = Asc(字符串)`
+- [Atn](https://zimaoxy.com/docs/mqscript/atn/)　反正切　`结果 = Atn(数值)`
+- [Call](https://zimaoxy.com/docs/mqscript/call/)　调用过程　`Call 过程名([自定义参数1, 自定义参数2, ...])`
+- [CatchTouchPoint](https://zimaoxy.com/docs/mqscript/catchtouchpoint/)　获取点击坐标　`结果 = CatchTouchPoint(次数)`
+- [CBool](https://zimaoxy.com/docs/mqscript/cbool/)　转布尔　`结果 = CBool(表达式)`
+- [CDbl](https://zimaoxy.com/docs/mqscript/cdbl/)　转小数　`结果 = CDbl(表达式)`
+- [Chr](https://zimaoxy.com/docs/mqscript/chr/)　获得字符　`结果 = Chr(数值)`
+- [CInt](https://zimaoxy.com/docs/mqscript/cint/)　转整数　`结果 = CInt(表达式)`
+- [ClearKeyChain](https://zimaoxy.com/docs/mqscript/clearkeychain/)　清除钥匙串　`ClearKeyChain 包名`
+- [CLng](https://zimaoxy.com/docs/mqscript/clng/)　转整数　`结果 = CLng(表达式)`
+- [Clone](https://zimaoxy.com/docs/mqscript/clone/)　拷贝数组　`新数组 = Clone(旧数组)`
+- [CmpColor](https://zimaoxy.com/docs/mqscript/cmpcolor/)　对比指定点颜色　`结果 = CmpColor(横坐标x, 纵坐标y, 颜色值, 相似度)`
+- [CmpColorEx](https://zimaoxy.com/docs/mqscript/cmpcolorex/)　对比多个点颜色　`结果 = CmpColorEx(对比颜色组, 相似度)`
+- [ColorDiff](https://zimaoxy.com/docs/mqscript/colordiff/)　获取俩个颜色BGR差值之和　`结果 = ColorDiff(颜色1, 颜色2)`
+- [ColorToRGB](https://zimaoxy.com/docs/mqscript/colortorgb/)　分解颜色成RGB　`ColorToRGB 颜色, R, G, B`
+- [Contacts.Add](https://zimaoxy.com/docs/mqscript/contacts.add/)　添加联系人　`Contacts.Add(姓, 名, 电话号码)`
+- [Contacts.Clear](https://zimaoxy.com/docs/mqscript/contacts.clear/)　清空联系人　`结果 = Contacts.Clear()`
+- [Contacts.Delete](https://zimaoxy.com/docs/mqscript/contacts.delete/)　删除联系人　`Contacts.Delete(电话号码)`
+- [Cos](https://zimaoxy.com/docs/mqscript/cos/)　余弦　`结果 = Cos(弧度)`
+- [CSng](https://zimaoxy.com/docs/mqscript/csng/)　转小数　`结果 = CSng(表达式)`
+- [CStr](https://zimaoxy.com/docs/mqscript/cstr/)　转字符串　`结果 = CStr(表达式)`
+- [Date](https://zimaoxy.com/docs/mqscript/date/)　获得系统日期　`结果 = Date()`
+- [Delay](https://zimaoxy.com/docs/mqscript/delay/)　延时　`Delay 时长`
+- [Device.GetAppType](https://zimaoxy.com/docs/mqscript/device.getapptype/)　识别应用平台类型　`结果 = Device.GetAppType()`
+- [Device.GetBacklightLevel](https://zimaoxy.com/docs/mqscript/device.getbacklightlevel/)　获取屏幕亮度值　`结果 = Device.GetBacklightLevel()`
+- [Device.GetDPI](https://zimaoxy.com/docs/mqscript/device.getdpi/)　获取设备屏幕DPI　`结果 = Device.GetDPI()`
+- [Device.GetIccid](https://zimaoxy.com/docs/mqscript/device.geticcid/)　获取设备SIM卡ID　`结果 = Device.GetIccid()`
+- [Device.GetImsi](https://zimaoxy.com/docs/mqscript/device.getimsi/)　获取设备IMSI号　`结果 = Device.GetImsi()`
+- [Device.GetIP](https://zimaoxy.com/docs/mqscript/device.getip/)　获取设备IP　`结果 = Device.GetIP()`
+- [Device.GetModel](https://zimaoxy.com/docs/mqscript/device.getmodel/)　获取设备型号　`结果 = Device.GetModel()`
+- [Device.GetName](https://zimaoxy.com/docs/mqscript/device.getname/)　获取设备名　`结果 = Device.GetName()`
+- [Device.GetOSType](https://zimaoxy.com/docs/mqscript/device.getostype/)　获取设备类型　`结果 = Device.GetOSType()`
+- [Device.GetVPNStatus](https://zimaoxy.com/docs/mqscript/device.getvpnstatus/)　获取VPN状态　`结果 = Device.GetVPNStatus()`
+- [Device.IsLock](https://zimaoxy.com/docs/mqscript/device.islock/)　是否锁屏　`结果 = Device.IsLock()`
+- [Device.Lock](https://zimaoxy.com/docs/mqscript/device.lock/)　锁屏　`Device.Lock()`
+- [Device.PowerOff](https://zimaoxy.com/docs/mqscript/device.poweroff/)　关机　`Device.PowerOff()`
+- [Device.Reboot](https://zimaoxy.com/docs/mqscript/device.reboot/)　重启设备　`Device.Reboot()`
+- [Device.SetAirplaneMode](https://zimaoxy.com/docs/mqscript/device.setairplanemode/)　飞行模式开关　`结果 = Device.SetAirplaneMode(开关)`
+- [Device.SetAssistiveTouchEnable](https://zimaoxy.com/docs/mqscript/device.setassistivetouchenable/)　小圆点开关　`结果 = Device.SetAssistiveTouchEnable(开关)`
+- [Device.SetAutoLockTime](https://zimaoxy.com/docs/mqscript/device.setautolocktime/)　设置锁屏时间　`Device.SetAutoLockTime(时间)`
+- [Device.SetBacklightLevel](https://zimaoxy.com/docs/mqscript/device.setbacklightlevel/)　设置屏幕亮度值　`Device.SetBacklightLevel(亮度)`
+- [Device.SetBTEnable](https://zimaoxy.com/docs/mqscript/device.setbtenable/)　蓝牙开关　`结果 = Device.SetBTEnable(开关)`
+- [Device.SetCellularDataEnable](https://zimaoxy.com/docs/mqscript/device.setcellulardataenable/)　蜂窝网络开关　`结果 = Device.SetCellularDataEnable(开关)`
+- [Device.SetReduceMotionEnable](https://zimaoxy.com/docs/mqscript/device.setreducemotionenable/)　减弱动效开关　`结果 = Device.SetReduceMotionEnable(开关)`
+- [Device.SetRotationLockEnable](https://zimaoxy.com/docs/mqscript/device.setrotationlockenable/)　锁定设备方向　`结果 = Device.SetRotationLockEnable(开关)`
+- [Device.SetVolumeLevel](https://zimaoxy.com/docs/mqscript/device.setvolumelevel/)　设置所有音量　`Device.SetVolumeLevel(音量)`
+- [Device.SetVPNEnable](https://zimaoxy.com/docs/mqscript/device.setvpnenable/)　VPN开关　`结果 = Device.SetVPNEnable(开关)`
+- [Device.SetWifiEnable](https://zimaoxy.com/docs/mqscript/device.setwifienable/)　无线开关　`结果 = Device.SetWifiEnable(开关)`
+- [Device.UnLock](https://zimaoxy.com/docs/mqscript/device.unlock/)　解锁　`Device.UnLock()`
+- [Dialog.InputBox](https://zimaoxy.com/docs/mqscript/dialog.inputbox/)　弹出输入窗　`结果 = Dialog.InputBox(提示文本)`
+- [Dialog.MsgBox](https://zimaoxy.com/docs/mqscript/dialog.msgbox/)　弹出对话窗　`结果 = Dialog.MsgBox(内容, 按钮)`
+- [Dim](https://zimaoxy.com/docs/mqscript/dim/)　定义变量　`Dim 变量[, 数组(), ...]`
+- [Dir.Copy](https://zimaoxy.com/docs/mqscript/dir.copy/)　复制文件或文件夹　`结果 = Dir.Copy(原路径, 新路径)`
+- [Dir.Create](https://zimaoxy.com/docs/mqscript/dir.create/)　创建文件夹　`结果 = Dir.Create(路径)`
+- [Dir.Delete](https://zimaoxy.com/docs/mqscript/dir.delete/)　删除文件　`结果 = Dir.Delete(路径)`
+- [Dir.Exist](https://zimaoxy.com/docs/mqscript/dir.exist/)　判断文件是否存在　`结果 = Dir.Exist(路径)`
+- [Dir.Move](https://zimaoxy.com/docs/mqscript/dir.move/)　移动文件　`结果 = Dir.Move(原路径, 新路径)`
+- [Dir.Rename](https://zimaoxy.com/docs/mqscript/dir.rename/)　重命名文件　`结果 = Dir.Rename(原路径, 新路径)`
+- [Do](https://zimaoxy.com/docs/mqscript/do/)　循环　`Do … Loop`
+- [Element.Find](https://zimaoxy.com/docs/mqscript/element.find/)　查找指定元素　`结果 = Element.Find(class, text)`
+- [Element.GetAll](https://zimaoxy.com/docs/mqscript/element.getall/)　获取界面元素　`结果 = Element.GetAll()`
+- [Element.GetAllInJson](https://zimaoxy.com/docs/mqscript/element.getallinjson/)　获取界面所有元素　`结果 = Element.GetAllInJson()`
+- [Element.GetText](https://zimaoxy.com/docs/mqscript/element.gettext/)　获取元素文本内容　`结果 = Element.GetText(界面json)`
+- [Element.GetWebView](https://zimaoxy.com/docs/mqscript/element.getwebview/)　获取WEB页面内容　`结果 = Element.GetWebView([JavaScript])`
+- [Element.InjectWebView](https://zimaoxy.com/docs/mqscript/element.injectwebview/)　绑定WEB页面　`结果 = Element.InjectWebView(应用包名)`
+- [EnableFastCapture](https://zimaoxy.com/docs/mqscript/enablefastcapture/)　快速取色(不支持IOS)　`结果 = EnableFastCapture(状态)`
+- [Encode.JsonToTable](https://zimaoxy.com/docs/mqscript/encode.jsontotable/)　将Json转成Table　`结果 = Encode.JsonToTable(Json)`
+- [Encode.Md5](https://zimaoxy.com/docs/mqscript/encode.md5/)　字符串Md5加密　`结果 = Encode.Md5(明文)`
+- [Encode.TableToJson](https://zimaoxy.com/docs/mqscript/encode.tabletojson/)　将Table转成Json　`结果 = Encode.TableToJson(键值表)`
+- [EndScript](https://zimaoxy.com/docs/mqscript/endscript/)　脚本停止运行　`EndScript`
+- [Exp](https://zimaoxy.com/docs/mqscript/exp/)　自然对数的幂次方　`结果 = Exp(数值)`
+- [FindColor](https://zimaoxy.com/docs/mqscript/findcolor/)　寻找颜色　`序号 = FindColor(左上角x, 左上角y, 右下角x, 右下角y, 颜色值, 方向, 相似度, 返回x坐标, 返回y坐标)`
+- [FindMultiColor](https://zimaoxy.com/docs/mqscript/findmulticolor/)　多点找色　`FindMultiColor 左上角x, 左上角y, 右下角x, 右下角y, 第一点颜色, 偏移颜色组, 方向, 相似度, 返回x坐标, 返回y坐标`
+- [FindPic](https://zimaoxy.com/docs/mqscript/findpic/)　找图　`序号 = FindPic(左上角x, 左上角y, 右下角x, 右下角y, 图片, 偏色, 方向, 相似度, 返回x坐标, 返回y坐标)`
+- [FindStr](https://zimaoxy.com/docs/mqscript/findstr/)　区域找字　`序号 = FindStr(左上角x, 左上角y, 右下角x, 右下角y, 文字, 颜色值, 相似度, 返回x坐标, 返回y坐标)`
+- [Fix](https://zimaoxy.com/docs/mqscript/fix/)　取整　`结果 = Fix(数值)`
+- [For](https://zimaoxy.com/docs/mqscript/for/)　循环一定次数　`For i = 起点 To 终点 … Next`
+- [Function](https://zimaoxy.com/docs/mqscript/function/)　函数　`Function 函数名(参数) … End Function`
+- [FW.AddButton](https://zimaoxy.com/docs/mqscript/fw.addbutton/)　创建按钮控件　`结果 = FW.AddButton(父窗口,控件名称,文字内容,x,y,宽,高)`
+- [FW.AddImageView](https://zimaoxy.com/docs/mqscript/fw.addimageview/)　创建图像控件　`结果 = FW.AddImageView(父窗口,控件名称,图片路径,x,y,宽,高)`
+- [FW.AddTextView](https://zimaoxy.com/docs/mqscript/fw.addtextview/)　创建文字框控件　`结果 = FW.AddTextView(父窗口,控件名称,文字内容,x,y,宽,高)`
+- [FW.Close](https://zimaoxy.com/docs/mqscript/fw.close/)　关闭悬浮窗并销毁　`结果 = FW.Close(浮窗名)`
+- [FW.GetEnabled](https://zimaoxy.com/docs/mqscript/fw.getenabled/)　获取可用状态　`结果 = FW.GetEnabled(控件名称)`
+- [FW.GetTextColor](https://zimaoxy.com/docs/mqscript/fw.gettextcolor/)　获取文字颜色　`结果 = FW.GetTextColor(控件名称)`
+- [FW.GetValue](https://zimaoxy.com/docs/mqscript/fw.getvalue/)　获取属性值　`结果 = FW.GetValue(浮窗或控件)`
+- [FW.GetVisible](https://zimaoxy.com/docs/mqscript/fw.getvisible/)　获取显示状态　`结果 = FW.GetVisible(控件名称)`
+- [FW.Hide](https://zimaoxy.com/docs/mqscript/fw.hide/)　悬浮窗隐藏　`结果 = FW.Hide(浮窗名)`
+- [FW.IsTouchMove](https://zimaoxy.com/docs/mqscript/fw.istouchmove/)　设置悬浮窗允许拖动　`结果 = FW.IsTouchMove(浮窗名,锁定状态)`
+- [FW.NewFWindow](https://zimaoxy.com/docs/mqscript/fw.newfwindow/)　创建悬浮窗　`结果 = FW.NewFWindow(浮窗名,x,y,宽,高)`
+- [FW.Opacity](https://zimaoxy.com/docs/mqscript/fw.opacity/)　设置悬浮窗透明度　`结果 = FW.Opacity(浮窗名,透明百分比)`
+- [FW.SetBackColor](https://zimaoxy.com/docs/mqscript/fw.setbackcolor/)　设置背景颜色　`结果 = FW.SetBackColor(控件名称,颜色值)`
+- [FW.SetButton](https://zimaoxy.com/docs/mqscript/fw.setbutton/)　重设按钮控件　`结果 = FW.SetButton(控件名称,文字内容,x,y,宽,高)`
+- [FW.SetEnabled](https://zimaoxy.com/docs/mqscript/fw.setenabled/)　设置可用状态　`结果 = FW.SetEnabled(控件名称, 可用状态)`
+- [FW.SetHeight](https://zimaoxy.com/docs/mqscript/fw.setheight/)　设置高度　`FW.SetHeight 控件名称, 高度`
+- [FW.SetImageView](https://zimaoxy.com/docs/mqscript/fw.setimageview/)　重设图像控件　`结果 = FW.SetImageView(控件名称,图片路径,x,y,宽,高)`
+- [FW.SetLeft](https://zimaoxy.com/docs/mqscript/fw.setleft/)　设置左边位置　`FW.SetLeft 控件名称, 左边位置`
+- [FW.SetOnClick](https://zimaoxy.com/docs/mqscript/fw.setonclick/)　设置单击事件　`结果 = FW.SetOnClick(浮窗或控件, 事件函数名)`
+- [FW.SetOnClose](https://zimaoxy.com/docs/mqscript/fw.setonclose/)　悬浮窗关闭事件　`结果 = FW.SetOnClose(浮窗名, 事件函数名)`
+- [FW.SetOnShow](https://zimaoxy.com/docs/mqscript/fw.setonshow/)　悬浮窗显示事件　`结果 = FW.SetOnShow(浮窗名, 事件函数名)`
+- [FW.SetOnTouch](https://zimaoxy.com/docs/mqscript/fw.setontouch/)　悬浮窗长按事件　`结果 = FW.SetOnTouch(浮窗名, 事件函数名)`
+- [FW.SetOnTouchDown](https://zimaoxy.com/docs/mqscript/fw.setontouchdown/)　悬浮窗按下事件　`结果 = FW.SetOnTouchDown(浮窗名, 事件函数名)`
+- [FW.SetOnTouchMove](https://zimaoxy.com/docs/mqscript/fw.setontouchmove/)　悬浮窗拖动事件　`结果 = FW.SetOnTouchMove(浮窗名, 事件函数名)`
+- [FW.SetOnTouchUp](https://zimaoxy.com/docs/mqscript/fw.setontouchup/)　悬浮窗弹起事件　`结果 = FW.SetOnTouchUp(浮窗名, 事件函数名)`
+- [FW.SetPicture](https://zimaoxy.com/docs/mqscript/fw.setpicture/)　设置背景图片　`结果 = FW.SetPicture(控件名称,图片路径)`
+- [FW.SetSmoothing](https://zimaoxy.com/docs/mqscript/fw.setsmoothing/)　设置悬浮窗倒圆角　`结果 = FW.SetSmoothing(浮窗名,圆角半径)`
+- [FW.SetText](https://zimaoxy.com/docs/mqscript/fw.settext/)　设置文字内容　`结果 = FW.SetText(控件名称,文字内容)`
+- [FW.SetTextColor](https://zimaoxy.com/docs/mqscript/fw.settextcolor/)　设置文字颜色　`结果 = FW.SetTextColor(控件名称,颜色值)`
+- [FW.SetTextSize](https://zimaoxy.com/docs/mqscript/fw.settextsize/)　设置文字大小　`结果 = FW.SetTextSize(控件名称,文字大小)`
+- [FW.SetTextView](https://zimaoxy.com/docs/mqscript/fw.settextview/)　重设文字框控件　`结果 = FW.SetTextView(控件名称,文字内容,x,y,宽,高)`
+- [FW.SetTop](https://zimaoxy.com/docs/mqscript/fw.settop/)　设置上边位置　`FW.SetTop 控件名称, 上边位置`
+- [FW.SetVisible](https://zimaoxy.com/docs/mqscript/fw.setvisible/)　设置显示状态　`结果 = FW.SetVisible(控件名称, 可见状态)`
+- [FW.SetWidth](https://zimaoxy.com/docs/mqscript/fw.setwidth/)　设置宽度　`FW.SetWidth 控件名称, 宽度`
+- [FW.Show](https://zimaoxy.com/docs/mqscript/fw.show/)　显示悬浮窗　`结果 = FW.Show(浮窗名)`
+- [FW.zOrder](https://zimaoxy.com/docs/mqscript/fw.zorder/)　设置悬浮窗显示顺序　`结果 = FW.zOrder(浮窗或控件,是否置前)`
+- [GetAppDataPath](https://zimaoxy.com/docs/mqscript/getappdatapath/)　获取应用存档路径　`路径 = GetAppDataPath(包名)`
+- [GetAppPath](https://zimaoxy.com/docs/mqscript/getapppath/)　获取应用安装路径　`结果 = GetAppPath(包名)`
+- [GetColorNum](https://zimaoxy.com/docs/mqscript/getcolornum/)　获取区域颜色数量　`颜色数量 = GetColorNum(左上角x, 左上角y, 右下角x, 右下角y, 颜色值, 相似度)`
+- [GetDeviceID](https://zimaoxy.com/docs/mqscript/getdeviceid/)　获取设备唯一编号　`编号 = GetDeviceID()`
+- [GetKeepState](https://zimaoxy.com/docs/mqscript/getkeepstate/)　获取保持屏幕状态　`状态 = GetKeepState()`
+- [GetNetType](https://zimaoxy.com/docs/mqscript/getnettype/)　获取网络类型　`结果 = GetNetType()`
+- [GetNetworkTime](https://zimaoxy.com/docs/mqscript/getnetworktime/)　获取网络时间　`结果 = GetNetworkTime()`
+- [GetPixelColor](https://zimaoxy.com/docs/mqscript/getpixelcolor/)　获取指定点颜色　`颜色 = GetPixelColor(横坐标x, 纵坐标y[, 返回类型])`
+- [GetPixelRGB](https://zimaoxy.com/docs/mqscript/getpixelrgb/)　得到指定点RGB三分量　`GetPixelRGB 横坐标x, 纵坐标y, R分量, G分量, B分量`
+- [GetRegKeyInfo](https://zimaoxy.com/docs/mqscript/getregkeyinfo/)　获取注册码备注　`结果 = GetRegKeyInfo()`
+- [GetRemoteConfig](https://zimaoxy.com/docs/mqscript/getremoteconfig/)　获取在线脚本配置(企业版)　`结果 = GetRemoteConfig()`
+- [GetRunningApp](https://zimaoxy.com/docs/mqscript/getrunningapp/)　读取包名列表　`应用数组 = GetRunningApp()`
+- [GetScreenColorDep](https://zimaoxy.com/docs/mqscript/getscreencolordep/)　返回屏幕颜色深度　`色深 = GetScreenColorDep()`
+- [GetScreenRotation](https://zimaoxy.com/docs/mqscript/getscreenrotation/)　获取屏幕旋转方向　`方向 = GetScreenRotation()`
+- [GetScreenX](https://zimaoxy.com/docs/mqscript/getscreenx/)　返回屏幕宽度　`横向分辨率 = GetScreenX()`
+- [GetScreenY](https://zimaoxy.com/docs/mqscript/getscreeny/)　返回屏幕高度　`纵向分辨率 = GetScreenY()`
+- [GetSdcardDir](https://zimaoxy.com/docs/mqscript/getsdcarddir/)　获取SD卡目录　`路径 = GetSdcardDir()`
+- [GetTempDir](https://zimaoxy.com/docs/mqscript/gettempdir/)　获取临时目录　`路径 = GetTempDir()`
+- [Goto](https://zimaoxy.com/docs/mqscript/goto/)　跳转到标记　`Goto 标记`
+- [Hex](https://zimaoxy.com/docs/mqscript/hex/)　转十六进制　`结果 = Hex(数值)`
+- [HideControlBar](https://zimaoxy.com/docs/mqscript/hidecontrolbar/)　隐藏控制台浮窗　`HideControlBar`
+- [If](https://zimaoxy.com/docs/mqscript/if/)　如果..则　`If 条件 Then … End If`
+- [Image.Binaryzation](https://zimaoxy.com/docs/mqscript/image.binaryzation/)　屏幕二值化　`结果 = Image.Binaryzation(x1, y1, x2, y2, 阈值)`
+- [Image.BinaryzationImg](https://zimaoxy.com/docs/mqscript/image.binaryzationimg/)　图片二值化　`结果 = Image.BinaryzationImg(图片路径, 阈值)`
+- [Image.ClearAlbum](https://zimaoxy.com/docs/mqscript/image.clearalbum/)　清空相册　`Image.ClearAlbum()`
+- [Image.FindColorBlock](https://zimaoxy.com/docs/mqscript/image.findcolorblock/)　区域找色块　`结果 = Image.FindColorBlock(左上角x, 左上角y, 右下角x, 右下角y, 颜色, 宽度, 高度, 数量, 方向, 相似度)`
+- [Image.FindMultiColor](https://zimaoxy.com/docs/mqscript/image.findmulticolor/)　多点找色返回全部坐标　`结果 = Image.FindMultiColor(左上角x, 左上角y, 右下角x, 右下角y, 第一点颜色, 偏移颜色组, 方向, 相似度)`
+- [Image.FindPic](https://zimaoxy.com/docs/mqscript/image.findpic/)　区域找图返回所有坐标　`结果 = Image.FindPic(左上角x, 左上角y, 右下角x, 右下角y, 图片路径, 偏色, 方向, 相似度)`
+- [Image.GetPicData](https://zimaoxy.com/docs/mqscript/image.getpicdata/)　获取图片图像数据　`结果 = Image.GetPicData(图片路径)`
+- [Image.GetScreenData](https://zimaoxy.com/docs/mqscript/image.getscreendata/)　获取屏幕图像数据　`结果 = Image.GetScreenData(左上角x, 左上角y, 右下角x, 右下角y)`
+- [Image.OcrText](https://zimaoxy.com/docs/mqscript/image.ocrtext/)　本地OCR文字识别　`结果 = Image.OcrText(x1, y1, x2, y2, 语言, 方向)`
+- [Image.PicFindMultiColor](https://zimaoxy.com/docs/mqscript/image.picfindmulticolor/)　二值化图片区域多点找色　`结果 = Image.PicFindMultiColor(图片路径, x1, y1, x2, y2, 第一个点颜色, 偏移颜色组)`
+- [Image.QrDecode](https://zimaoxy.com/docs/mqscript/image.qrdecode/)　二维码图片解析　`结果 = Image.QrDecode(图片路径)`
+- [Image.QrEncode](https://zimaoxy.com/docs/mqscript/image.qrencode/)　二维码图片生成　`结果 = Image.QrEncode(图片路径, 文本内容, 图片大小)`
+- [Image.SaveImageToAlbum](https://zimaoxy.com/docs/mqscript/image.saveimagetoalbum/)　图片存入相册 （仅名称）
+- [Image.SavePixelData](https://zimaoxy.com/docs/mqscript/image.savepixeldata/)　保存图像数据为图片　`结果 = Image.SavePixelData(图像数据, 保存路径)`
+- [Image.SaveVideoToAlbum](https://zimaoxy.com/docs/mqscript/image.savevideotoalbum/)　视频存入相册　`Image.SaveVideoToAlbum 视频路径`
+- [Image.SetRotation](https://zimaoxy.com/docs/mqscript/image.setrotation/)　图片顺时针旋转　`结果 = Image.SetRotation(图片路径, 角度)`
+- [Image.Size](https://zimaoxy.com/docs/mqscript/image.size/)　获取图片尺寸　`结果 = Image.Size(图片路径)`
+- [Image.SnapAndSave](https://zimaoxy.com/docs/mqscript/image.snapandsave/)　截图保存到相册　`Image.SnapAndSave x1, y1, x2, y2`
+- [Import](https://zimaoxy.com/docs/mqscript/import/)　导入命令　`Import 文件名`
+- [InputText](https://zimaoxy.com/docs/mqscript/inputtext/)　输入内容　`InputText 内容[, 模式]`
+- [Instr](https://zimaoxy.com/docs/mqscript/instr/)　查找字符　`结果 = Instr(起始位置, 原字符串, 搜索字符串[, 对比方式])`
+- [InStrRev](https://zimaoxy.com/docs/mqscript/instrrev/)　反方向查找字符　`结果 = InStrRev(原字符串, 搜索字符串, 起始位置[, 对比方式])`
+- [Int](https://zimaoxy.com/docs/mqscript/int/)　取整　`结果 = Int(数值)`
+- [Is64Bit](https://zimaoxy.com/docs/mqscript/is64bit/)　是否64位系统　`结果 = Is64Bit()`
+- [IsArray](https://zimaoxy.com/docs/mqscript/isarray/)　判断是否为数组　`结果 = IsArray(参数)`
+- [IsNull](https://zimaoxy.com/docs/mqscript/isnull/)　判断是否为空　`结果 = IsNull(参数)`
+- [IsNumeric](https://zimaoxy.com/docs/mqscript/isnumeric/)　判断是否为数字　`结果 = IsNumeric(参数)`
+- [IsRoot](https://zimaoxy.com/docs/mqscript/isroot/)　是否ROOT环境　`结果 = IsRoot()`
+- [Join](https://zimaoxy.com/docs/mqscript/join/)　合成字符串　`结果 = Join(数组, 分隔符)`
+- [KeepCapture](https://zimaoxy.com/docs/mqscript/keepcapture/)　截图至内存　`KeepCapture`
+- [KeepScreen](https://zimaoxy.com/docs/mqscript/keepscreen/)　设置屏幕是否常亮　`KeepScreen 开关`
+- [KeyDown](https://zimaoxy.com/docs/mqscript/keydown/)　按下　`KeyDown 按键名`
+- [KeyPress](https://zimaoxy.com/docs/mqscript/keypress/)　按键　`KeyPress 按键名`
+- [KeyUp](https://zimaoxy.com/docs/mqscript/keyup/)　弹起　`KeyUp 按键名`
+- [KillApp](https://zimaoxy.com/docs/mqscript/killapp/)　关闭应用　`KillApp 包名[, 方式]`
+- [LCase](https://zimaoxy.com/docs/mqscript/lcase/)　转小写　`结果 = LCase(字符串)`
+- [Left](https://zimaoxy.com/docs/mqscript/left/)　取左边字符　`结果 = Left(原字符串, 数量)`
+- [Len](https://zimaoxy.com/docs/mqscript/len/)　获得字符串数目　`结果 = Len(字符串)`
+- [Ln](https://zimaoxy.com/docs/mqscript/ln/)　自然对数为底的对数　`结果 = Ln(数值)`
+- [Log.Close](https://zimaoxy.com/docs/mqscript/log.close/)　关闭日志记录　`Log.Close`
+- [Log.Open](https://zimaoxy.com/docs/mqscript/log.open/)　开启日志记录　`结果 = Log.Open([文件名[, 行数]])`
+- [LTrim](https://zimaoxy.com/docs/mqscript/ltrim/)　去掉左边空格　`结果 = LTrim(字符串)`
+- [Mid](https://zimaoxy.com/docs/mqscript/mid/)　取指定字符串　`结果 = Mid(字符串, 开始位置, 截取数量)`
+- [Mod](https://zimaoxy.com/docs/mqscript/mod/)　取余运算 Mod　`返回值 = 表达式1 Mod 表达式2`
+- [MoveZoomIn](https://zimaoxy.com/docs/mqscript/movezoomin/)　放大滑动　`MoveZoomIn x1, y1, x2, y2[, 速度]`
+- [MoveZoomOut](https://zimaoxy.com/docs/mqscript/movezoomout/)　捏合　`MoveZoomOut x1, y1, x2, y2[, 速度]`
+- [Not](https://zimaoxy.com/docs/mqscript/not/)　逻辑非 Not　`结果 = Not(表达式)`
+- [Now](https://zimaoxy.com/docs/mqscript/now/)　获得系统日期时间　`结果 = Now()`
+- [Ocr](https://zimaoxy.com/docs/mqscript/ocr/)　文字识别　`文字 = Ocr(左上角x, 左上角y, 右下角x, 右下角y, 颜色值, 相似度)`
+- [Oct](https://zimaoxy.com/docs/mqscript/oct/)　转换成八进制　`结果 = Oct(数值)`
+- [OnScriptExit](https://zimaoxy.com/docs/mqscript/onscriptexit/)　脚本停止事件函数　`Function OnScriptExit()//这里面写脚本停止时想自动运行的代码End Function`
+- [Or](https://zimaoxy.com/docs/mqscript/or/)　逻辑或 Or　`结果 = 表达式1 Or 表达式2`
+- [Phone.Dial](https://zimaoxy.com/docs/mqscript/phone.dial/)　输入电话号码　`Phone.Dial 号码`
+- [Phone.DialOut](https://zimaoxy.com/docs/mqscript/phone.dialout/)　拨打电话号码　`Phone.DialOut 号码`
+- [Phone.Message](https://zimaoxy.com/docs/mqscript/phone.message/)　发短信　`Phone.Message 号码, 内容`
+- [PlaySound](https://zimaoxy.com/docs/mqscript/playsound/)　播放音频　`PlaySound 文件路径`
+- [PutAttachment](https://zimaoxy.com/docs/mqscript/putattachment/)　释放附件　`PutAttachment 路径[, 文件名]`
+- [Randomize](https://zimaoxy.com/docs/mqscript/randomize/)　初始化随机数　`Randomize [数值]`
+- [RandomsTap](https://zimaoxy.com/docs/mqscript/randomstap/)　随机真实点击带抖动　`RandomsTap x, y[, 随机范围[, 显示图片]]`
+- [RandomTap](https://zimaoxy.com/docs/mqscript/randomtap/)　随机点击　`RandomTap x, y[, 随机范围[, 显示图片]]`
+- [ReadConfig](https://zimaoxy.com/docs/mqscript/readconfig/)　读取配置　`结果 = ReadConfig(配置名称[, 默认值[, 模式]])`
+- [ReadUIConfig](https://zimaoxy.com/docs/mqscript/readuiconfig/)　读取界面配置　`结果 = ReadUIConfig(界面元素名[, 默认值])`
+- [ReleaseCapture](https://zimaoxy.com/docs/mqscript/releasecapture/)　释放内存中的截图　`ReleaseCapture`
+- [Rem](https://zimaoxy.com/docs/mqscript/rem/)　标记　`Rem 标记`
+- [RemoteRunLog](https://zimaoxy.com/docs/mqscript/remoterunLog/)　远程运行日志(企业版)　`结果 = RemoteRunLog(日志表)`
+- [Replace](https://zimaoxy.com/docs/mqscript/replace/)　替换字符　`结果 = Replace(原字符串, 被替换字符, 用于替换字符[, 对比方式])`
+- [ResetScreenScale](https://zimaoxy.com/docs/mqscript/resetscreenscale/)　取消屏幕缩放　`ResetScreenScale`
+- [RestartScript](https://zimaoxy.com/docs/mqscript/restartscript/)　重新启动脚本　`RestartScript`
+- [RGB](https://zimaoxy.com/docs/mqscript/rgb/)　合并颜色　`结果 = RGB(R, G, B)`
+- [Right](https://zimaoxy.com/docs/mqscript/right/)　取右边字符　`结果 = Right(原字符串, 数量)`
+- [Rnd](https://zimaoxy.com/docs/mqscript/rnd/)　随机数　`结果 = Rnd()`
+- [Round](https://zimaoxy.com/docs/mqscript/round/)　四舍五入　`结果 = Round(数值[, 位数])`
+- [RTrim](https://zimaoxy.com/docs/mqscript/rtrim/)　去掉右边空格　`结果 = RTrim(字符串)`
+- [RunApp](https://zimaoxy.com/docs/mqscript/runapp/)　运行应用　`RunApp 包名[, 组件名]`
+- [Select Case](https://zimaoxy.com/docs/mqscript/select-case/)　Select Case 情况条件选择　`Select Case 表达式 … End Select`
+- [SendSimpleEmail](https://zimaoxy.com/docs/mqscript/sendsimpleemail/)　发送邮件　`结果 = SendSimpleEmail(SMTP服务器, 发件人邮箱, 发件人密码, 邮件主题, 邮件内容, 收件人邮箱)`
+- [SetAppSpeed](https://zimaoxy.com/docs/mqscript/setappspeed/)　加减速APP　`SetAppSpeed 包名[, 速率]`
+- [SetCaptureMode](https://zimaoxy.com/docs/mqscript/setcapturemode/)　设置截图模式　`SetCaptureMode 模式`
+- [SetControlBarPos](https://zimaoxy.com/docs/mqscript/setcontrolbarpos/)　设置浮窗　`SetControlBarPos 位置比例[, 锁定状态[, 靠边]]`
+- [SetDict](https://zimaoxy.com/docs/mqscript/setdict/)　设置字库文件（旧版）　`结果 = SetDict(序号, 字库)`
+- [SetDictEx](https://zimaoxy.com/docs/mqscript/setdictex/)　设置字库文件（新版）　`结果 = SetDictEx(序号, 字库)`
+- [SetOffsetInterval](https://zimaoxy.com/docs/mqscript/setoffsetinterval/)　设置点阵比对间隔　`结果 = SetOffsetInterval(对比间隔)`
+- [SetRowsNumber](https://zimaoxy.com/docs/mqscript/setrowsnumber/)　设置特征匹配行数　`结果 = SetRowsNumber(匹配行数)`
+- [SetScreenScale](https://zimaoxy.com/docs/mqscript/setscreenscale/)　设置屏幕缩放　`SetScreenScale 开发宽度, 开发高度[, 输出缩放]`
+- [Sgn](https://zimaoxy.com/docs/mqscript/sgn/)　数字符号　`结果 = Sgn(数值)`
+- [Shake](https://zimaoxy.com/docs/mqscript/shake/)　摇动命令　`Shake`
+- [ShowMessage](https://zimaoxy.com/docs/mqscript/showmessage/)　显示信息　`ShowMessage 信息[, 显示时间[, X, Y]]`
+- [Sin](https://zimaoxy.com/docs/mqscript/sin/)　正弦　`结果 = Sin(弧度)`
+- [SmartOcr](https://zimaoxy.com/docs/mqscript/smartocr/)　免字库识别数字　`结果 = SmartOcr(左上角x, 左上角y, 右下角x, 右下角y, 颜色值)`
+- [SnapShot](https://zimaoxy.com/docs/mqscript/snapshot/)　截图至文件　`SnapShot 保存路径[, 左上角x, 左上角y, 右下角x, 右下角y]`
+- [SnapShotEx](https://zimaoxy.com/docs/mqscript/snapshotex/)　截屏至JPG文件　`SnapShotEx 保存路径[, x1, y1, x2, y2[, 压缩比]]`
+- [Space](https://zimaoxy.com/docs/mqscript/space/)　空格　`结果 = Space(数量)`
+- [Split](https://zimaoxy.com/docs/mqscript/split/)　分割数组　`数组 = Split(原内容, 分隔符)`
+- [Sqr](https://zimaoxy.com/docs/mqscript/sqr/)　平方根　`结果 = Sqr(数值)`
+- [StopPlay](https://zimaoxy.com/docs/mqscript/stopplay/)　停止音频播放　`StopPlay`
+- [StrComp](https://zimaoxy.com/docs/mqscript/strcomp/)　对比俩个字符串　`结果 = StrComp(字符串1, 字符串2[, 对比方式])`
+- [StrCut](https://zimaoxy.com/docs/mqscript/strcut/)　移除字符　`结果 = StrCut(字符串, 开始位置, 截取数量)`
+- [StrGetAt](https://zimaoxy.com/docs/mqscript/strgetat/)　截取一个字符　`结果 = StrGetAt(字符串, 截取位置)`
+- [String](https://zimaoxy.com/docs/mqscript/string/)　生成重复字符串　`结果 = String(数量, 字符)`
+- [StrnComp](https://zimaoxy.com/docs/mqscript/strncomp/)　部分比较　`结果 = StrnComp(字符串1, 字符串2, 位数[, 对比方式])`
+- [StrReverse](https://zimaoxy.com/docs/mqscript/strreverse/)　颠倒字符串　`结果 = StrReverse(字符串)`
+- [Sub](https://zimaoxy.com/docs/mqscript/sub/)　子程序　`Sub 名称(参数) … End Sub`
+- [Swipe](https://zimaoxy.com/docs/mqscript/swipe/)　划动　`Swipe 横坐标x1, 纵坐标y1, 横坐标x2, 纵坐标y2[, 划动耗时]`
+- [Sys.AppIsFront](https://zimaoxy.com/docs/mqscript/sys.appisfront/)　判断包名是否在前台　`结果 = Sys.AppIsFront(包名)`
+- [Sys.AppVersion](https://zimaoxy.com/docs/mqscript/sys.appversion/)　获取应用版本号　`结果 = Sys.AppVersion()`
+- [Sys.ClearAppCache](https://zimaoxy.com/docs/mqscript/sys.clearappcache/)　清除App缓存　`Sys.ClearAppCache 包名`
+- [Sys.ClearMemory](https://zimaoxy.com/docs/mqscript/sys.clearmemory/)　清理内存　`Sys.ClearMemory()`
+- [Sys.GetBatteryLevel](https://zimaoxy.com/docs/mqscript/sys.getbatterylevel/)　获取电池电量　`结果 = Sys.GetBatteryLevel()`
+- [Sys.GetClipText](https://zimaoxy.com/docs/mqscript/sys.getcliptext/)　读取剪贴板　`结果 = Sys.GetClipText()`
+- [Sys.GetFront](https://zimaoxy.com/docs/mqscript/sys.getfront/)　返回当前应用包名　`结果 = Sys.GetFront()`
+- [Sys.isRunning](https://zimaoxy.com/docs/mqscript/sys.isrunning/)　判断包名是否运行　`结果 = Sys.isRunning(包名)`
+- [Sys.MemoryRead](https://zimaoxy.com/docs/mqscript/sys.memoryread/)　读取内存(不支持IOS)　`结果 = Sys.MemoryRead(应用名称, 内存地址, 数据类型)`
+- [Sys.MemorySearch](https://zimaoxy.com/docs/mqscript/sys.memorysearch/)　搜索内存(不支持IOS)　`结果 = Sys.MemorySearch(应用名称, 是否新搜索, 内存起始地址, 待搜索数据, 数据类型, 搜索精度[, 搜索次数])`
+- [Sys.MemoryWrite](https://zimaoxy.com/docs/mqscript/sys.memorywrite/)　写入内存(不支持IOS)　`结果 = Sys.MemoryWrite(应用名称, 内存地址, 写入值, 数据类型)`
+- [Sys.OsVersion](https://zimaoxy.com/docs/mqscript/sys.osversion/)　获取安卓版本号　`结果 = Sys.OsVersion()`
+- [Sys.SetClipText](https://zimaoxy.com/docs/mqscript/sys.setcliptext/)　设置剪贴板　`Sys.SetClipText 内容`
+- [Sys.Version](https://zimaoxy.com/docs/mqscript/sys.version/)　获取按键版本号　`结果 = Sys.Version()`
+- [Tan](https://zimaoxy.com/docs/mqscript/tan/)　正切　`结果 = Tan(弧度)`
+- [Tap](https://zimaoxy.com/docs/mqscript/tap/)　短暂点击屏幕　`Tap 横坐标x, 纵坐标y`
+- [TickCount](https://zimaoxy.com/docs/mqscript/tickcount/)　获取脚本运行时间　`结果 = TickCount()`
+- [Time](https://zimaoxy.com/docs/mqscript/time/)　获得系统时间　`结果 = Time()`
+- [Touch](https://zimaoxy.com/docs/mqscript/touch/)　按住一段时间　`Touch 横坐标x, 纵坐标y, 持续时间`
+- [TouchDown](https://zimaoxy.com/docs/mqscript/touchdown/)　按住不放　`TouchDown 横坐标x, 纵坐标y[, 触点ID]`
+- [TouchMove](https://zimaoxy.com/docs/mqscript/touchmove/)　滑动　`TouchMove 横坐标x, 纵坐标y[, 触点ID, 滑动耗时]`
+- [TouchMoveEx](https://zimaoxy.com/docs/mqscript/touchmoveex/)　滑动　`TouchMoveEx 横坐标x, 纵坐标y[, 触点ID, 滑动耗时]`
+- [TouchUp](https://zimaoxy.com/docs/mqscript/touchup/)　弹起　`TouchUp [触点ID]`
+- [TracePrint](https://zimaoxy.com/docs/mqscript/traceprint/)　调试输出　`TracePrint 信息1[, 信息2, ...]`
+- [Trim](https://zimaoxy.com/docs/mqscript/trim/)　去掉俩边空格　`结果 = Trim(字符串)`
+- [UBound](https://zimaoxy.com/docs/mqscript/ubound/)　数组长度　`最大下标 = UBound(数组)`
+- [UCase](https://zimaoxy.com/docs/mqscript/ucase/)　转大写　`结果 = UCase(字符串)`
+- [UI.AddButton](https://zimaoxy.com/docs/mqscript/ui.addbutton/)　创建按钮控件　`结果 = UI.AddButton(布局名,控件名称,标题内容[,宽,高])`
+- [UI.AddCheckBox](https://zimaoxy.com/docs/mqscript/ui.addcheckbox/)　创建多选框控件　`结果 = UI.AddCheckBox(布局名,控件名称,文字内容[,值,宽,高])`
+- [UI.AddEditText](https://zimaoxy.com/docs/mqscript/ui.addedittext/)　创建输入框控件　`结果 = UI.AddEditText(布局名,控件名称,文字内容[,宽,高])`
+- [UI.AddImageView](https://zimaoxy.com/docs/mqscript/ui.addimageview/)　创建图像控件　`结果 = UI.AddImageView(布局名,控件名称,图像完整路径[,宽,高])`
+- [UI.AddLine](https://zimaoxy.com/docs/mqscript/ui.addline/)　创建线控件　`结果 = UI.AddLine(布局名,控件名称[,宽,高])`
+- [UI.AddRadioGroup](https://zimaoxy.com/docs/mqscript/ui.addradiogroup/)　创建单选框控件　`结果 = UI.AddRadioGroup(布局名,控件名称,选项列表[,值,宽,高])`
+- [UI.AddSpinner](https://zimaoxy.com/docs/mqscript/ui.addspinner/)　创建下拉框控件　`结果 = UI.AddSpinner(布局名,控件名称,选项列表[,值,宽,高])`
+- [UI.AddTab](https://zimaoxy.com/docs/mqscript/ui.addtab/)　创建子标签页控件　`结果 = UI.AddTab(标签页名,控件名称,文字内容)`
+- [UI.AddTabHost](https://zimaoxy.com/docs/mqscript/ui.addtabhost/)　创建标签页控件　`结果 = UI.AddTabHost(布局名,控件名称[,高])`
+- [UI.AddTextView](https://zimaoxy.com/docs/mqscript/ui.addtextview/)　创建文字框控件　`结果 = UI.AddTextView(布局名,控件名称,文字内容[,宽,高])`
+- [UI.AddWebView](https://zimaoxy.com/docs/mqscript/ui.addwebview/)　创建浏览器控件　`结果 = UI.AddWebView(布局名,控件名称,网址[,宽,高])`
+- [UI.Close](https://zimaoxy.com/docs/mqscript/ui.close/)　关闭布局　`结果 = UI.Close(布局名)`
+- [UI.GetEnabled](https://zimaoxy.com/docs/mqscript/ui.getenabled/)　获取可用状态　`结果 = UI.GetEnabled(控件名称)`
+- [UI.GetText](https://zimaoxy.com/docs/mqscript/ui.gettext/)　获取文字　`结果 = UI.GetText(控件名称)`
+- [UI.GetTextColor](https://zimaoxy.com/docs/mqscript/ui.gettextcolor/)　获取文字颜色　`结果 = UI.GetTextColor(控件名称)`
+- [UI.GetTitleText](https://zimaoxy.com/docs/mqscript/ui.gettitletext/)　获取标题内容　`结果 = UI.GetTitleText(布局名)`
+- [UI.GetValue](https://zimaoxy.com/docs/mqscript/ui.getvalue/)　获取布局内控件值　`结果 = UI.GetValue(控件名称)`
+- [UI.GetVisible](https://zimaoxy.com/docs/mqscript/ui.getvisible/)　获取显示状态　`结果 = UI.GetVisible(控件名称)`
+- [UI.LoadProfile](https://zimaoxy.com/docs/mqscript/ui.loadprofile/)　读取设置　`结果 = UI.LoadProfile(配置路径)`
+- [UI.Newlayout](https://zimaoxy.com/docs/mqscript/ui.newlayout/)　创建布局　`结果 = UI.Newlayout(布局名[,布局样式,宽,高])`
+- [UI.NewRow](https://zimaoxy.com/docs/mqscript/ui.newrow/)　布局另起一行　`结果 = UI.NewRow(布局名,控件名称[,宽,高])`
+- [UI.SaveProfile](https://zimaoxy.com/docs/mqscript/ui.saveprofile/)　保存设置　`结果 = UI.SaveProfile([配置路径])`
+- [UI.SetBackColor](https://zimaoxy.com/docs/mqscript/ui.setbackcolor/)　设置背景颜色　`结果 = UI.SetBackColor(控件名称,颜色值)`
+- [UI.SetButton](https://zimaoxy.com/docs/mqscript/ui.setbutton/)　重设按钮控件　`结果 = UI.SetButton(控件名称,标题内容[,宽,高])`
+- [UI.SetCheckBox](https://zimaoxy.com/docs/mqscript/ui.setcheckbox/)　重设多选框控件　`结果 = UI.SetCheckBox(控件名称,文字内容[,值,宽,高])`
+- [UI.SetEditInputType](https://zimaoxy.com/docs/mqscript/ui.seteditinputtype/)　设置输入类型　`结果 = UI.SetEditInputType(控件名称,输入类型)`
+- [UI.SetEditText](https://zimaoxy.com/docs/mqscript/ui.setedittext/)　重设输入框控件　`结果 = UI.SetEditText(控件名称,文字内容[,宽,高])`
+- [UI.SetEnabled](https://zimaoxy.com/docs/mqscript/ui.setenabled/)　设置可用状态　`结果 = UI.SetEnabled(控件名称,禁用状态)`
+- [UI.SetFullScreen](https://zimaoxy.com/docs/mqscript/ui.setfullscreen/)　设置控件宽度全屏　`结果 = UI.SetFullScreen(控件名称)`
+- [UI.SetGravity](https://zimaoxy.com/docs/mqscript/ui.setgravity/)　设置控件对齐方式　`结果 = UI.SetGravity(控件名称,对齐方式)`
+- [UI.SetImageView](https://zimaoxy.com/docs/mqscript/ui.setimageview/)　重设图像控件　`结果 = UI.SetImageView(控件名称,图像绝对路径[,宽,高])`
+- [UI.SetLine](https://zimaoxy.com/docs/mqscript/ui.setline/)　重设线控件　`结果 = UI.SetLine(控件名称[,宽,高])`
+- [UI.SetOnChange](https://zimaoxy.com/docs/mqscript/ui.setonchange/)　控件改变事件　`结果 = UI.SetOnChange(控件名称,事件函数名)`
+- [UI.SetOnClick](https://zimaoxy.com/docs/mqscript/ui.setonclick/)　控件单击事件　`结果 = UI.SetOnClick(控件名称,事件函数名)`
+- [UI.SetOnClose](https://zimaoxy.com/docs/mqscript/ui.setonclose/)　布局关闭事件　`结果 = UI.SetOnClose(布局名,事件函数名)`
+- [UI.SetOnShow](https://zimaoxy.com/docs/mqscript/ui.setonshow/)　布局显示事件　`结果 = UI.SetOnShow(布局名,事件函数名)`
+- [UI.SetPadding](https://zimaoxy.com/docs/mqscript/ui.setpadding/)　设置控件内边距　`结果 = UI.SetPadding(控件名称,左边距,上边距,右边距,下边距)`
+- [UI.SetRadioGroup](https://zimaoxy.com/docs/mqscript/ui.setradiogroup/)　重设单选框控件　`结果 = UI.SetRadioGroup(控件名称,选项列表[,值,宽,高])`
+- [UI.SetSpinner](https://zimaoxy.com/docs/mqscript/ui.setspinner/)　重设下拉框控件　`结果 = UI.SetSpinner(控件名称,选项列表[,值,宽,高])`
+- [UI.SetText](https://zimaoxy.com/docs/mqscript/ui.settext/)　设置文字　`结果 = UI.SetText(控件名称,文字内容)`
+- [UI.SetTextColor](https://zimaoxy.com/docs/mqscript/ui.settextcolor/)　设置文字颜色　`结果 = UI.SetTextColor(控件名称,颜色值)`
+- [UI.SetTextSize](https://zimaoxy.com/docs/mqscript/ui.settextsize/)　设置文字大小　`结果 = UI.SetTextSize(控件名称,大小)`
+- [UI.SetTextView](https://zimaoxy.com/docs/mqscript/ui.settextview/)　重设文字框控件　`结果 = UI.SetTextView(控件名称,文字内容[,宽,高])`
+- [UI.SetTitleBackColor](https://zimaoxy.com/docs/mqscript/ui.settitlebackcolor/)　设置标题栏背景颜色　`结果 = UI.SetTitleBackColor(布局名,颜色值)`
+- [UI.SetTitleText](https://zimaoxy.com/docs/mqscript/ui.settitletext/)　设置布局标题　`结果 = UI.SetTitleText(布局名,标题内容)`
+- [UI.SetVisible](https://zimaoxy.com/docs/mqscript/ui.setvisible/)　设置显示状态　`结果 = UI.SetVisible(控件名称,显示方式)`
+- [UI.SetWebView](https://zimaoxy.com/docs/mqscript/ui.setwebview/)　重设浏览器控件　`结果 = UI.SetWebView(控件名称,网址[,宽,高])`
+- [UI.Show](https://zimaoxy.com/docs/mqscript/ui.show/)　显示布局　`结果 = UI.Show(布局名)`
+- [UIP.GetAttribute](https://zimaoxy.com/docs/mqscript/uip.getattribute/)　获取静态控件属性值　`结果 = UIP.GetAttribute(控件名称)`
+- [UIP.SetAttribute](https://zimaoxy.com/docs/mqscript/uip.setattribute/)　设置静态控件属性值　`UIP.SetAttribute 控件名, 属性列表`
+- [UninstallApp](https://zimaoxy.com/docs/mqscript/uninstallapp/)　卸载应用　`结果 = UninstallApp(包名, 文件格式)`
+- [UnZip](https://zimaoxy.com/docs/mqscript/unzip/)　解压文件　`UnZip 压缩文件, 释放路径`
+- [Url.Get](https://zimaoxy.com/docs/mqscript/url.get/)　以Get方式访问地址　`结果 = Url.Get(网址[, 超时时间])`
+- [Url.HttpGet](https://zimaoxy.com/docs/mqscript/url.httpget/)　发送HttpGET请求　`结果 = Url.HttpGet([对象][网址][,网页编码][,保存cookie][,提交cookie][,请求头信息])`
+- [Url.HttpPost](https://zimaoxy.com/docs/mqscript/url.httppost/)　发送HttpPOST请求　`结果 = Url.HttpPost([对象][网址][,提交数据][,网页编码][,保存cookie][,提交cookie][,请求头信息])`
+- [Url.Post](https://zimaoxy.com/docs/mqscript/url.post/)　以Post方式访问地址　`结果 = Url.Post(网址, 数据[, 超时时间])`
+- [UseDict](https://zimaoxy.com/docs/mqscript/usedict/)　使用字库　`结果 = UseDict(序号)`
+- [UsePortraitMode](https://zimaoxy.com/docs/mqscript/useportraitmode/)　纵向模式　`UsePortraitMode()`
+- [UTF8.InStr](https://zimaoxy.com/docs/mqscript/utf8.instr/)　查找字符　`结果 = UTF8.InStr(起始位置, 原字符串, 搜索字符串[, 对比方式])`
+- [UTF8.InStrRev](https://zimaoxy.com/docs/mqscript/utf8.instrrev/)　反向查找字符　`结果 = UTF8.InStrRev(原字符串, 搜索字符串, 起始位置[, 对比方式])`
+- [UTF8.Left](https://zimaoxy.com/docs/mqscript/utf8.left/)　取左边字符　`结果 = UTF8.Left(原字符串, 数量)`
+- [UTF8.Len](https://zimaoxy.com/docs/mqscript/utf8.len/)　获取字符串数目　`结果 = UTF8.Len(字符串)`
+- [UTF8.Mid](https://zimaoxy.com/docs/mqscript/utf8.mid/)　截取字符串　`结果 = UTF8.Mid(字符串, 开始位置, 截取数量)`
+- [UTF8.Right](https://zimaoxy.com/docs/mqscript/utf8.right/)　取右边字符　`结果 = UTF8.Right(原字符串, 数量)`
+- [UTF8.StrCut](https://zimaoxy.com/docs/mqscript/utf8.strcut/)　移除字符　`结果 = UTF8.StrCut(字符串, 开始位置, 截取数量)`
+- [UTF8.StrGetAt](https://zimaoxy.com/docs/mqscript/utf8.strgetat/)　获取指定位置字符　`结果 = UTF8.StrGetAt(字符串, 截取位置)`
+- [UTF8.StrnComp](https://zimaoxy.com/docs/mqscript/utf8.strncomp/)　部分比较　`结果 = UTF8.StrnComp(字符串1, 字符串2, 位数[, 对比方式])`
+- [UTF8.StrReverse](https://zimaoxy.com/docs/mqscript/utf8.strreverse/)　颠倒字符串　`结果 = UTF8.StrReverse(字符串)`
+- [Vibrate](https://zimaoxy.com/docs/mqscript/vibrate/)　手机震动　`Vibrate 震动时间`
+- [While](https://zimaoxy.com/docs/mqscript/while/)　如果..则循环　`While 条件 … Wend`
+- [WriteConfig](https://zimaoxy.com/docs/mqscript/writeconfig/)　写入配置　`WriteConfig 配置名称, 写入值[, 模式]`
+- [xyRotate](https://zimaoxy.com/docs/mqscript/xyrotate/)　坐标转换　`结果 = xyRotate(x, y, 方向)`
+- [Zip](https://zimaoxy.com/docs/mqscript/zip/)　压缩文件　`Zip 原路径, 保存路径`
+
+## 官网更新日志（47）
+
+- [Sys.AppPackName](https://m.anjian.com/log.shtml)　当前平台应用包名 （仅名称）
+- [xyRotateEx](https://m.anjian.com/log.shtml)　扩展坐标转换 （仅名称）
+- [Acc.EnableAccessibilityService](https://m.anjian.com/log.shtml)　启用无障碍 （仅名称）
+- [Acc.EnableSnapShotService](https://m.anjian.com/log.shtml)　启用截屏服务 （仅名称）
+- [Acc.GetAccessibilityServiceState](https://m.anjian.com/log.shtml)　查询无障碍开关 （仅名称）
+- [Acc.GetSnapShotServiceState](https://m.anjian.com/log.shtml)　查询截屏服务状态 （仅名称）
+- [InstallApp](https://m.anjian.com/log.shtml)　安装应用 （仅名称）
+- [SnapShotGIF](https://m.anjian.com/log.shtml)　录制GIF截图 （仅名称）
+- [GetAppSharedPath](https://m.anjian.com/log.shtml)　iOS共享目录 （仅名称）
+- [iOSElement.setSwitch](https://m.anjian.com/log.shtml)　iOS开关控件 （仅名称）
+- [Device.AddVPN](https://m.anjian.com/log.shtml)　iOS新增VPN （仅名称）
+- [Device.GetVPNList](https://m.anjian.com/log.shtml)　iOS列出VPN （仅名称）
+- [Device.SelectVPN](https://m.anjian.com/log.shtml)　iOS选择VPN （仅名称）
+- [Device.DeleteVPN](https://m.anjian.com/log.shtml)　iOS移除VPN （仅名称）
+- [iOSElement.cache](https://m.anjian.com/log.shtml)　iOS元素缓存 （仅名称）
+- [ocrEx](https://m.anjian.com/log.shtml)　增强文字识别 （仅名称）
+- [sys.execute](https://m.anjian.com/log.shtml)　执行命令 （仅名称）
+- [iOSElement.SetTimeout](https://m.anjian.com/log.shtml)　iOS元素查询时限 （仅名称）
+- [sys.readPlist](https://m.anjian.com/log.shtml)　iOS读取属性列表 （仅名称）
+- [sys.writePlist](https://m.anjian.com/log.shtml)　iOS写入属性列表 （仅名称）
+- [sys.getAppList](https://m.anjian.com/log.shtml)　iOS应用清单 （仅名称）
+- [ML.SetModel](https://m.anjian.com/log.shtml)　iOS指定模型 （仅名称）
+- [ML.RunCoreMl](https://m.anjian.com/log.shtml)　iOS运行模型 （仅名称）
+- [OpenCV.FindImgBest](https://m.anjian.com/log.shtml)　最佳图像匹配 （仅名称）
+- [OpenCV.FindImgAll](https://m.anjian.com/log.shtml)　全部图像匹配 （仅名称）
+- [yolo.runModel](https://m.anjian.com/log.shtml)　目标检测 （仅名称）
+- [url.Request](https://m.anjian.com/log.shtml)　发起HTTP请求 （仅名称）
+- [Url.Upload](https://m.anjian.com/log.shtml)　上传文件 （仅名称）
+- [Url.Download](https://m.anjian.com/log.shtml)　下载文件 （仅名称）
+- [Sys.GetFrontProcess](https://m.anjian.com/log.shtml)　前台进程名 （仅名称）
+- [GetBatteryLevel](https://m.anjian.com/log.shtml)　电池余量 （仅名称）
+- [Xml.GetAllText](https://m.anjian.com/log.shtml)　XML处理 （仅名称）
+- [Xml.GetTag](https://m.anjian.com/log.shtml)　XML处理 （仅名称）
+- [Xml.GetText](https://m.anjian.com/log.shtml)　XML处理 （仅名称）
+- [Xml.SetTag](https://m.anjian.com/log.shtml)　XML处理 （仅名称）
+- [Xml.SetText](https://m.anjian.com/log.shtml)　XML处理 （仅名称）
+- [Xml.ToString](https://m.anjian.com/log.shtml)　XML处理 （仅名称）
+- [DateTime.ParseTime](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTime.TimeAdd](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTime.TimeDiff](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTime.WeekOfMonth](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTime.WeekOfYear](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTimeEx.ParseTime](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTimeEx.TimeAdd](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTimeEx.TimeDiff](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTimeEx.WeekOfMonth](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+- [DateTimeEx.WeekOfYear](https://m.anjian.com/log.shtml)　日期时间 （仅名称）
+
+## 扩展库（84）
+
+- [Cjson.Decode](https://zimaoxy.com/docs/mqscript/cjson.decode/)　json转table　`结果 = Cjson.Decode(json文本)`
+- [Cjson.Encode](https://zimaoxy.com/docs/mqscript/cjson.encode/)　table转json　`结果 = Cjson.Encode(table数据)`
+- [DateTime.Day](https://zimaoxy.com/docs/mqscript/datetime.day/)　获得时间是当月的第几天　`结果 = DateTime.Day([时间])`
+- [DateTime.Format](https://zimaoxy.com/docs/mqscript/datetime.format/)　按照格式输出时间　`结果 = DateTime.Format([格式][, 时间])`
+- [DateTime.Hour](https://zimaoxy.com/docs/mqscript/datetime.hour/)　获得时间中的小时数　`结果 = DateTime.Hour([时间])`
+- [DateTime.Minute](https://zimaoxy.com/docs/mqscript/datetime.minute/)　获得时间中的分钟数　`结果 = DateTime.Minute([时间])`
+- [DateTime.Month](https://zimaoxy.com/docs/mqscript/datetime.month/)　获得时间中的月份　`结果 = DateTime.Month([时间])`
+- [DateTime.Second](https://zimaoxy.com/docs/mqscript/datetime.second/)　获得时间中的秒数　`结果 = DateTime.Second([时间])`
+- [DateTime.WeekDay](https://zimaoxy.com/docs/mqscript/datetime.weekday/)　获得时间是星期几　`结果 = DateTime.WeekDay([时间])`
+- [DateTime.Year](https://zimaoxy.com/docs/mqscript/datetime.year/)　获得时间中的年份　`结果 = DateTime.Year([时间])`
+- [DateTime.YearDay](https://zimaoxy.com/docs/mqscript/datetime.yearday/)　获得时间是当年的第几天　`结果 = DateTime.YearDay([时间])`
+- [File.Append](https://zimaoxy.com/docs/mqscript/file.append/)　追加内容到文件　`File.Append 文件路径[, 内容1, 内容2, ...]`
+- [File.Bytes](https://zimaoxy.com/docs/mqscript/file.bytes/)　获取文件字节数大小　`结果 = File.Bytes(文件路径)`
+- [File.DeleteLine](https://zimaoxy.com/docs/mqscript/file.deleteline/)　删除文本指定行内容　`File.DeleteLine 文件路径, 指定行`
+- [File.Length](https://zimaoxy.com/docs/mqscript/file.length/)　获取文本字符数量　`结果 = File.Length(文件路径)`
+- [File.LinesNumber](https://zimaoxy.com/docs/mqscript/file.linesnumber/)　获取文本总行数　`结果 = File.LinesNumber(文件路径)`
+- [File.Read](https://zimaoxy.com/docs/mqscript/file.read/)　读取文件内容　`结果 = File.Read(文件路径)`
+- [File.ReadLine](https://zimaoxy.com/docs/mqscript/file.readline/)　读取文本指定行内容　`结果 = File.ReadLine(文件路径, 指定行)`
+- [File.ReadLines](https://zimaoxy.com/docs/mqscript/file.readlines/)　读取文本文件内容数组　`结果 = File.ReadLines(文件路径)`
+- [File.Write](https://zimaoxy.com/docs/mqscript/file.write/)　写内容到文件　`File.Write 文件路径[, 内容1, 内容2, ...]`
+- [File.WriteLine](https://zimaoxy.com/docs/mqscript/file.writeline/)　写入文本内容到指定行　`File.WriteLine 文件路径, 指定行, 内容`
+- [File.WriteLines](https://zimaoxy.com/docs/mqscript/file.writelines/)　写入数组内容到文件　`File.WriteLines 文件路径, 内容数组`
+- [iconv.Transcoding](https://zimaoxy.com/docs/mqscript/iconv.transcoding/)　字符串编码转换　`结果 = iconv.Transcoding(目标编码, 待转换编码, 待转换内容)`
+- [lfs.Attributes](https://zimaoxy.com/docs/mqscript/lfs.attributes/)　获取文件属性　`结果 = lfs.Attributes(文件路径)`
+- [lfs.Chdir](https://zimaoxy.com/docs/mqscript/lfs.chdir/)　设置lfs库的工作路径　`结果 = lfs.Chdir(目录路径)`
+- [lfs.Currentdir](https://zimaoxy.com/docs/mqscript/lfs.currentdir/)　获取lfs库的工作路径　`结果 = lfs.Currentdir()`
+- [lfs.Mkdir](https://zimaoxy.com/docs/mqscript/lfs.mkdir/)　新建目录　`结果 = lfs.Mkdir(目录路径)`
+- [lfs.Rmdir](https://zimaoxy.com/docs/mqscript/lfs.rmdir/)　删除目录　`结果 = lfs.Rmdir(目录路径)`
+- [lfs.ScanPath](https://zimaoxy.com/docs/mqscript/lfs.scanpath/)　删除目录　`结果 = lfs.ScanPath(目录路径[, 遍历类型, 是否递归遍历])`
+- [lfs.Touch](https://zimaoxy.com/docs/mqscript/lfs.touch/)　修改文件时间　`结果 = lfs.Touch(文件路径[, 访问时间, 修改时间])`
+- [lpeg.LPeg_match](https://zimaoxy.com/docs/mqscript/lpeg.lpeg_match/)　模式匹配　`结果 = lpeg.LPeg_match(模式, 待匹配文本)`
+- [lpeg.LPeg_P](https://zimaoxy.com/docs/mqscript/lpeg.lpeg_p/)　匹配开头　`结果 = lpeg.LPeg_P(匹配内容[, 匹配次数])`
+- [lpeg.LPeg_R](https://zimaoxy.com/docs/mqscript/lpeg.lpeg_r/)　匹配范围　`结果 = lpeg.LPeg_R(匹配范围[, 匹配次数])`
+- [lpeg.LPeg_S](https://zimaoxy.com/docs/mqscript/lpeg.lpeg_s/)　匹配集合　`结果 = lpeg.LPeg_S(匹配集合[, 匹配次数])`
+- [socket.CliendConnect](https://zimaoxy.com/docs/mqscript/socket.cliendconnect/)　连接主机　`结果 = socket.CliendConnect(主机IP, 主机端口)`
+- [socket.ClientReceive](https://zimaoxy.com/docs/mqscript/socket.clientreceive/)　接收消息　`结果 = socket.ClientReceive()`
+- [socket.ClientSend](https://zimaoxy.com/docs/mqscript/socket.clientsend/)　发送消息　`socket.ClientSend(消息文本)`
+- [sqlite3.Execute](https://zimaoxy.com/docs/mqscript/sqlite3.execute/)　执行SQL代码　`结果 = sqlite3.Execute(数据库, SQL语句)`
+- [sqlite3.SQLCreate](https://zimaoxy.com/docs/mqscript/sqlite3.sqlcreate/)　创建数据库文件　`结果 = sqlite3.SQLCreate(数据库, 数据表, 字段表)`
+- [sqlite3.SQLDelete](https://zimaoxy.com/docs/mqscript/sqlite3.sqldelete/)　删除数据　`结果 = sqlite3.SQLDelete(数据库, 数据表, 条件)`
+- [sqlite3.SQLInsert](https://zimaoxy.com/docs/mqscript/sqlite3.sqlinsert/)　插入数据　`结果 = sqlite3.SQLInsert(数据库, 数据表, 数据)`
+- [sqlite3.SQLSelect](https://zimaoxy.com/docs/mqscript/sqlite3.sqlselect/)　查询数据　`结果 = sqlite3.SQLSelect(数据库, 数据表[, 字段名[, 条件]])`
+- [sqlite3.SQLUpdate](https://zimaoxy.com/docs/mqscript/sqlite3.sqlupdate/)　修改数据　`结果 = sqlite3.SQLUpdate(数据库, 数据表, 数据, 条件)`
+- [Thread.GetShareVar](https://zimaoxy.com/docs/mqscript/thread.getsharevar/)　获取共享变量值　`结果 = Thread.GetShareVar(键名)`
+- [Thread.Lock](https://zimaoxy.com/docs/mqscript/thread.lock/)　加锁　`结果 = Thread.Lock()`
+- [Thread.Release](https://zimaoxy.com/docs/mqscript/thread.release/)　解锁　`结果 = Thread.Release()`
+- [Thread.SetShareVar](https://zimaoxy.com/docs/mqscript/thread.setsharevar/)　设置共享变量　`Thread.SetShareVar 键名, 键值`
+- [Thread.Start](https://zimaoxy.com/docs/mqscript/thread.start/)　启动线程　`结果 = Thread.Start(线程名[, 参数1, 参数2, ...])`
+- [Thread.Stop](https://zimaoxy.com/docs/mqscript/thread.stop/)　结束线程　`Thread.Stop 线程ID`
+- [Thread.Wait](https://zimaoxy.com/docs/mqscript/thread.wait/)　等待线程　`Thread.Wait 线程ID`
+- [TURING.About](https://zimaoxy.com/docs/mqscript/turing.about/)　介绍　`结果 = TURING.About()`
+- [TURING.AngleCalc](https://zimaoxy.com/docs/mqscript/turing.anglecalc/)　角度计算　`结果 = TURING.AngleCalc(aX, aY, bX, bY)`
+- [TURING.Developer](https://zimaoxy.com/docs/mqscript/turing.developer/)　开发者　`结果 = TURING.Developer()`
+- [TURING.Filter_Binaryzation](https://zimaoxy.com/docs/mqscript/turing.filter_binaryzation/)　二值化　`结果 = TURING.Filter_Binaryzation(value)`
+- [TURING.Filter_Despeckle](https://zimaoxy.com/docs/mqscript/turing.filter_despeckle/)　清除杂点　`结果 = TURING.Filter_Despeckle(Value)`
+- [TURING.Filter_ExtractBlock](https://zimaoxy.com/docs/mqscript/turing.filter_extractblock/)　提取色块　`结果 = TURING.Filter_ExtractBlock(width, height, num)`
+- [TURING.Filter_Mirror](https://zimaoxy.com/docs/mqscript/turing.filter_mirror/)　固定镜像　`结果 = TURING.Filter_Mirror(Direction)`
+- [TURING.Filter_Negative](https://zimaoxy.com/docs/mqscript/turing.filter_negative/)　电影底片　`结果 = TURING.Filter_Negative()`
+- [TURING.Filter_Outline](https://zimaoxy.com/docs/mqscript/turing.filter_outline/)　获取轮廓　`结果 = TURING.Filter_Outline()`
+- [TURING.Filter_Posterization](https://zimaoxy.com/docs/mqscript/turing.filter_posterization/)　色调分离　`结果 = TURING.Filter_Posterization(value)`
+- [TURING.Filter_Rotate](https://zimaoxy.com/docs/mqscript/turing.filter_rotate/)　固定旋转　`结果 = TURING.Filter_Rotate(angle)`
+- [TURING.Filter_ZoomIn](https://zimaoxy.com/docs/mqscript/turing.filter_zoomin/)　等比放大　`结果 = TURING.Filter_ZoomIn(xTimes, yTimes)`
+- [TURING.Filter_ZoomOne](https://zimaoxy.com/docs/mqscript/turing.filter_zoomone/)　缩放归一化　`结果 = TURING.Filter_ZoomOne(width, height, model)`
+- [TURING.Filter_ZoomOut](https://zimaoxy.com/docs/mqscript/turing.filter_zoomout/)　等比缩小　`结果 = TURING.Filter_ZoomOut(xTimes, yTimes)`
+- [TURING.GetImageData](https://zimaoxy.com/docs/mqscript/turing.getimagedata/)　获取图像数据　`结果 = TURING.GetImageData()`
+- [TURING.Incise_CharSizeOne](https://zimaoxy.com/docs/mqscript/turing.incise_charsizeone/)　切割字符大小归一化　`结果 = TURING.Incise_CharSizeOne(iWidth, iHeight)`
+- [TURING.Incise_FixedLocation](https://zimaoxy.com/docs/mqscript/turing.incise_fixedlocation/)　固定位置切割　`结果 = TURING.Incise_FixedLocation(qx, qy, width, height, interval, num)`
+- [TURING.Incise_GetCharData](https://zimaoxy.com/docs/mqscript/turing.incise_getchardata/)　获取切割字符数据　`结果 = TURING.Incise_GetCharData()`
+- [TURING.Incise_Preview](https://zimaoxy.com/docs/mqscript/turing.incise_preview/)　切割字符预览　`结果 = TURING.Incise_Preview(index)`
+- [TURING.Incise_ScopeAisle](https://zimaoxy.com/docs/mqscript/turing.incise_scopeaisle/)　范围投影切割　`结果 = TURING.Incise_ScopeAisle(Row, Column[, Width, Height])`
+- [TURING.Lib_Load](https://zimaoxy.com/docs/mqscript/turing.lib_load/)　加载识别字库　`结果 = TURING.Lib_Load(LibPath[, iText])`
+- [TURING.OCR](https://zimaoxy.com/docs/mqscript/turing.ocr/)　识别　`结果 = TURING.OCR([Similar, Mode[, Interval]])`
+- [TURING.Pixel_FromPicture](https://zimaoxy.com/docs/mqscript/turing.pixel_frompicture/)　获取图片像素　`结果 = TURING.Pixel_FromPicture(ImagePath)`
+- [TURING.Pixel_FromScreen](https://zimaoxy.com/docs/mqscript/turing.pixel_fromscreen/)　获取屏幕像素　`结果 = TURING.Pixel_FromScreen(left, top, right, bottom)`
+- [TURING.Pixel_Preview](https://zimaoxy.com/docs/mqscript/turing.pixel_preview/)　像素数据预览　`结果 = TURING.Pixel_Preview()`
+- [TURING.SaveImageData](https://zimaoxy.com/docs/mqscript/turing.saveimagedata/)　图像数据保存为图片　`结果 = TURING.SaveImageData(ImagePath)`
+- [TURING.Version](https://zimaoxy.com/docs/mqscript/turing.version/)　版本号　`结果 = TURING.Version()`
+- [TURING.xyRotate](https://zimaoxy.com/docs/mqscript/turing.xyrotate/)　坐标系旋转　`结果 = TURING.xyRotate(qx, qy[, sWidth, sHeight, degree])`
+- [Xml.Append](https://zimaoxy.com/docs/mqscript/xml.append/)　添加设置节点键值　`结果 = Xml.Append(数据, 键名)`
+- [Xml.Find](https://zimaoxy.com/docs/mqscript/xml.find/)　查找节点　`结果 = Xml.Find(xml, 节点名)`
+- [Xml.New](https://zimaoxy.com/docs/mqscript/xml.new/)　新建节点　`结果 = Xml.New(节点名)`
+- [Xml.ParseByXmlFile](https://zimaoxy.com/docs/mqscript/xml.parsebyxmlfile/)　读取文件XML　`结果 = Xml.ParseByXmlFile(路径)`
+- [Xml.ParseByXmlStr](https://zimaoxy.com/docs/mqscript/xml.parsebyxmlstr/)　读取字符串XML　`结果 = Xml.ParseByXmlStr(文本)`
+- [Xml.Save](https://zimaoxy.com/docs/mqscript/xml.save/)　保存XML文件　`Xml.Save(xml, 路径)`

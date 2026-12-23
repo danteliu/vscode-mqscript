@@ -1,0 +1,164 @@
+[
+  {
+    "id": "多点比色",
+    "short": "ddbs",
+    "title": "多点比色",
+    "n": "zm.CmpColorEx"
+  },
+  {
+    "id": "多点比色遍历",
+    "short": "ddbsbl",
+    "title": "多点比色遍历",
+    "n": "zm.CmpColorExTable"
+  },
+  {
+    "id": "多点比色点击",
+    "short": "ddbsdj",
+    "title": "多点比色点击",
+    "n": "zm.CmpColorExTap"
+  },
+  {
+    "id": "查找对比图色",
+    "short": "ts",
+    "title": "查找对比图色",
+    "n": "zm.FindCmpPC"
+  },
+  {
+    "id": "查找对比图色遍历",
+    "short": "tsbl",
+    "title": "查找对比图色遍历",
+    "n": "zm.FindCmpPCTable"
+  },
+  {
+    "id": "查找对比图色点击",
+    "short": "tsdj",
+    "title": "查找对比图色点击",
+    "n": "zm.FindCmpPCTap"
+  },
+  {
+    "id": "找色",
+    "short": "zs",
+    "title": "找色",
+    "n": "zm.FindColor"
+  },
+  {
+    "id": "找色全部坐标",
+    "short": "zsall",
+    "title": "找色全部坐标",
+    "n": "zm.FindColorEx"
+  },
+  {
+    "id": "找色遍历",
+    "short": "zsbl",
+    "title": "找色遍历",
+    "n": "zm.FindColorTable"
+  },
+  {
+    "id": "找色点击",
+    "short": "zsdj",
+    "title": "找色点击",
+    "n": "zm.FindColorTap"
+  },
+  {
+    "id": "多点找色",
+    "short": "ddzs",
+    "title": "多点找色",
+    "n": "zm.FindMultiColor"
+  },
+  {
+    "id": "多点找色全部坐标",
+    "short": "ddzsall",
+    "title": "多点找色全部坐标",
+    "n": "zm.FindMultiColorEx"
+  },
+  {
+    "id": "多点找色遍历",
+    "short": "ddzsbl",
+    "title": "多点找色遍历",
+    "n": "zm.FindMultiColorTable"
+  },
+  {
+    "id": "多点找色点击",
+    "short": "ddzsdj",
+    "title": "多点找色点击",
+    "n": "zm.FindMultiColorTap"
+  },
+  {
+    "id": "找图",
+    "short": "zt",
+    "title": "找图",
+    "n": "zm.FindPic"
+  },
+  {
+    "id": "找图全部坐标",
+    "short": "ztall",
+    "title": "找图全部坐标",
+    "n": "zm.FindPicEx"
+  },
+  {
+    "id": "找图全部坐标 Image版",
+    "short": "ztalla",
+    "title": "找图全部坐标 Image版",
+    "n": "zm.FindPicExA"
+  },
+  {
+    "id": "找图遍历",
+    "short": "ztbl",
+    "title": "找图遍历",
+    "n": "zm.FindPicTable"
+  },
+  {
+    "id": "找图点击",
+    "short": "ztdj",
+    "title": "找图点击",
+    "n": "zm.FindPicTap"
+  },
+  {
+    "id": "超级找字",
+    "short": "zz",
+    "title": "找字",
+    "n": "zm.FindStr"
+  },
+  {
+    "id": "找字遍历",
+    "short": "zzbl",
+    "title": "找字遍历",
+    "n": "zm.FindStrTable"
+  },
+  {
+    "id": "找字点击",
+    "short": "zzdj",
+    "title": "找字点击",
+    "n": "zm.FindStrTap"
+  },
+  {
+    "id": "多点比色默认设置",
+    "short": "ddbssz",
+    "title": "多点比色默认设置",
+    "n": "zm.SetCmpColorEx"
+  },
+  {
+    "id": "找色默认设置",
+    "short": "zssz",
+    "title": "找色默认设置",
+    "n": "zm.SetFindColor"
+  },
+  {
+    "id": "多点找色默认设置",
+    "short": "ddzssz",
+    "title": "多点找色默认设置",
+    "n": "zm.SetFindMultiColor"
+  },
+  {
+    "id": "找图默认设置",
+    "short": "ztsz",
+    "title": "找图默认设置",
+    "n": "zm.SetFindPic"
+  },
+  {
+    "id": "找字默认设置",
+    "short": "zzsz",
+    "title": "找字默认设置",
+    "n": "zm.SetFindStr"
+  }
+]

@@ -1,0 +1,103 @@
+{
+  "name": "mqscript-mobile-cn",
+  "publisher": "local-mqtools",
+  "version": "0.15.1",
+  "displayName": "按键精灵移动脚本助手",
+  "description": "在 VS Code 中编写按键精灵手机版 MQScript 脚本。支持紫猫命令、中文补全、参数提示、图色模板和保存格式化。非官方扩展。",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets",
+    "Formatters"
+  ],
+  "main": "./src/extension.js",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "mqscript",
+        "aliases": [
+          "MQScript",
+          "按键精灵手机版"
+        ],
+        "extensions": [
+          ".mq",
+          ".mqs",
+          ".mqscript",
+          ".mql"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "mqscript",
+        "scopeName": "source.mqscript",
+        "path": "./syntaxes/mqscript.tmLanguage.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "mqscript.lookup",
+        "title": "MQScript: 搜索并插入命令"
+      },
+      {
+        "command": "mqscript.graphics",
+        "title": "MQScript: 插入超级图色代码块",
+        "enablement": "editorLangId == mqscript"
+      }
+    ],
+    "snippets": [
+      {
+        "language": "mqscript",
+        "path": "./snippets/mqscript.json"
+      }
+    ],
+    "configurationDefaults": {
+      "[mqscript]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "local-mqtools.mqscript-mobile-cn",
+        "editor.formatOnSaveMode": "file",
+        "editor.tabCompletion": "onlySnippets"
+      }
+    }
+  },
+  "keywords": [
+    "按键精灵",
+    "按键精灵手机版",
+    "紫猫插件",
+    "MQScript",
+    "MQ语言",
+    "多点比色",
+    "多点找色",
+    "代码补全",
+    "脚本格式化"
+  ],
+  "icon": "assets/icon.png",
+  "galleryBanner": {
+    "color": "#091931",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/danteliu/vscode-mqscript.git"
+  },
+  "homepage": "https://github.com/danteliu/vscode-mqscript#readme",
+  "bugs": {
+    "url": "https://github.com/danteliu/vscode-mqscript/issues"
+  },
+  "license": "UNLICENSED",
+  "scripts": {
+    "test": "node --test",
+    "package": "npm test && vsce package --no-dependencies --skip-license -o downloads/vscode-mqscript.vsix"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1"
+  }
+}

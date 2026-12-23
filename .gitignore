@@ -1,0 +1,9 @@
+node_modules/
+.DS_Store
+.vscode-test/
+coverage/
+*.log
+.env
+.env.*
+*.vsix
+!downloads/vscode-mqscript.vsix

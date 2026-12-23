@@ -1,0 +1,5147 @@
+[
+  {
+    "name": "Abs",
+    "desc": "绝对值",
+    "sig": "结果 = Abs(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/abs/"
+  },
+  {
+    "name": "And",
+    "desc": "逻辑与 And",
+    "sig": "结果 = 表达式1 And 表达式2",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/and/"
+  },
+  {
+    "name": "Array",
+    "desc": "合成数组",
+    "sig": "数组 = Array(元素1, 元素2, ...)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/array/"
+  },
+  {
+    "name": "Asc",
+    "desc": "获得ANSI码",
+    "sig": "结果 = Asc(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/asc/"
+  },
+  {
+    "name": "Atn",
+    "desc": "反正切",
+    "sig": "结果 = Atn(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/atn/"
+  },
+  {
+    "name": "Call",
+    "desc": "调用过程",
+    "sig": "Call 过程名([自定义参数1, 自定义参数2, ...])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/call/"
+  },
+  {
+    "name": "CatchTouchPoint",
+    "desc": "获取点击坐标",
+    "sig": "结果 = CatchTouchPoint(次数)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/catchtouchpoint/"
+  },
+  {
+    "name": "CBool",
+    "desc": "转布尔",
+    "sig": "结果 = CBool(表达式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/cbool/"
+  },
+  {
+    "name": "CDbl",
+    "desc": "转小数",
+    "sig": "结果 = CDbl(表达式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/cdbl/"
+  },
+  {
+    "name": "Chr",
+    "desc": "获得字符",
+    "sig": "结果 = Chr(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/chr/"
+  },
+  {
+    "name": "CInt",
+    "desc": "转整数",
+    "sig": "结果 = CInt(表达式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/cint/"
+  },
+  {
+    "name": "Cjson.Decode",
+    "desc": "json转table",
+    "sig": "结果 = Cjson.Decode(json文本)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/cjson.decode/"
+  },
+  {
+    "name": "Cjson.Encode",
+    "desc": "table转json",
+    "sig": "结果 = Cjson.Encode(table数据)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/cjson.encode/"
+  },
+  {
+    "name": "ClearKeyChain",
+    "desc": "清除钥匙串",
+    "sig": "ClearKeyChain 包名",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/clearkeychain/"
+  },
+  {
+    "name": "CLng",
+    "desc": "转整数",
+    "sig": "结果 = CLng(表达式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/clng/"
+  },
+  {
+    "name": "Clone",
+    "desc": "拷贝数组",
+    "sig": "新数组 = Clone(旧数组)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/clone/"
+  },
+  {
+    "name": "CmpColor",
+    "desc": "对比指定点颜色",
+    "sig": "结果 = CmpColor(横坐标x, 纵坐标y, 颜色值, 相似度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/cmpcolor/"
+  },
+  {
+    "name": "CmpColorEx",
+    "desc": "对比多个点颜色",
+    "sig": "结果 = CmpColorEx(对比颜色组, 相似度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/cmpcolorex/"
+  },
+  {
+    "name": "ColorDiff",
+    "desc": "获取俩个颜色BGR差值之和",
+    "sig": "结果 = ColorDiff(颜色1, 颜色2)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/colordiff/"
+  },
+  {
+    "name": "ColorToRGB",
+    "desc": "分解颜色成RGB",
+    "sig": "ColorToRGB 颜色, R, G, B",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/colortorgb/"
+  },
+  {
+    "name": "Contacts.Add",
+    "desc": "添加联系人",
+    "sig": "Contacts.Add(姓, 名, 电话号码)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/contacts.add/"
+  },
+  {
+    "name": "Contacts.Clear",
+    "desc": "清空联系人",
+    "sig": "结果 = Contacts.Clear()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/contacts.clear/"
+  },
+  {
+    "name": "Contacts.Delete",
+    "desc": "删除联系人",
+    "sig": "Contacts.Delete(电话号码)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/contacts.delete/"
+  },
+  {
+    "name": "Cos",
+    "desc": "余弦",
+    "sig": "结果 = Cos(弧度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/cos/"
+  },
+  {
+    "name": "CSng",
+    "desc": "转小数",
+    "sig": "结果 = CSng(表达式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/csng/"
+  },
+  {
+    "name": "CStr",
+    "desc": "转字符串",
+    "sig": "结果 = CStr(表达式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/cstr/"
+  },
+  {
+    "name": "Date",
+    "desc": "获得系统日期",
+    "sig": "结果 = Date()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/date/"
+  },
+  {
+    "name": "DateTime.Day",
+    "desc": "获得时间是当月的第几天",
+    "sig": "结果 = DateTime.Day([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.day/"
+  },
+  {
+    "name": "DateTime.Format",
+    "desc": "按照格式输出时间",
+    "sig": "结果 = DateTime.Format([格式][, 时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.format/"
+  },
+  {
+    "name": "DateTime.Hour",
+    "desc": "获得时间中的小时数",
+    "sig": "结果 = DateTime.Hour([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.hour/"
+  },
+  {
+    "name": "DateTime.Minute",
+    "desc": "获得时间中的分钟数",
+    "sig": "结果 = DateTime.Minute([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.minute/"
+  },
+  {
+    "name": "DateTime.Month",
+    "desc": "获得时间中的月份",
+    "sig": "结果 = DateTime.Month([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.month/"
+  },
+  {
+    "name": "DateTime.Second",
+    "desc": "获得时间中的秒数",
+    "sig": "结果 = DateTime.Second([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.second/"
+  },
+  {
+    "name": "DateTime.WeekDay",
+    "desc": "获得时间是星期几",
+    "sig": "结果 = DateTime.WeekDay([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.weekday/"
+  },
+  {
+    "name": "DateTime.Year",
+    "desc": "获得时间中的年份",
+    "sig": "结果 = DateTime.Year([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.year/"
+  },
+  {
+    "name": "DateTime.YearDay",
+    "desc": "获得时间是当年的第几天",
+    "sig": "结果 = DateTime.YearDay([时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/datetime.yearday/"
+  },
+  {
+    "name": "Delay",
+    "desc": "延时",
+    "sig": "Delay 时长",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/delay/"
+  },
+  {
+    "name": "Device.GetAppType",
+    "desc": "识别应用平台类型",
+    "sig": "结果 = Device.GetAppType()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getapptype/"
+  },
+  {
+    "name": "Device.GetBacklightLevel",
+    "desc": "获取屏幕亮度值",
+    "sig": "结果 = Device.GetBacklightLevel()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getbacklightlevel/"
+  },
+  {
+    "name": "Device.GetDPI",
+    "desc": "获取设备屏幕DPI",
+    "sig": "结果 = Device.GetDPI()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getdpi/"
+  },
+  {
+    "name": "Device.GetIccid",
+    "desc": "获取设备SIM卡ID",
+    "sig": "结果 = Device.GetIccid()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.geticcid/"
+  },
+  {
+    "name": "Device.GetImsi",
+    "desc": "获取设备IMSI号",
+    "sig": "结果 = Device.GetImsi()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getimsi/"
+  },
+  {
+    "name": "Device.GetIP",
+    "desc": "获取设备IP",
+    "sig": "结果 = Device.GetIP()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getip/"
+  },
+  {
+    "name": "Device.GetModel",
+    "desc": "获取设备型号",
+    "sig": "结果 = Device.GetModel()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getmodel/"
+  },
+  {
+    "name": "Device.GetName",
+    "desc": "获取设备名",
+    "sig": "结果 = Device.GetName()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getname/"
+  },
+  {
+    "name": "Device.GetOSType",
+    "desc": "获取设备类型",
+    "sig": "结果 = Device.GetOSType()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getostype/"
+  },
+  {
+    "name": "Device.GetVPNStatus",
+    "desc": "获取VPN状态",
+    "sig": "结果 = Device.GetVPNStatus()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.getvpnstatus/"
+  },
+  {
+    "name": "Device.IsLock",
+    "desc": "是否锁屏",
+    "sig": "结果 = Device.IsLock()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.islock/"
+  },
+  {
+    "name": "Device.Lock",
+    "desc": "锁屏",
+    "sig": "Device.Lock()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.lock/"
+  },
+  {
+    "name": "Device.PowerOff",
+    "desc": "关机",
+    "sig": "Device.PowerOff()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.poweroff/"
+  },
+  {
+    "name": "Device.Reboot",
+    "desc": "重启设备",
+    "sig": "Device.Reboot()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.reboot/"
+  },
+  {
+    "name": "Device.SetAirplaneMode",
+    "desc": "飞行模式开关",
+    "sig": "结果 = Device.SetAirplaneMode(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setairplanemode/"
+  },
+  {
+    "name": "Device.SetAssistiveTouchEnable",
+    "desc": "小圆点开关",
+    "sig": "结果 = Device.SetAssistiveTouchEnable(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setassistivetouchenable/"
+  },
+  {
+    "name": "Device.SetAutoLockTime",
+    "desc": "设置锁屏时间",
+    "sig": "Device.SetAutoLockTime(时间)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setautolocktime/"
+  },
+  {
+    "name": "Device.SetBacklightLevel",
+    "desc": "设置屏幕亮度值",
+    "sig": "Device.SetBacklightLevel(亮度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setbacklightlevel/"
+  },
+  {
+    "name": "Device.SetBTEnable",
+    "desc": "蓝牙开关",
+    "sig": "结果 = Device.SetBTEnable(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setbtenable/"
+  },
+  {
+    "name": "Device.SetCellularDataEnable",
+    "desc": "蜂窝网络开关",
+    "sig": "结果 = Device.SetCellularDataEnable(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setcellulardataenable/"
+  },
+  {
+    "name": "Device.SetReduceMotionEnable",
+    "desc": "减弱动效开关",
+    "sig": "结果 = Device.SetReduceMotionEnable(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setreducemotionenable/"
+  },
+  {
+    "name": "Device.SetRotationLockEnable",
+    "desc": "锁定设备方向",
+    "sig": "结果 = Device.SetRotationLockEnable(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setrotationlockenable/"
+  },
+  {
+    "name": "Device.SetVolumeLevel",
+    "desc": "设置所有音量",
+    "sig": "Device.SetVolumeLevel(音量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setvolumelevel/"
+  },
+  {
+    "name": "Device.SetVPNEnable",
+    "desc": "VPN开关",
+    "sig": "结果 = Device.SetVPNEnable(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setvpnenable/"
+  },
+  {
+    "name": "Device.SetWifiEnable",
+    "desc": "无线开关",
+    "sig": "结果 = Device.SetWifiEnable(开关)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.setwifienable/"
+  },
+  {
+    "name": "Device.UnLock",
+    "desc": "解锁",
+    "sig": "Device.UnLock()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/device.unlock/"
+  },
+  {
+    "name": "Dialog.InputBox",
+    "desc": "弹出输入窗",
+    "sig": "结果 = Dialog.InputBox(提示文本)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dialog.inputbox/"
+  },
+  {
+    "name": "Dialog.MsgBox",
+    "desc": "弹出对话窗",
+    "sig": "结果 = Dialog.MsgBox(内容, 按钮)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dialog.msgbox/"
+  },
+  {
+    "name": "Dim",
+    "desc": "定义变量",
+    "sig": "Dim 变量[, 数组(), ...]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dim/"
+  },
+  {
+    "name": "Dir.Copy",
+    "desc": "复制文件或文件夹",
+    "sig": "结果 = Dir.Copy(原路径, 新路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dir.copy/"
+  },
+  {
+    "name": "Dir.Create",
+    "desc": "创建文件夹",
+    "sig": "结果 = Dir.Create(路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dir.create/"
+  },
+  {
+    "name": "Dir.Delete",
+    "desc": "删除文件",
+    "sig": "结果 = Dir.Delete(路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dir.delete/"
+  },
+  {
+    "name": "Dir.Exist",
+    "desc": "判断文件是否存在",
+    "sig": "结果 = Dir.Exist(路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dir.exist/"
+  },
+  {
+    "name": "Dir.Move",
+    "desc": "移动文件",
+    "sig": "结果 = Dir.Move(原路径, 新路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dir.move/"
+  },
+  {
+    "name": "Dir.Rename",
+    "desc": "重命名文件",
+    "sig": "结果 = Dir.Rename(原路径, 新路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/dir.rename/"
+  },
+  {
+    "name": "Do",
+    "desc": "循环",
+    "sig": "Do … Loop",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/do/"
+  },
+  {
+    "name": "Element.Find",
+    "desc": "查找指定元素",
+    "sig": "结果 = Element.Find(class, text)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/element.find/"
+  },
+  {
+    "name": "Element.GetAll",
+    "desc": "获取界面元素",
+    "sig": "结果 = Element.GetAll()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/element.getall/"
+  },
+  {
+    "name": "Element.GetAllInJson",
+    "desc": "获取界面所有元素",
+    "sig": "结果 = Element.GetAllInJson()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/element.getallinjson/"
+  },
+  {
+    "name": "Element.GetText",
+    "desc": "获取元素文本内容",
+    "sig": "结果 = Element.GetText(界面json)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/element.gettext/"
+  },
+  {
+    "name": "Element.GetWebView",
+    "desc": "获取WEB页面内容",
+    "sig": "结果 = Element.GetWebView([JavaScript])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/element.getwebview/"
+  },
+  {
+    "name": "Element.InjectWebView",
+    "desc": "绑定WEB页面",
+    "sig": "结果 = Element.InjectWebView(应用包名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/element.injectwebview/"
+  },
+  {
+    "name": "EnableFastCapture",
+    "desc": "快速取色(不支持IOS)",
+    "sig": "结果 = EnableFastCapture(状态)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/enablefastcapture/"
+  },
+  {
+    "name": "Encode.JsonToTable",
+    "desc": "将Json转成Table",
+    "sig": "结果 = Encode.JsonToTable(Json)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/encode.jsontotable/"
+  },
+  {
+    "name": "Encode.Md5",
+    "desc": "字符串Md5加密",
+    "sig": "结果 = Encode.Md5(明文)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/encode.md5/"
+  },
+  {
+    "name": "Encode.TableToJson",
+    "desc": "将Table转成Json",
+    "sig": "结果 = Encode.TableToJson(键值表)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/encode.tabletojson/"
+  },
+  {
+    "name": "EndScript",
+    "desc": "脚本停止运行",
+    "sig": "EndScript",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/endscript/"
+  },
+  {
+    "name": "Exp",
+    "desc": "自然对数的幂次方",
+    "sig": "结果 = Exp(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/exp/"
+  },
+  {
+    "name": "File.Append",
+    "desc": "追加内容到文件",
+    "sig": "File.Append 文件路径[, 内容1, 内容2, ...]",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.append/"
+  },
+  {
+    "name": "File.Bytes",
+    "desc": "获取文件字节数大小",
+    "sig": "结果 = File.Bytes(文件路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.bytes/"
+  },
+  {
+    "name": "File.DeleteLine",
+    "desc": "删除文本指定行内容",
+    "sig": "File.DeleteLine 文件路径, 指定行",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.deleteline/"
+  },
+  {
+    "name": "File.Length",
+    "desc": "获取文本字符数量",
+    "sig": "结果 = File.Length(文件路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.length/"
+  },
+  {
+    "name": "File.LinesNumber",
+    "desc": "获取文本总行数",
+    "sig": "结果 = File.LinesNumber(文件路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.linesnumber/"
+  },
+  {
+    "name": "File.Read",
+    "desc": "读取文件内容",
+    "sig": "结果 = File.Read(文件路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.read/"
+  },
+  {
+    "name": "File.ReadLine",
+    "desc": "读取文本指定行内容",
+    "sig": "结果 = File.ReadLine(文件路径, 指定行)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.readline/"
+  },
+  {
+    "name": "File.ReadLines",
+    "desc": "读取文本文件内容数组",
+    "sig": "结果 = File.ReadLines(文件路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.readlines/"
+  },
+  {
+    "name": "File.Write",
+    "desc": "写内容到文件",
+    "sig": "File.Write 文件路径[, 内容1, 内容2, ...]",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.write/"
+  },
+  {
+    "name": "File.WriteLine",
+    "desc": "写入文本内容到指定行",
+    "sig": "File.WriteLine 文件路径, 指定行, 内容",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.writeline/"
+  },
+  {
+    "name": "File.WriteLines",
+    "desc": "写入数组内容到文件",
+    "sig": "File.WriteLines 文件路径, 内容数组",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/file.writelines/"
+  },
+  {
+    "name": "FindColor",
+    "desc": "寻找颜色",
+    "sig": "序号 = FindColor(左上角x, 左上角y, 右下角x, 右下角y, 颜色值, 方向, 相似度, 返回x坐标, 返回y坐标)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/findcolor/"
+  },
+  {
+    "name": "FindMultiColor",
+    "desc": "多点找色",
+    "sig": "FindMultiColor 左上角x, 左上角y, 右下角x, 右下角y, 第一点颜色, 偏移颜色组, 方向, 相似度, 返回x坐标, 返回y坐标",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/findmulticolor/"
+  },
+  {
+    "name": "FindPic",
+    "desc": "找图",
+    "sig": "序号 = FindPic(左上角x, 左上角y, 右下角x, 右下角y, 图片, 偏色, 方向, 相似度, 返回x坐标, 返回y坐标)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/findpic/"
+  },
+  {
+    "name": "FindStr",
+    "desc": "区域找字",
+    "sig": "序号 = FindStr(左上角x, 左上角y, 右下角x, 右下角y, 文字, 颜色值, 相似度, 返回x坐标, 返回y坐标)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/findstr/"
+  },
+  {
+    "name": "Fix",
+    "desc": "取整",
+    "sig": "结果 = Fix(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fix/"
+  },
+  {
+    "name": "For",
+    "desc": "循环一定次数",
+    "sig": "For i = 起点 To 终点 … Next",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/for/"
+  },
+  {
+    "name": "Function",
+    "desc": "函数",
+    "sig": "Function 函数名(参数) … End Function",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/function/"
+  },
+  {
+    "name": "FW.AddButton",
+    "desc": "创建按钮控件",
+    "sig": "结果 = FW.AddButton(父窗口,控件名称,文字内容,x,y,宽,高)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.addbutton/"
+  },
+  {
+    "name": "FW.AddImageView",
+    "desc": "创建图像控件",
+    "sig": "结果 = FW.AddImageView(父窗口,控件名称,图片路径,x,y,宽,高)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.addimageview/"
+  },
+  {
+    "name": "FW.AddTextView",
+    "desc": "创建文字框控件",
+    "sig": "结果 = FW.AddTextView(父窗口,控件名称,文字内容,x,y,宽,高)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.addtextview/"
+  },
+  {
+    "name": "FW.Close",
+    "desc": "关闭悬浮窗并销毁",
+    "sig": "结果 = FW.Close(浮窗名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.close/"
+  },
+  {
+    "name": "FW.GetEnabled",
+    "desc": "获取可用状态",
+    "sig": "结果 = FW.GetEnabled(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.getenabled/"
+  },
+  {
+    "name": "FW.GetTextColor",
+    "desc": "获取文字颜色",
+    "sig": "结果 = FW.GetTextColor(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.gettextcolor/"
+  },
+  {
+    "name": "FW.GetValue",
+    "desc": "获取属性值",
+    "sig": "结果 = FW.GetValue(浮窗或控件)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.getvalue/"
+  },
+  {
+    "name": "FW.GetVisible",
+    "desc": "获取显示状态",
+    "sig": "结果 = FW.GetVisible(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.getvisible/"
+  },
+  {
+    "name": "FW.Hide",
+    "desc": "悬浮窗隐藏",
+    "sig": "结果 = FW.Hide(浮窗名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.hide/"
+  },
+  {
+    "name": "FW.IsTouchMove",
+    "desc": "设置悬浮窗允许拖动",
+    "sig": "结果 = FW.IsTouchMove(浮窗名,锁定状态)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.istouchmove/"
+  },
+  {
+    "name": "FW.NewFWindow",
+    "desc": "创建悬浮窗",
+    "sig": "结果 = FW.NewFWindow(浮窗名,x,y,宽,高)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.newfwindow/"
+  },
+  {
+    "name": "FW.Opacity",
+    "desc": "设置悬浮窗透明度",
+    "sig": "结果 = FW.Opacity(浮窗名,透明百分比)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.opacity/"
+  },
+  {
+    "name": "FW.SetBackColor",
+    "desc": "设置背景颜色",
+    "sig": "结果 = FW.SetBackColor(控件名称,颜色值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setbackcolor/"
+  },
+  {
+    "name": "FW.SetButton",
+    "desc": "重设按钮控件",
+    "sig": "结果 = FW.SetButton(控件名称,文字内容,x,y,宽,高)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setbutton/"
+  },
+  {
+    "name": "FW.SetEnabled",
+    "desc": "设置可用状态",
+    "sig": "结果 = FW.SetEnabled(控件名称, 可用状态)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setenabled/"
+  },
+  {
+    "name": "FW.SetHeight",
+    "desc": "设置高度",
+    "sig": "FW.SetHeight 控件名称, 高度",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setheight/"
+  },
+  {
+    "name": "FW.SetImageView",
+    "desc": "重设图像控件",
+    "sig": "结果 = FW.SetImageView(控件名称,图片路径,x,y,宽,高)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setimageview/"
+  },
+  {
+    "name": "FW.SetLeft",
+    "desc": "设置左边位置",
+    "sig": "FW.SetLeft 控件名称, 左边位置",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setleft/"
+  },
+  {
+    "name": "FW.SetOnClick",
+    "desc": "设置单击事件",
+    "sig": "结果 = FW.SetOnClick(浮窗或控件, 事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setonclick/"
+  },
+  {
+    "name": "FW.SetOnClose",
+    "desc": "悬浮窗关闭事件",
+    "sig": "结果 = FW.SetOnClose(浮窗名, 事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setonclose/"
+  },
+  {
+    "name": "FW.SetOnShow",
+    "desc": "悬浮窗显示事件",
+    "sig": "结果 = FW.SetOnShow(浮窗名, 事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setonshow/"
+  },
+  {
+    "name": "FW.SetOnTouch",
+    "desc": "悬浮窗长按事件",
+    "sig": "结果 = FW.SetOnTouch(浮窗名, 事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setontouch/"
+  },
+  {
+    "name": "FW.SetOnTouchDown",
+    "desc": "悬浮窗按下事件",
+    "sig": "结果 = FW.SetOnTouchDown(浮窗名, 事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setontouchdown/"
+  },
+  {
+    "name": "FW.SetOnTouchMove",
+    "desc": "悬浮窗拖动事件",
+    "sig": "结果 = FW.SetOnTouchMove(浮窗名, 事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setontouchmove/"
+  },
+  {
+    "name": "FW.SetOnTouchUp",
+    "desc": "悬浮窗弹起事件",
+    "sig": "结果 = FW.SetOnTouchUp(浮窗名, 事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setontouchup/"
+  },
+  {
+    "name": "FW.SetPicture",
+    "desc": "设置背景图片",
+    "sig": "结果 = FW.SetPicture(控件名称,图片路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setpicture/"
+  },
+  {
+    "name": "FW.SetSmoothing",
+    "desc": "设置悬浮窗倒圆角",
+    "sig": "结果 = FW.SetSmoothing(浮窗名,圆角半径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setsmoothing/"
+  },
+  {
+    "name": "FW.SetText",
+    "desc": "设置文字内容",
+    "sig": "结果 = FW.SetText(控件名称,文字内容)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.settext/"
+  },
+  {
+    "name": "FW.SetTextColor",
+    "desc": "设置文字颜色",
+    "sig": "结果 = FW.SetTextColor(控件名称,颜色值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.settextcolor/"
+  },
+  {
+    "name": "FW.SetTextSize",
+    "desc": "设置文字大小",
+    "sig": "结果 = FW.SetTextSize(控件名称,文字大小)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.settextsize/"
+  },
+  {
+    "name": "FW.SetTextView",
+    "desc": "重设文字框控件",
+    "sig": "结果 = FW.SetTextView(控件名称,文字内容,x,y,宽,高)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.settextview/"
+  },
+  {
+    "name": "FW.SetTop",
+    "desc": "设置上边位置",
+    "sig": "FW.SetTop 控件名称, 上边位置",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.settop/"
+  },
+  {
+    "name": "FW.SetVisible",
+    "desc": "设置显示状态",
+    "sig": "结果 = FW.SetVisible(控件名称, 可见状态)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setvisible/"
+  },
+  {
+    "name": "FW.SetWidth",
+    "desc": "设置宽度",
+    "sig": "FW.SetWidth 控件名称, 宽度",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.setwidth/"
+  },
+  {
+    "name": "FW.Show",
+    "desc": "显示悬浮窗",
+    "sig": "结果 = FW.Show(浮窗名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.show/"
+  },
+  {
+    "name": "FW.zOrder",
+    "desc": "设置悬浮窗显示顺序",
+    "sig": "结果 = FW.zOrder(浮窗或控件,是否置前)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/fw.zorder/"
+  },
+  {
+    "name": "GetAppDataPath",
+    "desc": "获取应用存档路径",
+    "sig": "路径 = GetAppDataPath(包名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getappdatapath/"
+  },
+  {
+    "name": "GetAppPath",
+    "desc": "获取应用安装路径",
+    "sig": "结果 = GetAppPath(包名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getapppath/"
+  },
+  {
+    "name": "GetColorNum",
+    "desc": "获取区域颜色数量",
+    "sig": "颜色数量 = GetColorNum(左上角x, 左上角y, 右下角x, 右下角y, 颜色值, 相似度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getcolornum/"
+  },
+  {
+    "name": "GetDeviceID",
+    "desc": "获取设备唯一编号",
+    "sig": "编号 = GetDeviceID()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getdeviceid/"
+  },
+  {
+    "name": "GetKeepState",
+    "desc": "获取保持屏幕状态",
+    "sig": "状态 = GetKeepState()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getkeepstate/"
+  },
+  {
+    "name": "GetNetType",
+    "desc": "获取网络类型",
+    "sig": "结果 = GetNetType()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getnettype/"
+  },
+  {
+    "name": "GetNetworkTime",
+    "desc": "获取网络时间",
+    "sig": "结果 = GetNetworkTime()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getnetworktime/"
+  },
+  {
+    "name": "GetPixelColor",
+    "desc": "获取指定点颜色",
+    "sig": "颜色 = GetPixelColor(横坐标x, 纵坐标y[, 返回类型])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getpixelcolor/"
+  },
+  {
+    "name": "GetPixelRGB",
+    "desc": "得到指定点RGB三分量",
+    "sig": "GetPixelRGB 横坐标x, 纵坐标y, R分量, G分量, B分量",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getpixelrgb/"
+  },
+  {
+    "name": "GetRegKeyInfo",
+    "desc": "获取注册码备注",
+    "sig": "结果 = GetRegKeyInfo()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getregkeyinfo/"
+  },
+  {
+    "name": "GetRemoteConfig",
+    "desc": "获取在线脚本配置(企业版)",
+    "sig": "结果 = GetRemoteConfig()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getremoteconfig/"
+  },
+  {
+    "name": "GetRunningApp",
+    "desc": "读取包名列表",
+    "sig": "应用数组 = GetRunningApp()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getrunningapp/"
+  },
+  {
+    "name": "GetScreenColorDep",
+    "desc": "返回屏幕颜色深度",
+    "sig": "色深 = GetScreenColorDep()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getscreencolordep/"
+  },
+  {
+    "name": "GetScreenRotation",
+    "desc": "获取屏幕旋转方向",
+    "sig": "方向 = GetScreenRotation()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getscreenrotation/"
+  },
+  {
+    "name": "GetScreenX",
+    "desc": "返回屏幕宽度",
+    "sig": "横向分辨率 = GetScreenX()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getscreenx/"
+  },
+  {
+    "name": "GetScreenY",
+    "desc": "返回屏幕高度",
+    "sig": "纵向分辨率 = GetScreenY()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getscreeny/"
+  },
+  {
+    "name": "GetSdcardDir",
+    "desc": "获取SD卡目录",
+    "sig": "路径 = GetSdcardDir()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/getsdcarddir/"
+  },
+  {
+    "name": "GetTempDir",
+    "desc": "获取临时目录",
+    "sig": "路径 = GetTempDir()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/gettempdir/"
+  },
+  {
+    "name": "Goto",
+    "desc": "跳转到标记",
+    "sig": "Goto 标记",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/goto/"
+  },
+  {
+    "name": "Hex",
+    "desc": "转十六进制",
+    "sig": "结果 = Hex(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/hex/"
+  },
+  {
+    "name": "HideControlBar",
+    "desc": "隐藏控制台浮窗",
+    "sig": "HideControlBar",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/hidecontrolbar/"
+  },
+  {
+    "name": "iconv.Transcoding",
+    "desc": "字符串编码转换",
+    "sig": "结果 = iconv.Transcoding(目标编码, 待转换编码, 待转换内容)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/iconv.transcoding/"
+  },
+  {
+    "name": "If",
+    "desc": "如果..则",
+    "sig": "If 条件 Then … End If",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/if/"
+  },
+  {
+    "name": "Image.Binaryzation",
+    "desc": "屏幕二值化",
+    "sig": "结果 = Image.Binaryzation(x1, y1, x2, y2, 阈值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.binaryzation/"
+  },
+  {
+    "name": "Image.BinaryzationImg",
+    "desc": "图片二值化",
+    "sig": "结果 = Image.BinaryzationImg(图片路径, 阈值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.binaryzationimg/"
+  },
+  {
+    "name": "Image.ClearAlbum",
+    "desc": "清空相册",
+    "sig": "Image.ClearAlbum()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.clearalbum/"
+  },
+  {
+    "name": "Image.FindColorBlock",
+    "desc": "区域找色块",
+    "sig": "结果 = Image.FindColorBlock(左上角x, 左上角y, 右下角x, 右下角y, 颜色, 宽度, 高度, 数量, 方向, 相似度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.findcolorblock/"
+  },
+  {
+    "name": "Image.FindMultiColor",
+    "desc": "多点找色返回全部坐标",
+    "sig": "结果 = Image.FindMultiColor(左上角x, 左上角y, 右下角x, 右下角y, 第一点颜色, 偏移颜色组, 方向, 相似度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.findmulticolor/"
+  },
+  {
+    "name": "Image.FindPic",
+    "desc": "区域找图返回所有坐标",
+    "sig": "结果 = Image.FindPic(左上角x, 左上角y, 右下角x, 右下角y, 图片路径, 偏色, 方向, 相似度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.findpic/"
+  },
+  {
+    "name": "Image.GetPicData",
+    "desc": "获取图片图像数据",
+    "sig": "结果 = Image.GetPicData(图片路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.getpicdata/"
+  },
+  {
+    "name": "Image.GetScreenData",
+    "desc": "获取屏幕图像数据",
+    "sig": "结果 = Image.GetScreenData(左上角x, 左上角y, 右下角x, 右下角y)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.getscreendata/"
+  },
+  {
+    "name": "Image.OcrText",
+    "desc": "本地OCR文字识别",
+    "sig": "结果 = Image.OcrText(x1, y1, x2, y2, 语言, 方向)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.ocrtext/"
+  },
+  {
+    "name": "Image.PicFindMultiColor",
+    "desc": "二值化图片区域多点找色",
+    "sig": "结果 = Image.PicFindMultiColor(图片路径, x1, y1, x2, y2, 第一个点颜色, 偏移颜色组)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.picfindmulticolor/"
+  },
+  {
+    "name": "Image.QrDecode",
+    "desc": "二维码图片解析",
+    "sig": "结果 = Image.QrDecode(图片路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.qrdecode/"
+  },
+  {
+    "name": "Image.QrEncode",
+    "desc": "二维码图片生成",
+    "sig": "结果 = Image.QrEncode(图片路径, 文本内容, 图片大小)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.qrencode/"
+  },
+  {
+    "name": "Image.SaveImageToAlbum",
+    "desc": "图片存入相册",
+    "sig": "",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.saveimagetoalbum/"
+  },
+  {
+    "name": "Image.SavePixelData",
+    "desc": "保存图像数据为图片",
+    "sig": "结果 = Image.SavePixelData(图像数据, 保存路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.savepixeldata/"
+  },
+  {
+    "name": "Image.SaveVideoToAlbum",
+    "desc": "视频存入相册",
+    "sig": "Image.SaveVideoToAlbum 视频路径",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.savevideotoalbum/"
+  },
+  {
+    "name": "Image.SetRotation",
+    "desc": "图片顺时针旋转",
+    "sig": "结果 = Image.SetRotation(图片路径, 角度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.setrotation/"
+  },
+  {
+    "name": "Image.Size",
+    "desc": "获取图片尺寸",
+    "sig": "结果 = Image.Size(图片路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.size/"
+  },
+  {
+    "name": "Image.SnapAndSave",
+    "desc": "截图保存到相册",
+    "sig": "Image.SnapAndSave x1, y1, x2, y2",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/image.snapandsave/"
+  },
+  {
+    "name": "Import",
+    "desc": "导入命令",
+    "sig": "Import 文件名",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/import/"
+  },
+  {
+    "name": "InputText",
+    "desc": "输入内容",
+    "sig": "InputText 内容[, 模式]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/inputtext/"
+  },
+  {
+    "name": "Instr",
+    "desc": "查找字符",
+    "sig": "结果 = Instr(起始位置, 原字符串, 搜索字符串[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/instr/"
+  },
+  {
+    "name": "InStrRev",
+    "desc": "反方向查找字符",
+    "sig": "结果 = InStrRev(原字符串, 搜索字符串, 起始位置[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/instrrev/"
+  },
+  {
+    "name": "Int",
+    "desc": "取整",
+    "sig": "结果 = Int(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/int/"
+  },
+  {
+    "name": "Is64Bit",
+    "desc": "是否64位系统",
+    "sig": "结果 = Is64Bit()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/is64bit/"
+  },
+  {
+    "name": "IsArray",
+    "desc": "判断是否为数组",
+    "sig": "结果 = IsArray(参数)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/isarray/"
+  },
+  {
+    "name": "IsNull",
+    "desc": "判断是否为空",
+    "sig": "结果 = IsNull(参数)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/isnull/"
+  },
+  {
+    "name": "IsNumeric",
+    "desc": "判断是否为数字",
+    "sig": "结果 = IsNumeric(参数)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/isnumeric/"
+  },
+  {
+    "name": "IsRoot",
+    "desc": "是否ROOT环境",
+    "sig": "结果 = IsRoot()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/isroot/"
+  },
+  {
+    "name": "Join",
+    "desc": "合成字符串",
+    "sig": "结果 = Join(数组, 分隔符)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/join/"
+  },
+  {
+    "name": "KeepCapture",
+    "desc": "截图至内存",
+    "sig": "KeepCapture",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/keepcapture/"
+  },
+  {
+    "name": "KeepScreen",
+    "desc": "设置屏幕是否常亮",
+    "sig": "KeepScreen 开关",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/keepscreen/"
+  },
+  {
+    "name": "KeyDown",
+    "desc": "按下",
+    "sig": "KeyDown 按键名",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/keydown/"
+  },
+  {
+    "name": "KeyPress",
+    "desc": "按键",
+    "sig": "KeyPress 按键名",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/keypress/"
+  },
+  {
+    "name": "KeyUp",
+    "desc": "弹起",
+    "sig": "KeyUp 按键名",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/keyup/"
+  },
+  {
+    "name": "KillApp",
+    "desc": "关闭应用",
+    "sig": "KillApp 包名[, 方式]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/killapp/"
+  },
+  {
+    "name": "LCase",
+    "desc": "转小写",
+    "sig": "结果 = LCase(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/lcase/"
+  },
+  {
+    "name": "Left",
+    "desc": "取左边字符",
+    "sig": "结果 = Left(原字符串, 数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/left/"
+  },
+  {
+    "name": "Len",
+    "desc": "获得字符串数目",
+    "sig": "结果 = Len(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/len/"
+  },
+  {
+    "name": "lfs.Attributes",
+    "desc": "获取文件属性",
+    "sig": "结果 = lfs.Attributes(文件路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lfs.attributes/"
+  },
+  {
+    "name": "lfs.Chdir",
+    "desc": "设置lfs库的工作路径",
+    "sig": "结果 = lfs.Chdir(目录路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lfs.chdir/"
+  },
+  {
+    "name": "lfs.Currentdir",
+    "desc": "获取lfs库的工作路径",
+    "sig": "结果 = lfs.Currentdir()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lfs.currentdir/"
+  },
+  {
+    "name": "lfs.Mkdir",
+    "desc": "新建目录",
+    "sig": "结果 = lfs.Mkdir(目录路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lfs.mkdir/"
+  },
+  {
+    "name": "lfs.Rmdir",
+    "desc": "删除目录",
+    "sig": "结果 = lfs.Rmdir(目录路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lfs.rmdir/"
+  },
+  {
+    "name": "lfs.ScanPath",
+    "desc": "删除目录",
+    "sig": "结果 = lfs.ScanPath(目录路径[, 遍历类型, 是否递归遍历])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lfs.scanpath/"
+  },
+  {
+    "name": "lfs.Touch",
+    "desc": "修改文件时间",
+    "sig": "结果 = lfs.Touch(文件路径[, 访问时间, 修改时间])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lfs.touch/"
+  },
+  {
+    "name": "Ln",
+    "desc": "自然对数为底的对数",
+    "sig": "结果 = Ln(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ln/"
+  },
+  {
+    "name": "Log.Close",
+    "desc": "关闭日志记录",
+    "sig": "Log.Close",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/log.close/"
+  },
+  {
+    "name": "Log.Open",
+    "desc": "开启日志记录",
+    "sig": "结果 = Log.Open([文件名[, 行数]])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/log.open/"
+  },
+  {
+    "name": "lpeg.LPeg_match",
+    "desc": "模式匹配",
+    "sig": "结果 = lpeg.LPeg_match(模式, 待匹配文本)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lpeg.lpeg_match/"
+  },
+  {
+    "name": "lpeg.LPeg_P",
+    "desc": "匹配开头",
+    "sig": "结果 = lpeg.LPeg_P(匹配内容[, 匹配次数])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lpeg.lpeg_p/"
+  },
+  {
+    "name": "lpeg.LPeg_R",
+    "desc": "匹配范围",
+    "sig": "结果 = lpeg.LPeg_R(匹配范围[, 匹配次数])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lpeg.lpeg_r/"
+  },
+  {
+    "name": "lpeg.LPeg_S",
+    "desc": "匹配集合",
+    "sig": "结果 = lpeg.LPeg_S(匹配集合[, 匹配次数])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/lpeg.lpeg_s/"
+  },
+  {
+    "name": "LTrim",
+    "desc": "去掉左边空格",
+    "sig": "结果 = LTrim(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ltrim/"
+  },
+  {
+    "name": "Mid",
+    "desc": "取指定字符串",
+    "sig": "结果 = Mid(字符串, 开始位置, 截取数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/mid/"
+  },
+  {
+    "name": "Mod",
+    "desc": "取余运算 Mod",
+    "sig": "返回值 = 表达式1 Mod 表达式2",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/mod/"
+  },
+  {
+    "name": "MoveZoomIn",
+    "desc": "放大滑动",
+    "sig": "MoveZoomIn x1, y1, x2, y2[, 速度]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/movezoomin/"
+  },
+  {
+    "name": "MoveZoomOut",
+    "desc": "捏合",
+    "sig": "MoveZoomOut x1, y1, x2, y2[, 速度]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/movezoomout/"
+  },
+  {
+    "name": "Not",
+    "desc": "逻辑非 Not",
+    "sig": "结果 = Not(表达式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/not/"
+  },
+  {
+    "name": "Now",
+    "desc": "获得系统日期时间",
+    "sig": "结果 = Now()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/now/"
+  },
+  {
+    "name": "Ocr",
+    "desc": "文字识别",
+    "sig": "文字 = Ocr(左上角x, 左上角y, 右下角x, 右下角y, 颜色值, 相似度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ocr/"
+  },
+  {
+    "name": "Oct",
+    "desc": "转换成八进制",
+    "sig": "结果 = Oct(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/oct/"
+  },
+  {
+    "name": "OnScriptExit",
+    "desc": "脚本停止事件函数",
+    "sig": "Function OnScriptExit()//这里面写脚本停止时想自动运行的代码End Function",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/onscriptexit/"
+  },
+  {
+    "name": "Or",
+    "desc": "逻辑或 Or",
+    "sig": "结果 = 表达式1 Or 表达式2",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/or/"
+  },
+  {
+    "name": "Phone.Dial",
+    "desc": "输入电话号码",
+    "sig": "Phone.Dial 号码",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/phone.dial/"
+  },
+  {
+    "name": "Phone.DialOut",
+    "desc": "拨打电话号码",
+    "sig": "Phone.DialOut 号码",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/phone.dialout/"
+  },
+  {
+    "name": "Phone.Message",
+    "desc": "发短信",
+    "sig": "Phone.Message 号码, 内容",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/phone.message/"
+  },
+  {
+    "name": "PlaySound",
+    "desc": "播放音频",
+    "sig": "PlaySound 文件路径",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/playsound/"
+  },
+  {
+    "name": "PutAttachment",
+    "desc": "释放附件",
+    "sig": "PutAttachment 路径[, 文件名]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/putattachment/"
+  },
+  {
+    "name": "Randomize",
+    "desc": "初始化随机数",
+    "sig": "Randomize [数值]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/randomize/"
+  },
+  {
+    "name": "RandomsTap",
+    "desc": "随机真实点击带抖动",
+    "sig": "RandomsTap x, y[, 随机范围[, 显示图片]]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/randomstap/"
+  },
+  {
+    "name": "RandomTap",
+    "desc": "随机点击",
+    "sig": "RandomTap x, y[, 随机范围[, 显示图片]]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/randomtap/"
+  },
+  {
+    "name": "ReadConfig",
+    "desc": "读取配置",
+    "sig": "结果 = ReadConfig(配置名称[, 默认值[, 模式]])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/readconfig/"
+  },
+  {
+    "name": "ReadUIConfig",
+    "desc": "读取界面配置",
+    "sig": "结果 = ReadUIConfig(界面元素名[, 默认值])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/readuiconfig/"
+  },
+  {
+    "name": "ReleaseCapture",
+    "desc": "释放内存中的截图",
+    "sig": "ReleaseCapture",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/releasecapture/"
+  },
+  {
+    "name": "Rem",
+    "desc": "标记",
+    "sig": "Rem 标记",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/rem/"
+  },
+  {
+    "name": "RemoteRunLog",
+    "desc": "远程运行日志(企业版)",
+    "sig": "结果 = RemoteRunLog(日志表)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/remoterunLog/"
+  },
+  {
+    "name": "Replace",
+    "desc": "替换字符",
+    "sig": "结果 = Replace(原字符串, 被替换字符, 用于替换字符[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/replace/"
+  },
+  {
+    "name": "ResetScreenScale",
+    "desc": "取消屏幕缩放",
+    "sig": "ResetScreenScale",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/resetscreenscale/"
+  },
+  {
+    "name": "RestartScript",
+    "desc": "重新启动脚本",
+    "sig": "RestartScript",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/restartscript/"
+  },
+  {
+    "name": "RGB",
+    "desc": "合并颜色",
+    "sig": "结果 = RGB(R, G, B)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/rgb/"
+  },
+  {
+    "name": "Right",
+    "desc": "取右边字符",
+    "sig": "结果 = Right(原字符串, 数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/right/"
+  },
+  {
+    "name": "Rnd",
+    "desc": "随机数",
+    "sig": "结果 = Rnd()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/rnd/"
+  },
+  {
+    "name": "Round",
+    "desc": "四舍五入",
+    "sig": "结果 = Round(数值[, 位数])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/round/"
+  },
+  {
+    "name": "RTrim",
+    "desc": "去掉右边空格",
+    "sig": "结果 = RTrim(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/rtrim/"
+  },
+  {
+    "name": "RunApp",
+    "desc": "运行应用",
+    "sig": "RunApp 包名[, 组件名]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/runapp/"
+  },
+  {
+    "name": "Select Case",
+    "desc": "Select Case 情况条件选择",
+    "sig": "Select Case 表达式 … End Select",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/select-case/"
+  },
+  {
+    "name": "SendSimpleEmail",
+    "desc": "发送邮件",
+    "sig": "结果 = SendSimpleEmail(SMTP服务器, 发件人邮箱, 发件人密码, 邮件主题, 邮件内容, 收件人邮箱)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sendsimpleemail/"
+  },
+  {
+    "name": "SetAppSpeed",
+    "desc": "加减速APP",
+    "sig": "SetAppSpeed 包名[, 速率]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setappspeed/"
+  },
+  {
+    "name": "SetCaptureMode",
+    "desc": "设置截图模式",
+    "sig": "SetCaptureMode 模式",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setcapturemode/"
+  },
+  {
+    "name": "SetControlBarPos",
+    "desc": "设置浮窗",
+    "sig": "SetControlBarPos 位置比例[, 锁定状态[, 靠边]]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setcontrolbarpos/"
+  },
+  {
+    "name": "SetDict",
+    "desc": "设置字库文件（旧版）",
+    "sig": "结果 = SetDict(序号, 字库)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setdict/"
+  },
+  {
+    "name": "SetDictEx",
+    "desc": "设置字库文件（新版）",
+    "sig": "结果 = SetDictEx(序号, 字库)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setdictex/"
+  },
+  {
+    "name": "SetOffsetInterval",
+    "desc": "设置点阵比对间隔",
+    "sig": "结果 = SetOffsetInterval(对比间隔)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setoffsetinterval/"
+  },
+  {
+    "name": "SetRowsNumber",
+    "desc": "设置特征匹配行数",
+    "sig": "结果 = SetRowsNumber(匹配行数)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setrowsnumber/"
+  },
+  {
+    "name": "SetScreenScale",
+    "desc": "设置屏幕缩放",
+    "sig": "SetScreenScale 开发宽度, 开发高度[, 输出缩放]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/setscreenscale/"
+  },
+  {
+    "name": "Sgn",
+    "desc": "数字符号",
+    "sig": "结果 = Sgn(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sgn/"
+  },
+  {
+    "name": "Shake",
+    "desc": "摇动命令",
+    "sig": "Shake",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/shake/"
+  },
+  {
+    "name": "ShowMessage",
+    "desc": "显示信息",
+    "sig": "ShowMessage 信息[, 显示时间[, X, Y]]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/showmessage/"
+  },
+  {
+    "name": "Sin",
+    "desc": "正弦",
+    "sig": "结果 = Sin(弧度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sin/"
+  },
+  {
+    "name": "SmartOcr",
+    "desc": "免字库识别数字",
+    "sig": "结果 = SmartOcr(左上角x, 左上角y, 右下角x, 右下角y, 颜色值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/smartocr/"
+  },
+  {
+    "name": "SnapShot",
+    "desc": "截图至文件",
+    "sig": "SnapShot 保存路径[, 左上角x, 左上角y, 右下角x, 右下角y]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/snapshot/"
+  },
+  {
+    "name": "SnapShotEx",
+    "desc": "截屏至JPG文件",
+    "sig": "SnapShotEx 保存路径[, x1, y1, x2, y2[, 压缩比]]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/snapshotex/"
+  },
+  {
+    "name": "socket.CliendConnect",
+    "desc": "连接主机",
+    "sig": "结果 = socket.CliendConnect(主机IP, 主机端口)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/socket.cliendconnect/"
+  },
+  {
+    "name": "socket.ClientReceive",
+    "desc": "接收消息",
+    "sig": "结果 = socket.ClientReceive()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/socket.clientreceive/"
+  },
+  {
+    "name": "socket.ClientSend",
+    "desc": "发送消息",
+    "sig": "socket.ClientSend(消息文本)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/socket.clientsend/"
+  },
+  {
+    "name": "Space",
+    "desc": "空格",
+    "sig": "结果 = Space(数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/space/"
+  },
+  {
+    "name": "Split",
+    "desc": "分割数组",
+    "sig": "数组 = Split(原内容, 分隔符)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/split/"
+  },
+  {
+    "name": "sqlite3.Execute",
+    "desc": "执行SQL代码",
+    "sig": "结果 = sqlite3.Execute(数据库, SQL语句)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/sqlite3.execute/"
+  },
+  {
+    "name": "sqlite3.SQLCreate",
+    "desc": "创建数据库文件",
+    "sig": "结果 = sqlite3.SQLCreate(数据库, 数据表, 字段表)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/sqlite3.sqlcreate/"
+  },
+  {
+    "name": "sqlite3.SQLDelete",
+    "desc": "删除数据",
+    "sig": "结果 = sqlite3.SQLDelete(数据库, 数据表, 条件)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/sqlite3.sqldelete/"
+  },
+  {
+    "name": "sqlite3.SQLInsert",
+    "desc": "插入数据",
+    "sig": "结果 = sqlite3.SQLInsert(数据库, 数据表, 数据)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/sqlite3.sqlinsert/"
+  },
+  {
+    "name": "sqlite3.SQLSelect",
+    "desc": "查询数据",
+    "sig": "结果 = sqlite3.SQLSelect(数据库, 数据表[, 字段名[, 条件]])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/sqlite3.sqlselect/"
+  },
+  {
+    "name": "sqlite3.SQLUpdate",
+    "desc": "修改数据",
+    "sig": "结果 = sqlite3.SQLUpdate(数据库, 数据表, 数据, 条件)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/sqlite3.sqlupdate/"
+  },
+  {
+    "name": "Sqr",
+    "desc": "平方根",
+    "sig": "结果 = Sqr(数值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sqr/"
+  },
+  {
+    "name": "StopPlay",
+    "desc": "停止音频播放",
+    "sig": "StopPlay",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/stopplay/"
+  },
+  {
+    "name": "StrComp",
+    "desc": "对比俩个字符串",
+    "sig": "结果 = StrComp(字符串1, 字符串2[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/strcomp/"
+  },
+  {
+    "name": "StrCut",
+    "desc": "移除字符",
+    "sig": "结果 = StrCut(字符串, 开始位置, 截取数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/strcut/"
+  },
+  {
+    "name": "StrGetAt",
+    "desc": "截取一个字符",
+    "sig": "结果 = StrGetAt(字符串, 截取位置)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/strgetat/"
+  },
+  {
+    "name": "String",
+    "desc": "生成重复字符串",
+    "sig": "结果 = String(数量, 字符)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/string/"
+  },
+  {
+    "name": "StrnComp",
+    "desc": "部分比较",
+    "sig": "结果 = StrnComp(字符串1, 字符串2, 位数[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/strncomp/"
+  },
+  {
+    "name": "StrReverse",
+    "desc": "颠倒字符串",
+    "sig": "结果 = StrReverse(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/strreverse/"
+  },
+  {
+    "name": "Sub",
+    "desc": "子程序",
+    "sig": "Sub 名称(参数) … End Sub",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sub/"
+  },
+  {
+    "name": "Swipe",
+    "desc": "划动",
+    "sig": "Swipe 横坐标x1, 纵坐标y1, 横坐标x2, 纵坐标y2[, 划动耗时]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/swipe/"
+  },
+  {
+    "name": "Sys.AppIsFront",
+    "desc": "判断包名是否在前台",
+    "sig": "结果 = Sys.AppIsFront(包名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.appisfront/"
+  },
+  {
+    "name": "Sys.AppVersion",
+    "desc": "获取应用版本号",
+    "sig": "结果 = Sys.AppVersion()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.appversion/"
+  },
+  {
+    "name": "Sys.ClearAppCache",
+    "desc": "清除App缓存",
+    "sig": "Sys.ClearAppCache 包名",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.clearappcache/"
+  },
+  {
+    "name": "Sys.ClearMemory",
+    "desc": "清理内存",
+    "sig": "Sys.ClearMemory()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.clearmemory/"
+  },
+  {
+    "name": "Sys.GetBatteryLevel",
+    "desc": "获取电池电量",
+    "sig": "结果 = Sys.GetBatteryLevel()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.getbatterylevel/"
+  },
+  {
+    "name": "Sys.GetClipText",
+    "desc": "读取剪贴板",
+    "sig": "结果 = Sys.GetClipText()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.getcliptext/"
+  },
+  {
+    "name": "Sys.GetFront",
+    "desc": "返回当前应用包名",
+    "sig": "结果 = Sys.GetFront()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.getfront/"
+  },
+  {
+    "name": "Sys.isRunning",
+    "desc": "判断包名是否运行",
+    "sig": "结果 = Sys.isRunning(包名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.isrunning/"
+  },
+  {
+    "name": "Sys.MemoryRead",
+    "desc": "读取内存(不支持IOS)",
+    "sig": "结果 = Sys.MemoryRead(应用名称, 内存地址, 数据类型)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.memoryread/"
+  },
+  {
+    "name": "Sys.MemorySearch",
+    "desc": "搜索内存(不支持IOS)",
+    "sig": "结果 = Sys.MemorySearch(应用名称, 是否新搜索, 内存起始地址, 待搜索数据, 数据类型, 搜索精度[, 搜索次数])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.memorysearch/"
+  },
+  {
+    "name": "Sys.MemoryWrite",
+    "desc": "写入内存(不支持IOS)",
+    "sig": "结果 = Sys.MemoryWrite(应用名称, 内存地址, 写入值, 数据类型)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.memorywrite/"
+  },
+  {
+    "name": "Sys.OsVersion",
+    "desc": "获取安卓版本号",
+    "sig": "结果 = Sys.OsVersion()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.osversion/"
+  },
+  {
+    "name": "Sys.SetClipText",
+    "desc": "设置剪贴板",
+    "sig": "Sys.SetClipText 内容",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.setcliptext/"
+  },
+  {
+    "name": "Sys.Version",
+    "desc": "获取按键版本号",
+    "sig": "结果 = Sys.Version()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/sys.version/"
+  },
+  {
+    "name": "Tan",
+    "desc": "正切",
+    "sig": "结果 = Tan(弧度)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/tan/"
+  },
+  {
+    "name": "Tap",
+    "desc": "短暂点击屏幕",
+    "sig": "Tap 横坐标x, 纵坐标y",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/tap/"
+  },
+  {
+    "name": "Thread.GetShareVar",
+    "desc": "获取共享变量值",
+    "sig": "结果 = Thread.GetShareVar(键名)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/thread.getsharevar/"
+  },
+  {
+    "name": "Thread.Lock",
+    "desc": "加锁",
+    "sig": "结果 = Thread.Lock()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/thread.lock/"
+  },
+  {
+    "name": "Thread.Release",
+    "desc": "解锁",
+    "sig": "结果 = Thread.Release()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/thread.release/"
+  },
+  {
+    "name": "Thread.SetShareVar",
+    "desc": "设置共享变量",
+    "sig": "Thread.SetShareVar 键名, 键值",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/thread.setsharevar/"
+  },
+  {
+    "name": "Thread.Start",
+    "desc": "启动线程",
+    "sig": "结果 = Thread.Start(线程名[, 参数1, 参数2, ...])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/thread.start/"
+  },
+  {
+    "name": "Thread.Stop",
+    "desc": "结束线程",
+    "sig": "Thread.Stop 线程ID",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/thread.stop/"
+  },
+  {
+    "name": "Thread.Wait",
+    "desc": "等待线程",
+    "sig": "Thread.Wait 线程ID",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/thread.wait/"
+  },
+  {
+    "name": "TickCount",
+    "desc": "获取脚本运行时间",
+    "sig": "结果 = TickCount()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/tickcount/"
+  },
+  {
+    "name": "Time",
+    "desc": "获得系统时间",
+    "sig": "结果 = Time()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/time/"
+  },
+  {
+    "name": "Touch",
+    "desc": "按住一段时间",
+    "sig": "Touch 横坐标x, 纵坐标y, 持续时间",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/touch/"
+  },
+  {
+    "name": "TouchDown",
+    "desc": "按住不放",
+    "sig": "TouchDown 横坐标x, 纵坐标y[, 触点ID]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/touchdown/"
+  },
+  {
+    "name": "TouchMove",
+    "desc": "滑动",
+    "sig": "TouchMove 横坐标x, 纵坐标y[, 触点ID, 滑动耗时]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/touchmove/"
+  },
+  {
+    "name": "TouchMoveEx",
+    "desc": "滑动",
+    "sig": "TouchMoveEx 横坐标x, 纵坐标y[, 触点ID, 滑动耗时]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/touchmoveex/"
+  },
+  {
+    "name": "TouchUp",
+    "desc": "弹起",
+    "sig": "TouchUp [触点ID]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/touchup/"
+  },
+  {
+    "name": "TracePrint",
+    "desc": "调试输出",
+    "sig": "TracePrint 信息1[, 信息2, ...]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/traceprint/"
+  },
+  {
+    "name": "Trim",
+    "desc": "去掉俩边空格",
+    "sig": "结果 = Trim(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/trim/"
+  },
+  {
+    "name": "TURING.About",
+    "desc": "介绍",
+    "sig": "结果 = TURING.About()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.about/"
+  },
+  {
+    "name": "TURING.AngleCalc",
+    "desc": "角度计算",
+    "sig": "结果 = TURING.AngleCalc(aX, aY, bX, bY)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.anglecalc/"
+  },
+  {
+    "name": "TURING.Developer",
+    "desc": "开发者",
+    "sig": "结果 = TURING.Developer()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.developer/"
+  },
+  {
+    "name": "TURING.Filter_Binaryzation",
+    "desc": "二值化",
+    "sig": "结果 = TURING.Filter_Binaryzation(value)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_binaryzation/"
+  },
+  {
+    "name": "TURING.Filter_Despeckle",
+    "desc": "清除杂点",
+    "sig": "结果 = TURING.Filter_Despeckle(Value)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_despeckle/"
+  },
+  {
+    "name": "TURING.Filter_ExtractBlock",
+    "desc": "提取色块",
+    "sig": "结果 = TURING.Filter_ExtractBlock(width, height, num)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_extractblock/"
+  },
+  {
+    "name": "TURING.Filter_Mirror",
+    "desc": "固定镜像",
+    "sig": "结果 = TURING.Filter_Mirror(Direction)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_mirror/"
+  },
+  {
+    "name": "TURING.Filter_Negative",
+    "desc": "电影底片",
+    "sig": "结果 = TURING.Filter_Negative()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_negative/"
+  },
+  {
+    "name": "TURING.Filter_Outline",
+    "desc": "获取轮廓",
+    "sig": "结果 = TURING.Filter_Outline()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_outline/"
+  },
+  {
+    "name": "TURING.Filter_Posterization",
+    "desc": "色调分离",
+    "sig": "结果 = TURING.Filter_Posterization(value)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_posterization/"
+  },
+  {
+    "name": "TURING.Filter_Rotate",
+    "desc": "固定旋转",
+    "sig": "结果 = TURING.Filter_Rotate(angle)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_rotate/"
+  },
+  {
+    "name": "TURING.Filter_ZoomIn",
+    "desc": "等比放大",
+    "sig": "结果 = TURING.Filter_ZoomIn(xTimes, yTimes)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_zoomin/"
+  },
+  {
+    "name": "TURING.Filter_ZoomOne",
+    "desc": "缩放归一化",
+    "sig": "结果 = TURING.Filter_ZoomOne(width, height, model)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_zoomone/"
+  },
+  {
+    "name": "TURING.Filter_ZoomOut",
+    "desc": "等比缩小",
+    "sig": "结果 = TURING.Filter_ZoomOut(xTimes, yTimes)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.filter_zoomout/"
+  },
+  {
+    "name": "TURING.GetImageData",
+    "desc": "获取图像数据",
+    "sig": "结果 = TURING.GetImageData()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.getimagedata/"
+  },
+  {
+    "name": "TURING.Incise_CharSizeOne",
+    "desc": "切割字符大小归一化",
+    "sig": "结果 = TURING.Incise_CharSizeOne(iWidth, iHeight)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.incise_charsizeone/"
+  },
+  {
+    "name": "TURING.Incise_FixedLocation",
+    "desc": "固定位置切割",
+    "sig": "结果 = TURING.Incise_FixedLocation(qx, qy, width, height, interval, num)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.incise_fixedlocation/"
+  },
+  {
+    "name": "TURING.Incise_GetCharData",
+    "desc": "获取切割字符数据",
+    "sig": "结果 = TURING.Incise_GetCharData()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.incise_getchardata/"
+  },
+  {
+    "name": "TURING.Incise_Preview",
+    "desc": "切割字符预览",
+    "sig": "结果 = TURING.Incise_Preview(index)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.incise_preview/"
+  },
+  {
+    "name": "TURING.Incise_ScopeAisle",
+    "desc": "范围投影切割",
+    "sig": "结果 = TURING.Incise_ScopeAisle(Row, Column[, Width, Height])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.incise_scopeaisle/"
+  },
+  {
+    "name": "TURING.Lib_Load",
+    "desc": "加载识别字库",
+    "sig": "结果 = TURING.Lib_Load(LibPath[, iText])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.lib_load/"
+  },
+  {
+    "name": "TURING.OCR",
+    "desc": "识别",
+    "sig": "结果 = TURING.OCR([Similar, Mode[, Interval]])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.ocr/"
+  },
+  {
+    "name": "TURING.Pixel_FromPicture",
+    "desc": "获取图片像素",
+    "sig": "结果 = TURING.Pixel_FromPicture(ImagePath)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.pixel_frompicture/"
+  },
+  {
+    "name": "TURING.Pixel_FromScreen",
+    "desc": "获取屏幕像素",
+    "sig": "结果 = TURING.Pixel_FromScreen(left, top, right, bottom)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.pixel_fromscreen/"
+  },
+  {
+    "name": "TURING.Pixel_Preview",
+    "desc": "像素数据预览",
+    "sig": "结果 = TURING.Pixel_Preview()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.pixel_preview/"
+  },
+  {
+    "name": "TURING.SaveImageData",
+    "desc": "图像数据保存为图片",
+    "sig": "结果 = TURING.SaveImageData(ImagePath)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.saveimagedata/"
+  },
+  {
+    "name": "TURING.Version",
+    "desc": "版本号",
+    "sig": "结果 = TURING.Version()",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.version/"
+  },
+  {
+    "name": "TURING.xyRotate",
+    "desc": "坐标系旋转",
+    "sig": "结果 = TURING.xyRotate(qx, qy[, sWidth, sHeight, degree])",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/turing.xyrotate/"
+  },
+  {
+    "name": "UBound",
+    "desc": "数组长度",
+    "sig": "最大下标 = UBound(数组)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ubound/"
+  },
+  {
+    "name": "UCase",
+    "desc": "转大写",
+    "sig": "结果 = UCase(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ucase/"
+  },
+  {
+    "name": "UI.AddButton",
+    "desc": "创建按钮控件",
+    "sig": "结果 = UI.AddButton(布局名,控件名称,标题内容[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addbutton/"
+  },
+  {
+    "name": "UI.AddCheckBox",
+    "desc": "创建多选框控件",
+    "sig": "结果 = UI.AddCheckBox(布局名,控件名称,文字内容[,值,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addcheckbox/"
+  },
+  {
+    "name": "UI.AddEditText",
+    "desc": "创建输入框控件",
+    "sig": "结果 = UI.AddEditText(布局名,控件名称,文字内容[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addedittext/"
+  },
+  {
+    "name": "UI.AddImageView",
+    "desc": "创建图像控件",
+    "sig": "结果 = UI.AddImageView(布局名,控件名称,图像完整路径[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addimageview/"
+  },
+  {
+    "name": "UI.AddLine",
+    "desc": "创建线控件",
+    "sig": "结果 = UI.AddLine(布局名,控件名称[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addline/"
+  },
+  {
+    "name": "UI.AddRadioGroup",
+    "desc": "创建单选框控件",
+    "sig": "结果 = UI.AddRadioGroup(布局名,控件名称,选项列表[,值,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addradiogroup/"
+  },
+  {
+    "name": "UI.AddSpinner",
+    "desc": "创建下拉框控件",
+    "sig": "结果 = UI.AddSpinner(布局名,控件名称,选项列表[,值,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addspinner/"
+  },
+  {
+    "name": "UI.AddTab",
+    "desc": "创建子标签页控件",
+    "sig": "结果 = UI.AddTab(标签页名,控件名称,文字内容)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addtab/"
+  },
+  {
+    "name": "UI.AddTabHost",
+    "desc": "创建标签页控件",
+    "sig": "结果 = UI.AddTabHost(布局名,控件名称[,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addtabhost/"
+  },
+  {
+    "name": "UI.AddTextView",
+    "desc": "创建文字框控件",
+    "sig": "结果 = UI.AddTextView(布局名,控件名称,文字内容[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addtextview/"
+  },
+  {
+    "name": "UI.AddWebView",
+    "desc": "创建浏览器控件",
+    "sig": "结果 = UI.AddWebView(布局名,控件名称,网址[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.addwebview/"
+  },
+  {
+    "name": "UI.Close",
+    "desc": "关闭布局",
+    "sig": "结果 = UI.Close(布局名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.close/"
+  },
+  {
+    "name": "UI.GetEnabled",
+    "desc": "获取可用状态",
+    "sig": "结果 = UI.GetEnabled(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.getenabled/"
+  },
+  {
+    "name": "UI.GetText",
+    "desc": "获取文字",
+    "sig": "结果 = UI.GetText(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.gettext/"
+  },
+  {
+    "name": "UI.GetTextColor",
+    "desc": "获取文字颜色",
+    "sig": "结果 = UI.GetTextColor(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.gettextcolor/"
+  },
+  {
+    "name": "UI.GetTitleText",
+    "desc": "获取标题内容",
+    "sig": "结果 = UI.GetTitleText(布局名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.gettitletext/"
+  },
+  {
+    "name": "UI.GetValue",
+    "desc": "获取布局内控件值",
+    "sig": "结果 = UI.GetValue(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.getvalue/"
+  },
+  {
+    "name": "UI.GetVisible",
+    "desc": "获取显示状态",
+    "sig": "结果 = UI.GetVisible(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.getvisible/"
+  },
+  {
+    "name": "UI.LoadProfile",
+    "desc": "读取设置",
+    "sig": "结果 = UI.LoadProfile(配置路径)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.loadprofile/"
+  },
+  {
+    "name": "UI.Newlayout",
+    "desc": "创建布局",
+    "sig": "结果 = UI.Newlayout(布局名[,布局样式,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.newlayout/"
+  },
+  {
+    "name": "UI.NewRow",
+    "desc": "布局另起一行",
+    "sig": "结果 = UI.NewRow(布局名,控件名称[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.newrow/"
+  },
+  {
+    "name": "UI.SaveProfile",
+    "desc": "保存设置",
+    "sig": "结果 = UI.SaveProfile([配置路径])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.saveprofile/"
+  },
+  {
+    "name": "UI.SetBackColor",
+    "desc": "设置背景颜色",
+    "sig": "结果 = UI.SetBackColor(控件名称,颜色值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setbackcolor/"
+  },
+  {
+    "name": "UI.SetButton",
+    "desc": "重设按钮控件",
+    "sig": "结果 = UI.SetButton(控件名称,标题内容[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setbutton/"
+  },
+  {
+    "name": "UI.SetCheckBox",
+    "desc": "重设多选框控件",
+    "sig": "结果 = UI.SetCheckBox(控件名称,文字内容[,值,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setcheckbox/"
+  },
+  {
+    "name": "UI.SetEditInputType",
+    "desc": "设置输入类型",
+    "sig": "结果 = UI.SetEditInputType(控件名称,输入类型)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.seteditinputtype/"
+  },
+  {
+    "name": "UI.SetEditText",
+    "desc": "重设输入框控件",
+    "sig": "结果 = UI.SetEditText(控件名称,文字内容[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setedittext/"
+  },
+  {
+    "name": "UI.SetEnabled",
+    "desc": "设置可用状态",
+    "sig": "结果 = UI.SetEnabled(控件名称,禁用状态)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setenabled/"
+  },
+  {
+    "name": "UI.SetFullScreen",
+    "desc": "设置控件宽度全屏",
+    "sig": "结果 = UI.SetFullScreen(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setfullscreen/"
+  },
+  {
+    "name": "UI.SetGravity",
+    "desc": "设置控件对齐方式",
+    "sig": "结果 = UI.SetGravity(控件名称,对齐方式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setgravity/"
+  },
+  {
+    "name": "UI.SetImageView",
+    "desc": "重设图像控件",
+    "sig": "结果 = UI.SetImageView(控件名称,图像绝对路径[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setimageview/"
+  },
+  {
+    "name": "UI.SetLine",
+    "desc": "重设线控件",
+    "sig": "结果 = UI.SetLine(控件名称[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setline/"
+  },
+  {
+    "name": "UI.SetOnChange",
+    "desc": "控件改变事件",
+    "sig": "结果 = UI.SetOnChange(控件名称,事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setonchange/"
+  },
+  {
+    "name": "UI.SetOnClick",
+    "desc": "控件单击事件",
+    "sig": "结果 = UI.SetOnClick(控件名称,事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setonclick/"
+  },
+  {
+    "name": "UI.SetOnClose",
+    "desc": "布局关闭事件",
+    "sig": "结果 = UI.SetOnClose(布局名,事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setonclose/"
+  },
+  {
+    "name": "UI.SetOnShow",
+    "desc": "布局显示事件",
+    "sig": "结果 = UI.SetOnShow(布局名,事件函数名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setonshow/"
+  },
+  {
+    "name": "UI.SetPadding",
+    "desc": "设置控件内边距",
+    "sig": "结果 = UI.SetPadding(控件名称,左边距,上边距,右边距,下边距)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setpadding/"
+  },
+  {
+    "name": "UI.SetRadioGroup",
+    "desc": "重设单选框控件",
+    "sig": "结果 = UI.SetRadioGroup(控件名称,选项列表[,值,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setradiogroup/"
+  },
+  {
+    "name": "UI.SetSpinner",
+    "desc": "重设下拉框控件",
+    "sig": "结果 = UI.SetSpinner(控件名称,选项列表[,值,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setspinner/"
+  },
+  {
+    "name": "UI.SetText",
+    "desc": "设置文字",
+    "sig": "结果 = UI.SetText(控件名称,文字内容)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.settext/"
+  },
+  {
+    "name": "UI.SetTextColor",
+    "desc": "设置文字颜色",
+    "sig": "结果 = UI.SetTextColor(控件名称,颜色值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.settextcolor/"
+  },
+  {
+    "name": "UI.SetTextSize",
+    "desc": "设置文字大小",
+    "sig": "结果 = UI.SetTextSize(控件名称,大小)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.settextsize/"
+  },
+  {
+    "name": "UI.SetTextView",
+    "desc": "重设文字框控件",
+    "sig": "结果 = UI.SetTextView(控件名称,文字内容[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.settextview/"
+  },
+  {
+    "name": "UI.SetTitleBackColor",
+    "desc": "设置标题栏背景颜色",
+    "sig": "结果 = UI.SetTitleBackColor(布局名,颜色值)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.settitlebackcolor/"
+  },
+  {
+    "name": "UI.SetTitleText",
+    "desc": "设置布局标题",
+    "sig": "结果 = UI.SetTitleText(布局名,标题内容)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.settitletext/"
+  },
+  {
+    "name": "UI.SetVisible",
+    "desc": "设置显示状态",
+    "sig": "结果 = UI.SetVisible(控件名称,显示方式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setvisible/"
+  },
+  {
+    "name": "UI.SetWebView",
+    "desc": "重设浏览器控件",
+    "sig": "结果 = UI.SetWebView(控件名称,网址[,宽,高])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.setwebview/"
+  },
+  {
+    "name": "UI.Show",
+    "desc": "显示布局",
+    "sig": "结果 = UI.Show(布局名)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/ui.show/"
+  },
+  {
+    "name": "UIP.GetAttribute",
+    "desc": "获取静态控件属性值",
+    "sig": "结果 = UIP.GetAttribute(控件名称)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/uip.getattribute/"
+  },
+  {
+    "name": "UIP.SetAttribute",
+    "desc": "设置静态控件属性值",
+    "sig": "UIP.SetAttribute 控件名, 属性列表",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/uip.setattribute/"
+  },
+  {
+    "name": "UninstallApp",
+    "desc": "卸载应用",
+    "sig": "结果 = UninstallApp(包名, 文件格式)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/uninstallapp/"
+  },
+  {
+    "name": "UnZip",
+    "desc": "解压文件",
+    "sig": "UnZip 压缩文件, 释放路径",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/unzip/"
+  },
+  {
+    "name": "Url.Get",
+    "desc": "以Get方式访问地址",
+    "sig": "结果 = Url.Get(网址[, 超时时间])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/url.get/"
+  },
+  {
+    "name": "Url.HttpGet",
+    "desc": "发送HttpGET请求",
+    "sig": "结果 = Url.HttpGet([对象][网址][,网页编码][,保存cookie][,提交cookie][,请求头信息])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/url.httpget/"
+  },
+  {
+    "name": "Url.HttpPost",
+    "desc": "发送HttpPOST请求",
+    "sig": "结果 = Url.HttpPost([对象][网址][,提交数据][,网页编码][,保存cookie][,提交cookie][,请求头信息])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/url.httppost/"
+  },
+  {
+    "name": "Url.Post",
+    "desc": "以Post方式访问地址",
+    "sig": "结果 = Url.Post(网址, 数据[, 超时时间])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/url.post/"
+  },
+  {
+    "name": "UseDict",
+    "desc": "使用字库",
+    "sig": "结果 = UseDict(序号)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/usedict/"
+  },
+  {
+    "name": "UsePortraitMode",
+    "desc": "纵向模式",
+    "sig": "UsePortraitMode()",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/useportraitmode/"
+  },
+  {
+    "name": "UTF8.InStr",
+    "desc": "查找字符",
+    "sig": "结果 = UTF8.InStr(起始位置, 原字符串, 搜索字符串[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.instr/"
+  },
+  {
+    "name": "UTF8.InStrRev",
+    "desc": "反向查找字符",
+    "sig": "结果 = UTF8.InStrRev(原字符串, 搜索字符串, 起始位置[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.instrrev/"
+  },
+  {
+    "name": "UTF8.Left",
+    "desc": "取左边字符",
+    "sig": "结果 = UTF8.Left(原字符串, 数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.left/"
+  },
+  {
+    "name": "UTF8.Len",
+    "desc": "获取字符串数目",
+    "sig": "结果 = UTF8.Len(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.len/"
+  },
+  {
+    "name": "UTF8.Mid",
+    "desc": "截取字符串",
+    "sig": "结果 = UTF8.Mid(字符串, 开始位置, 截取数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.mid/"
+  },
+  {
+    "name": "UTF8.Right",
+    "desc": "取右边字符",
+    "sig": "结果 = UTF8.Right(原字符串, 数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.right/"
+  },
+  {
+    "name": "UTF8.StrCut",
+    "desc": "移除字符",
+    "sig": "结果 = UTF8.StrCut(字符串, 开始位置, 截取数量)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.strcut/"
+  },
+  {
+    "name": "UTF8.StrGetAt",
+    "desc": "获取指定位置字符",
+    "sig": "结果 = UTF8.StrGetAt(字符串, 截取位置)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.strgetat/"
+  },
+  {
+    "name": "UTF8.StrnComp",
+    "desc": "部分比较",
+    "sig": "结果 = UTF8.StrnComp(字符串1, 字符串2, 位数[, 对比方式])",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.strncomp/"
+  },
+  {
+    "name": "UTF8.StrReverse",
+    "desc": "颠倒字符串",
+    "sig": "结果 = UTF8.StrReverse(字符串)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/utf8.strreverse/"
+  },
+  {
+    "name": "Vibrate",
+    "desc": "手机震动",
+    "sig": "Vibrate 震动时间",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/vibrate/"
+  },
+  {
+    "name": "While",
+    "desc": "如果..则循环",
+    "sig": "While 条件 … Wend",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/while/"
+  },
+  {
+    "name": "WriteConfig",
+    "desc": "写入配置",
+    "sig": "WriteConfig 配置名称, 写入值[, 模式]",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/writeconfig/"
+  },
+  {
+    "name": "Xml.Append",
+    "desc": "添加设置节点键值",
+    "sig": "结果 = Xml.Append(数据, 键名)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/xml.append/"
+  },
+  {
+    "name": "Xml.Find",
+    "desc": "查找节点",
+    "sig": "结果 = Xml.Find(xml, 节点名)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/xml.find/"
+  },
+  {
+    "name": "Xml.New",
+    "desc": "新建节点",
+    "sig": "结果 = Xml.New(节点名)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/xml.new/"
+  },
+  {
+    "name": "Xml.ParseByXmlFile",
+    "desc": "读取文件XML",
+    "sig": "结果 = Xml.ParseByXmlFile(路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/xml.parsebyxmlfile/"
+  },
+  {
+    "name": "Xml.ParseByXmlStr",
+    "desc": "读取字符串XML",
+    "sig": "结果 = Xml.ParseByXmlStr(文本)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/xml.parsebyxmlstr/"
+  },
+  {
+    "name": "Xml.Save",
+    "desc": "保存XML文件",
+    "sig": "Xml.Save(xml, 路径)",
+    "group": "扩展库",
+    "url": "https://zimaoxy.com/docs/mqscript/xml.save/"
+  },
+  {
+    "name": "xyRotate",
+    "desc": "坐标转换",
+    "sig": "结果 = xyRotate(x, y, 方向)",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/xyrotate/"
+  },
+  {
+    "name": "Zip",
+    "desc": "压缩文件",
+    "sig": "Zip 原路径, 保存路径",
+    "group": "手机版参考",
+    "url": "https://zimaoxy.com/docs/mqscript/zip/"
+  },
+  {
+    "name": "zm.About",
+    "desc": "介绍与下载",
+    "sig": "结果 = zm.About([命令])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.about/"
+  },
+  {
+    "name": "zm.ArrayInsert",
+    "desc": "插入数组元素",
+    "sig": "数组 = zm.ArrayInsert(一维数组, 待插入值[, 下标位置[, 是否传值调用]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.arrayinsert/"
+  },
+  {
+    "name": "zm.ArrayRemove",
+    "desc": "删除数组元素",
+    "sig": "数组 = zm.ArrayRemove(一维数组, 下标位置[, 是否传值调用])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.arrayremove/"
+  },
+  {
+    "name": "zm.ArrayRemoveDuplicate",
+    "desc": "数组去重",
+    "sig": "数组 = zm.ArrayRemoveDuplicate(一维数组[, 是否忽略大小写[, 是否传值调用]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.arrayremoveduplicate/"
+  },
+  {
+    "name": "zm.ArrayReplace",
+    "desc": "替换数组元素",
+    "sig": "结果 = zm.ArrayReplace(一维数组, 查找内容, 替换内容[, 是否模糊搜索[, 是否忽略大小写[, 替换数量]]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.arrayreplace/"
+  },
+  {
+    "name": "zm.ArraySearch",
+    "desc": "搜索数组元素",
+    "sig": "结果 = zm.ArraySearch(一维数组, 搜索内容[, 是否模糊搜索[, 是否忽略大小写[, 返回个数]]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.arraysearch/"
+  },
+  {
+    "name": "zm.ArraySort",
+    "desc": "数组元素排序",
+    "sig": "结果 = zm.ArraySort(一维数组[, 是否降序[, 是否转数值[, 是否传值调用]]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.arraysort/"
+  },
+  {
+    "name": "zm.BGRToColor",
+    "desc": "合成BGR颜色",
+    "sig": "结果 = zm.BGRToColor(b, g, r)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.bgrtocolor/"
+  },
+  {
+    "name": "zm.BGRToRGB",
+    "desc": "BGR转RGB",
+    "sig": "结果 = zm.BGRToRGB(bgr)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.bgrtorgb/"
+  },
+  {
+    "name": "zm.Calculator",
+    "desc": "计算器",
+    "sig": "结果 = zm.Calculator(算式)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.calculator/"
+  },
+  {
+    "name": "zm.CatchTouchPoint",
+    "desc": "获取点击坐标",
+    "sig": "结果 = zm.CatchTouchPoint([次数])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.catchtouchpoint/"
+  },
+  {
+    "name": "zm.CheckForUpdates",
+    "desc": "检查插件更新",
+    "sig": "结果 = zm.CheckForUpdates()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.checkforupdates/"
+  },
+  {
+    "name": "zm.ClearBOM",
+    "desc": "清除BOM字符串",
+    "sig": "结果 = zm.ClearBOM(文本)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.clearbom/"
+  },
+  {
+    "name": "zm.Clone",
+    "desc": "超级克隆",
+    "sig": "结果 = zm.Clone(原表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.clone/"
+  },
+  {
+    "name": "zm.CmpColorEx",
+    "desc": "超级多点比色",
+    "sig": "结果 = zm.CmpColorEx([对象][颜色组, ...][, 颜色相似度[, 智能颜色相似度[, 颜色相似度步长]]][, 数量相似度][, 对比超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.cmpcolorex/"
+  },
+  {
+    "name": "zm.CmpColorExTable",
+    "desc": "超级多点比色遍历",
+    "sig": "结果 = zm.CmpColorExTable(对象table)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.cmpcolorextable/"
+  },
+  {
+    "name": "zm.CmpColorExTap",
+    "desc": "超级多点比色点击",
+    "sig": "结果 = zm.CmpColorExTap([对象][颜色组, ...][, 颜色相似度[, 智能颜色相似度[, 颜色相似度步长]]][, 数量相似度][, 对比超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.cmpcolorextap/"
+  },
+  {
+    "name": "zm.CollectGarbage",
+    "desc": "清理脚本内存",
+    "sig": "结果 = zm.CollectGarbage([操作类型[, 附加参数]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.collectgarbage/"
+  },
+  {
+    "name": "zm.ColorSim",
+    "desc": "计算颜色相似度",
+    "sig": "结果 = zm.ColorSim(颜色1, 颜色2)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.colorsim/"
+  },
+  {
+    "name": "zm.ColorToHSV",
+    "desc": "分解HSV颜色",
+    "sig": "结果 = zm.ColorToHSV(HSV[, 返回表])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.colortohsv/"
+  },
+  {
+    "name": "zm.ColorToRGB",
+    "desc": "分解RGB颜色",
+    "sig": "结果 = zm.ColorToRGB(RGB[, 返回表])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.colortorgb/"
+  },
+  {
+    "name": "zm.ConvBase",
+    "desc": "任意进制转换",
+    "sig": "结果 = zm.ConvBase(原数值, 原进制, 目标进制)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.convbase/"
+  },
+  {
+    "name": "zm.ConvCoding",
+    "desc": "转换任意编码",
+    "sig": "结果 = zm.ConvCoding(转换内容, 原来编码, 目标编码)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.convcoding/"
+  },
+  {
+    "name": "zm.ConvCP1252ToUTF8",
+    "desc": "CP1252转UTF8",
+    "sig": "结果 = zm.ConvCP1252ToUTF8(CP1252码)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.convcp1252toutf8/"
+  },
+  {
+    "name": "zm.ConvUnicodeToUTF16",
+    "desc": "Unicode转UTF16",
+    "sig": "结果 = zm.ConvUnicodeToUTF16(unicode值)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.convunicodetoutf16/"
+  },
+  {
+    "name": "zm.ConvUnicodeToUTF8",
+    "desc": "Unicode转UTF8",
+    "sig": "结果 = zm.ConvUnicodeToUTF8(unicode值)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.convunicodetoutf8/"
+  },
+  {
+    "name": "zm.ConvUTF8ToCP1252",
+    "desc": "UTF8转CP1252",
+    "sig": "结果 = zm.ConvUTF8ToCP1252(UTF8)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.convutf8tocp1252/"
+  },
+  {
+    "name": "zm.ConvUTF8ToUnicode",
+    "desc": "UTF8转Unicode",
+    "sig": "结果 = zm.ConvUTF8ToUnicode(UTF8)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.convutf8tounicode/"
+  },
+  {
+    "name": "zm.DecodeAES",
+    "desc": "AES解密",
+    "sig": "结果 = zm.DecodeAES(密文, 密钥[, 高级属性])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.decodeaes/"
+  },
+  {
+    "name": "zm.DecodeBase64",
+    "desc": "快速Base64文本解密",
+    "sig": "结果 = zm.DecodeBase64(密文)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.decodebase64/"
+  },
+  {
+    "name": "zm.DecodeBase64File",
+    "desc": "快速Base64文件解密",
+    "sig": "结果 = zm.DecodeBase64File(加密文件路径, 解密保存路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.decodebase64file/"
+  },
+  {
+    "name": "zm.DecodeDES",
+    "desc": "DES解密",
+    "sig": "结果 = zm.DecodeDES(密文, 密钥[, 高级属性])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.decodedes/"
+  },
+  {
+    "name": "zm.DecodeTEA",
+    "desc": "TEA解密",
+    "sig": "结果 = zm.DecodeTEA(密文, 密钥[, 高级属性])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.decodetea/"
+  },
+  {
+    "name": "zm.DecodeURL",
+    "desc": "URL解码",
+    "sig": "结果 = zm.DecodeURL(密文)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.decodeurl/"
+  },
+  {
+    "name": "zm.Delay",
+    "desc": "超级延时",
+    "sig": "结果 = zm.Delay(时长1[, 时长2])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.delay/"
+  },
+  {
+    "name": "zm.DirCopy",
+    "desc": "复制文件或目录",
+    "sig": "zm.DirCopy(源路径, 目标路径[, 模式])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.dircopy/"
+  },
+  {
+    "name": "zm.DirCreate",
+    "desc": "创建目录",
+    "sig": "zm.DirCreate(目录路径[, 强制创建])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.dircreate/"
+  },
+  {
+    "name": "zm.DirDelete",
+    "desc": "删除文件或目录",
+    "sig": "zm.DirDelete(路径[, 模式])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.dirdelete/"
+  },
+  {
+    "name": "zm.DirMove",
+    "desc": "移动文件或目录",
+    "sig": "zm.DirMove(源路径, 目标路径[, 模式])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.dirmove/"
+  },
+  {
+    "name": "zm.DirScan",
+    "desc": "遍历文件或目录",
+    "sig": "结果 = zm.DirScan(目录路径[, 文件名或目录名[, 遍历类型[, 遍历深度[, 是否区分大小写]]]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.dirscan/"
+  },
+  {
+    "name": "zm.ElementFind",
+    "desc": "超级查找元素",
+    "sig": "结果 = zm.ElementFind([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.elementfind/"
+  },
+  {
+    "name": "zm.ElementFindEx",
+    "desc": "超级查找元素返回全部",
+    "sig": "结果 = zm.ElementFindEx([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.elementfindex/"
+  },
+  {
+    "name": "zm.ElementFindExTap",
+    "desc": "超级查找元素返回全部并点击",
+    "sig": "结果 = zm.ElementFindExTap([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.elementfindextap/"
+  },
+  {
+    "name": "zm.ElementFindS",
+    "desc": "超级查找元素(专业版)",
+    "sig": "结果 = zm.ElementFindS(元素对象[, ...][, 超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.elementfinds/"
+  },
+  {
+    "name": "zm.ElementFindSTap",
+    "desc": "超级查找元素并点击(专业版)",
+    "sig": "结果 = zm.ElementFindSTap(元素对象[, ...][, 超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.elementfindstap/"
+  },
+  {
+    "name": "zm.ElementFindTap",
+    "desc": "超级查找元素点击",
+    "sig": "结果 = zm.ElementFindTap([对象, ...][x1,y1,x2,y2,][元素特征, ...][指定坐标x,指定坐标y,][是否最终元素,][匹配模式][,超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.elementfindtap/"
+  },
+  {
+    "name": "zm.ElementRotation",
+    "desc": "设置元素旋转方向",
+    "sig": "结果 = zm.ElementRotation(方向[, x, y][, ...])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.elementrotation/"
+  },
+  {
+    "name": "zm.EncodeAES",
+    "desc": "AES加密",
+    "sig": "结果 = zm.EncodeAES(明文, 密钥[, 高级属性])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodeaes/"
+  },
+  {
+    "name": "zm.EncodeBase64",
+    "desc": "快速Base64文本加密",
+    "sig": "结果 = zm.EncodeBase64(原文)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodebase64/"
+  },
+  {
+    "name": "zm.EncodeBase64File",
+    "desc": "快速Base64文件加密",
+    "sig": "结果 = zm.EncodeBase64File(原文件路径, 加密保存路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodebase64file/"
+  },
+  {
+    "name": "zm.EncodeDES",
+    "desc": "DES加密",
+    "sig": "结果 = zm.EncodeDES(明文, 密钥[, 高级属性])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodedes/"
+  },
+  {
+    "name": "zm.EncodeHMAC",
+    "desc": "HMAC签名",
+    "sig": "结果 = zm.EncodeHMAC(消息, 密钥[, 算法[, 返回格式]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodehmac/"
+  },
+  {
+    "name": "zm.EncodeMD5",
+    "desc": "MD5计算",
+    "sig": "结果 = zm.EncodeMD5(数据[, 算法])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodemd5/"
+  },
+  {
+    "name": "zm.EncodeMD5File",
+    "desc": "计算文件MD5值",
+    "sig": "结果 = zm.EncodeMD5File(文件路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodemd5file/"
+  },
+  {
+    "name": "zm.EncodeRIPEMD",
+    "desc": "RIPEMD计算",
+    "sig": "结果 = zm.EncodeRIPEMD(数据[, 算法])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encoderipemd/"
+  },
+  {
+    "name": "zm.EncodeRsaSign",
+    "desc": "RSA签名",
+    "sig": "签名结果 = zm.EncodeRsaSign(数据, 私钥)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodersasign/"
+  },
+  {
+    "name": "zm.EncodeRsaVerifySign",
+    "desc": "RSA签名验证",
+    "sig": "结果 = zm.EncodeRsaVerifySign(源数据, 签名数据, 公钥)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodersaverifysign/"
+  },
+  {
+    "name": "zm.EncodeSHA",
+    "desc": "SHA计算",
+    "sig": "结果 = zm.EncodeSHA(数据[, 算法])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodesha/"
+  },
+  {
+    "name": "zm.EncodeTEA",
+    "desc": "TEA加密",
+    "sig": "结果 = zm.EncodeTEA(明文, 密钥[, 高级属性])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodetea/"
+  },
+  {
+    "name": "zm.EncodeURL",
+    "desc": "URL编码",
+    "sig": "结果 = zm.EncodeURL(明文)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.encodeurl/"
+  },
+  {
+    "name": "zm.Execute",
+    "desc": "执行shell命令",
+    "sig": "结果 = zm.Execute(shell命令)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.execute/"
+  },
+  {
+    "name": "zm.FileBytes",
+    "desc": "获取文件字节大小",
+    "sig": "结果 = zm.FileBytes(文件路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filebytes/"
+  },
+  {
+    "name": "zm.FileCreate",
+    "desc": "创建文件",
+    "sig": "zm.FileCreate(文件路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filecreate/"
+  },
+  {
+    "name": "zm.FileDeleteLine",
+    "desc": "删除指定行文本",
+    "sig": "结果 = zm.FileDeleteLine(文件路径, 指定行)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filedeleteline/"
+  },
+  {
+    "name": "zm.FileEncode",
+    "desc": "文件编码",
+    "sig": "结果 = zm.FileEncode(文件路径[, 是否设置编码])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.fileencode/"
+  },
+  {
+    "name": "zm.FileInit",
+    "desc": "初始化设置File参数",
+    "sig": "结果 = zm.FileInit(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.fileinit/"
+  },
+  {
+    "name": "zm.FileLinesNumber",
+    "desc": "获取文件总行数",
+    "sig": "结果 = zm.FileLinesNumber(文件路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filelinesnumber/"
+  },
+  {
+    "name": "zm.FileLoadINI",
+    "desc": "加载并解析INI",
+    "sig": "结果 = zm.FileLoadINI(INI路径[, 文件编码][, 自动转换类型])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.fileloadini/"
+  },
+  {
+    "name": "zm.FileRead",
+    "desc": "读取文本文件",
+    "sig": "结果 = zm.FileRead(文件路径[, 文件编码])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.fileread/"
+  },
+  {
+    "name": "zm.FileReadBinary",
+    "desc": "读取二进制文件",
+    "sig": "结果 = zm.FileReadBinary(文件路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filereadbinary/"
+  },
+  {
+    "name": "zm.FileReadBinaryBase64",
+    "desc": "以Base64读取二进制文件",
+    "sig": "结果 = zm.FileReadBinaryBase64(路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filereadbinarybase64/"
+  },
+  {
+    "name": "zm.FileReadForm",
+    "desc": "读取文本文件表格",
+    "sig": "结果 = zm.FileReadForm(文件路径, 分隔符[, 文件编码])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filereadform/"
+  },
+  {
+    "name": "zm.FileReadLine",
+    "desc": "读取指定行文本",
+    "sig": "结果 = zm.FileReadLine(文本路径, 指定行[, 文件编码])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filereadline/"
+  },
+  {
+    "name": "zm.FileReadLines",
+    "desc": "读取文本数组",
+    "sig": "结果 = zm.FileReadLines(文件路径[, 文件编码])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filereadlines/"
+  },
+  {
+    "name": "zm.FileReplaceLine",
+    "desc": "替换指定行文本",
+    "sig": "结果 = zm.FileReplaceLine(文件路径, 指定行, 文本内容, ...)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filereplaceline/"
+  },
+  {
+    "name": "zm.FileSaveINI",
+    "desc": "保存INI文件",
+    "sig": "结果 = zm.FileSaveINI(INI路径, INI数据[, 文件编码])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filesaveini/"
+  },
+  {
+    "name": "zm.FileTemp",
+    "desc": "生成一个临时文件路径",
+    "sig": "结果 = zm.FileTemp([文件名])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filetemp/"
+  },
+  {
+    "name": "zm.FileWrite",
+    "desc": "覆盖写入文本",
+    "sig": "结果 = zm.FileWrite(文件路径, 文本内容, ...)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filewrite/"
+  },
+  {
+    "name": "zm.FileWriteAppend",
+    "desc": "追加写入文本",
+    "sig": "结果 = zm.FileWriteAppend(文件路径, 文本内容, ...)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filewriteappend/"
+  },
+  {
+    "name": "zm.FileWriteBinary",
+    "desc": "写入二进制文件",
+    "sig": "结果 = zm.FileWriteBinary(文件路径, 二进制文本)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filewritebinary/"
+  },
+  {
+    "name": "zm.FileWriteBinaryBase64",
+    "desc": "覆盖写入Base64解密二进制",
+    "sig": "结果 = zm.FileWriteBinaryBase64(路径, Base64文本)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filewritebinarybase64/"
+  },
+  {
+    "name": "zm.FileWriteForm",
+    "desc": "写入文本表格",
+    "sig": "结果 = zm.FileWriteForm(文件路径, 表格内容, 分隔符)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filewriteform/"
+  },
+  {
+    "name": "zm.FileWriteLine",
+    "desc": "插入指定行文本",
+    "sig": "结果 = zm.FileWriteLine(文件路径, 指定行, 文本内容, ...)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.filewriteline/"
+  },
+  {
+    "name": "zm.FindCmpPC",
+    "desc": "超级查找对比图色",
+    "sig": "结果 = zm.FindCmpPC([对象][x1, y1, x2, y2, ][图色数据][, 方向][, 相似度[, 智能相似度[, 相似度步长]]][, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findcmppc/"
+  },
+  {
+    "name": "zm.FindCmpPCTable",
+    "desc": "遍历超级查找对比图色",
+    "sig": "结果 = zm.FindCmpPCTable(对象)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findcmppctable/"
+  },
+  {
+    "name": "zm.FindCmpPCTap",
+    "desc": "超级查找对比图色点击",
+    "sig": "结果 = zm.FindCmpPCTap([对象][x1, y1, x2, y2, ][图色数据][, 方向][, 相似度[, 智能相似度[, 相似度步长]]][, 查找超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findcmppctap/"
+  },
+  {
+    "name": "zm.FindColor",
+    "desc": "超级找色",
+    "sig": "序号坐标颜色 = zm.FindColor([对象,][x1,y1,x2,y2,][颜色][,方向][,相似度[,智能相似度[,相似度步长]]][,查找次数][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findcolor/"
+  },
+  {
+    "name": "zm.FindColorEx",
+    "desc": "超级找色返回所有坐标",
+    "sig": "结果 = zm.FindColorEx([对象][x1, y1, x2, y2, ]颜色[, 相似度[, 智能相似度[, 相似度步长]]][, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findcolorex/"
+  },
+  {
+    "name": "zm.FindColorTable",
+    "desc": "超级找色遍历",
+    "sig": "结果 = zm.FindColorTable(对象table)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findcolortable/"
+  },
+  {
+    "name": "zm.FindColorTap",
+    "desc": "超级找色点击",
+    "sig": "序号坐标颜色 = zm.FindColorTap([对象,][x1,y1,x2,y2,][颜色][,方向][,相似度[,智能相似度[,相似度步长]]][,查找次数][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findcolortap/"
+  },
+  {
+    "name": "zm.FindMultiColor",
+    "desc": "超级多点找色",
+    "sig": "序号坐标颜色 = zm.FindMultiColor([对象,][x1,y1,x2,y2,][第一点颜色,偏移颜色组][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findmulticolor/"
+  },
+  {
+    "name": "zm.FindMultiColorEx",
+    "desc": "超级多点找色返回所有坐标",
+    "sig": "序号坐标颜色 = zm.FindMultiColorEx([对象,][x1,y1,x2,y2,][第一点颜色,偏移颜色组][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击坐标][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findmulticolorex/"
+  },
+  {
+    "name": "zm.FindMultiColorTable",
+    "desc": "超级多点找色遍历",
+    "sig": "结果 = zm.FindMultiColorTable(对象table)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findmulticolortable/"
+  },
+  {
+    "name": "zm.FindMultiColorTap",
+    "desc": "超级多点找色点击",
+    "sig": "序号坐标颜色 = zm.FindMultiColorTap([对象,][x1,y1,x2,y2,][第一点颜色,偏移颜色组][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findmulticolortap/"
+  },
+  {
+    "name": "zm.FindPic",
+    "desc": "超级找图",
+    "sig": "序号坐标图片名 = zm.FindPic([对象,][x1,y1,x2,y2,][图片][,偏色][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findpic/"
+  },
+  {
+    "name": "zm.FindPicEx",
+    "desc": "超级找图返回所有坐标",
+    "sig": "结果 = zm.FindPicEx([对象,][x1,y1,x2,y2,][图片][,偏色][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findpicex/"
+  },
+  {
+    "name": "zm.FindPicExA",
+    "desc": "超级找图返回所有坐标(Image版)",
+    "sig": "结果 = zm.FindPicExA([对象,][x1,y1,x2,y2,][图片][,偏色][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findpicexa/"
+  },
+  {
+    "name": "zm.FindPicTable",
+    "desc": "超级找图遍历",
+    "sig": "结果 = zm.FindPicTable(对象table)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findpictable/"
+  },
+  {
+    "name": "zm.FindPicTap",
+    "desc": "超级找图点击",
+    "sig": "序号坐标图片名 = zm.FindPicTap([对象,][x1,y1,x2,y2,][图片][,偏色][,方向][,相似度[,智能相似度[,相似度步长]]][,超时时间][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findpictap/"
+  },
+  {
+    "name": "zm.FindStr",
+    "desc": "超级找字",
+    "sig": "序号与坐标 = zm.FindStr([对象,][x1,y1,x2,y2,][文字][,颜色][,相似度[,智能相似度[,相似度步长]]][,超时时间][,字库文件名][,字库序号][,是否点击][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstr/"
+  },
+  {
+    "name": "zm.FindStrBaiDu",
+    "desc": "百度云找字",
+    "sig": "结果 = zm.FindStrBaiDu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstrbaidu/"
+  },
+  {
+    "name": "zm.FindStrTable",
+    "desc": "超级找字遍历",
+    "sig": "结果 = zm.FindStrTable(对象table)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstrtable/"
+  },
+  {
+    "name": "zm.FindStrTableBaiDu",
+    "desc": "百度云找字遍历",
+    "sig": "结果 = zm.FindStrTableBaiDu([对象table])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstrtablebaidu/"
+  },
+  {
+    "name": "zm.FindStrTableYouTu",
+    "desc": "优图找字遍历",
+    "sig": "结果 = zm.FindStrTableYouTu([对象table])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstrtableyoutu/"
+  },
+  {
+    "name": "zm.FindStrTap",
+    "desc": "超级找字点击",
+    "sig": "序号与坐标 = zm.FindStrTap([对象,][x1,y1,x2,y2,][文字][,颜色][,相似度[,智能相似度[,相似度步长]]][,超时时间][,字库文件名][,字库序号][,点击坐标][,显示日志][,输出行号][,备注][,等待消失][,消失超时][,参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstrtap/"
+  },
+  {
+    "name": "zm.FindStrTapBaiDu",
+    "desc": "百度云找字点击",
+    "sig": "结果 = zm.FindStrTapBaiDu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstrtapbaidu/"
+  },
+  {
+    "name": "zm.FindStrTapYouTu",
+    "desc": "优图找字点击",
+    "sig": "结果 = zm.FindStrTapYouTu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstrtapyoutu/"
+  },
+  {
+    "name": "zm.FindStrYouTu",
+    "desc": "优图找字",
+    "sig": "结果 = zm.FindStrYouTu([对象][x1, y1, x2, y2, ]文字[, 查找超时][, 是否点击][, 点击坐标][, 显示日志][, 输出行号][, 备注][, 等待消失][, 消失超时][, 参数返回值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.findstryoutu/"
+  },
+  {
+    "name": "zm.GetGateway",
+    "desc": "获取默认网关地址",
+    "sig": "结果 = zm.GetGateway()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getgateway/"
+  },
+  {
+    "name": "zm.GetIPNet",
+    "desc": "获取外网IP",
+    "sig": "结果 = zm.GetIPNet([返回格式[, 接口[, 缓存 ] ] ])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getipnet/"
+  },
+  {
+    "name": "zm.GetLuaVersion",
+    "desc": "获取Lua版本",
+    "sig": "结果 = zm.GetLuaVersion()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getluaversion/"
+  },
+  {
+    "name": "zm.GetNetworkTime",
+    "desc": "获取精准网络时间",
+    "sig": "结果 = zm.GetNetworkTime([格式[, 接口] ])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getnetworktime/"
+  },
+  {
+    "name": "zm.GetPicSize",
+    "desc": "获取图片宽高",
+    "sig": "结果 = zm.GetPicSize(图片路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getpicsize/"
+  },
+  {
+    "name": "zm.GetPixelHSV",
+    "desc": "得到指定点HSV颜色",
+    "sig": "结果 = zm.GetPixelHSV(横坐标x, 纵坐标y[, hsv数组])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getpixelhsv/"
+  },
+  {
+    "name": "zm.GetScreenScale",
+    "desc": "获取超级缩放状态",
+    "sig": "结果 = zm.GetScreenScale()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getscreenscale/"
+  },
+  {
+    "name": "zm.GetScriptMemory",
+    "desc": "获取脚本占用内存",
+    "sig": "结果 = zm.GetScriptMemory()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getscriptmemory/"
+  },
+  {
+    "name": "zm.GetUIValue",
+    "desc": "读取UI控件值",
+    "sig": "结果 = zm.GetUIValue(控件名)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getuivalue/"
+  },
+  {
+    "name": "zm.GetVersion",
+    "desc": "获取插件版本",
+    "sig": "结果 = zm.GetVersion()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.getversion/"
+  },
+  {
+    "name": "zm.HSVToRGB",
+    "desc": "HSV转RGB",
+    "sig": "结果 = zm.HSVToRGB(HSV[, 是否BGR])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.hsvtorgb/"
+  },
+  {
+    "name": "zm.HttpDownload",
+    "desc": "下载文件",
+    "sig": "结果 = zm.HttpDownload([对象][网址][,保存路径][,提交cookie][,请求头信息][,自定义])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.httpdownload/"
+  },
+  {
+    "name": "zm.HttpGet",
+    "desc": "获取网页源码",
+    "sig": "结果 = zm.HttpGet([对象][网址][,网页编码][,保存cookie][,提交cookie][,请求头信息][,自定义])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.httpget/"
+  },
+  {
+    "name": "zm.HttpPost",
+    "desc": "提交网页数据",
+    "sig": "结果 = zm.HttpPost([对象][网址][,提交数据][,网页编码][,保存cookie][,提交cookie][,请求头信息][,自定义])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.httppost/"
+  },
+  {
+    "name": "zm.Init",
+    "desc": "初始化插件环境",
+    "sig": "结果 = zm.Init()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.init/"
+  },
+  {
+    "name": "zm.InitBase64",
+    "desc": "初始化Base64模式",
+    "sig": "结果 = zm.InitBase64([字符表[, 填充符]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.initbase64/"
+  },
+  {
+    "name": "zm.IsDisplayDead",
+    "desc": "是否卡屏",
+    "sig": "结果 = zm.IsDisplayDead(x1, y1, x2, y2, 时长[, 相似度][, 判断间隔][, 判断模式])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.isdisplaydead/"
+  },
+  {
+    "name": "zm.KeyPress",
+    "desc": "超级按键",
+    "sig": "结果 = zm.KeyPress([对象][按键[, 间隔毫秒[, 随机毫秒]]][, 显示日志][, 输出行号][, 备注])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypress/"
+  },
+  {
+    "name": "zm.KeyPressCopy",
+    "desc": "按下复制键",
+    "sig": "结果 = zm.KeyPressCopy(是否关闭菜单)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypresscopy/"
+  },
+  {
+    "name": "zm.KeyPressCut",
+    "desc": "按下剪贴键",
+    "sig": "结果 = zm.KeyPressCut(是否关闭菜单)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypresscut/"
+  },
+  {
+    "name": "zm.KeyPressDel",
+    "desc": "按下删除键",
+    "sig": "结果 = zm.KeyPressDel([方向])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypressdel/"
+  },
+  {
+    "name": "zm.KeyPressPaste",
+    "desc": "按下粘贴键",
+    "sig": "结果 = zm.KeyPressPaste(是否关闭菜单)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypresspaste/"
+  },
+  {
+    "name": "zm.KeyPressScreenShot",
+    "desc": "按下截图键",
+    "sig": "结果 = zm.KeyPressScreenShot([截图文件夹][, 保存路径])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypressscreenshot/"
+  },
+  {
+    "name": "zm.KeyPressSelectAll",
+    "desc": "按下全选键",
+    "sig": "结果 = zm.KeyPressSelectAll([是否关闭菜单])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypressselectall/"
+  },
+  {
+    "name": "zm.KeyPressStr",
+    "desc": "模拟按键输入",
+    "sig": "结果 = zm.KeyPressStr(按键字符串[, 间隔毫秒])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypressstr/"
+  },
+  {
+    "name": "zm.KeyPressSwitch",
+    "desc": "打开运行程序列表",
+    "sig": "结果 = zm.KeyPressSwitch()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.keypressswitch/"
+  },
+  {
+    "name": "zm.LTrim",
+    "desc": "删除前导字符",
+    "sig": "结果 = zm.LTrim(原字符串[, 前导字符])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ltrim/"
+  },
+  {
+    "name": "zm.NetDataClear",
+    "desc": "清空数据",
+    "sig": "结果 = zm.NetDataClear([数据表名])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdataclear/"
+  },
+  {
+    "name": "zm.NetDataCount",
+    "desc": "网络数据行数",
+    "sig": "结果 = zm.NetDataCount([数据表名])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdatacount/"
+  },
+  {
+    "name": "zm.NetDataDel",
+    "desc": "删除网络数据",
+    "sig": "结果 = zm.NetDataDel(键名[, 数据表名])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdatadel/"
+  },
+  {
+    "name": "zm.NetDataGet",
+    "desc": "获取网络数据",
+    "sig": "结果 = zm.NetDataGet(键名[, 数据表名][, 是否删除])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdataget/"
+  },
+  {
+    "name": "zm.NetDataGetRows",
+    "desc": "获取多行网络数据",
+    "sig": "结果 = zm.NetDataGetRows(行数[, 起始行][, 数据表名][, 是否删除])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdatagetrows/"
+  },
+  {
+    "name": "zm.NetDataInit",
+    "desc": "初始化网络数据",
+    "sig": "结果 = zm.NetDataInit([网址][, 数据表名[, 通信密钥]][, 是否清空][, 超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdatainit/"
+  },
+  {
+    "name": "zm.NetDataQuery",
+    "desc": "执行SQL语句",
+    "sig": "结果 = zm.NetDataQuery(SQL)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdataquery/"
+  },
+  {
+    "name": "zm.NetDataSet",
+    "desc": "设置网络数据",
+    "sig": "结果 = zm.NetDataSet(键名, 键值[, 数据表名])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.netdataset/"
+  },
+  {
+    "name": "zm.NumToStr",
+    "desc": "数值转字符串",
+    "sig": "结果 = zm.NumToStr(数值)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.numtostr/"
+  },
+  {
+    "name": "zm.OcrBaiDu",
+    "desc": "百度云通用文字识别",
+    "sig": "结果 = zm.OcrBaiDu([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaidu/"
+  },
+  {
+    "name": "zm.OcrBaiDuAll",
+    "desc": "百度云文字识别",
+    "sig": "结果 = zm.OcrBaiDuAll([x1, y1, x2, y2][, 图片路径])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduall/"
+  },
+  {
+    "name": "zm.OcrBaiDuBankCard",
+    "desc": "百度云银行卡识别",
+    "sig": "结果 = zm.OcrBaiDuBankCard([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaidubankcard/"
+  },
+  {
+    "name": "zm.OcrBaiDuBusiness",
+    "desc": "百度云营业执照识别",
+    "sig": "结果 = zm.OcrBaiDuBusiness([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaidubusiness/"
+  },
+  {
+    "name": "zm.OcrBaiDuDriving",
+    "desc": "百度云驾驶证识别",
+    "sig": "结果 = zm.OcrBaiDuDriving([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaidudriving/"
+  },
+  {
+    "name": "zm.OcrBaiDuForm",
+    "desc": "百度云表格文字识别",
+    "sig": "结果 = zm.OcrBaiDuForm([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduform/"
+  },
+  {
+    "name": "zm.OcrBaiDuHandWriting",
+    "desc": "百度云手写识别",
+    "sig": "结果 = zm.OcrBaiDuHandWriting([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduhandwriting/"
+  },
+  {
+    "name": "zm.OcrBaiDuIDCard",
+    "desc": "百度云身份证识别",
+    "sig": "结果 = zm.OcrBaiDuIDCard(正背面, [x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduidcard/"
+  },
+  {
+    "name": "zm.OcrBaiDuInit",
+    "desc": "设置百度云文字识别",
+    "sig": "结果 = zm.OcrBaiDuInit([高级属性, ][apikey, seckey][, 图片朝向][, posturl])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduinit/"
+  },
+  {
+    "name": "zm.OcrBaiDuNumbers",
+    "desc": "百度云数字识别",
+    "sig": "结果 = zm.OcrBaiDuNumbers([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaidunumbers/"
+  },
+  {
+    "name": "zm.OcrBaiDuPlate",
+    "desc": "百度云车牌识别",
+    "sig": "结果 = zm.OcrBaiDuPlate([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduplate/"
+  },
+  {
+    "name": "zm.OcrBaiDuQRCode",
+    "desc": "百度云二维码识别",
+    "sig": "结果 = zm.OcrBaiDuQRCode([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduqrcode/"
+  },
+  {
+    "name": "zm.OcrBaiDuReceipt",
+    "desc": "百度云通用票据识别",
+    "sig": "结果 = zm.OcrBaiDuReceipt([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaidureceipt/"
+  },
+  {
+    "name": "zm.OcrBaiDuVehicle",
+    "desc": "百度云行驶证识别",
+    "sig": "结果 = zm.OcrBaiDuVehicle(正背面, [x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrbaiduvehicle/"
+  },
+  {
+    "name": "zm.OcrNumbers",
+    "desc": "免字库识别数字",
+    "sig": "结果 = zm.OcrNumbers(x1, y1, x2, y2, 颜色, 识别模式, 旋转方向)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocrnumbers/"
+  },
+  {
+    "name": "zm.OcrYouDao",
+    "desc": "有道智云OCR",
+    "sig": "结果 = zm.OcrYouDao([x1, y1, x2, y2][, 图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoudao/"
+  },
+  {
+    "name": "zm.OcrYouDaoInit",
+    "desc": "设置有道智云OCR",
+    "sig": "结果 = zm.OcrYouDaoInit([列表, ][应用ID, 应用密钥])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoudaoinit/"
+  },
+  {
+    "name": "zm.OcrYouTu",
+    "desc": "优图通用OCR",
+    "sig": "结果 = zm.OcrYouTu([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutu/"
+  },
+  {
+    "name": "zm.OcrYouTuBankCard",
+    "desc": "优图银行卡OCR",
+    "sig": "结果 = zm.OcrYouTuBankCard([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutubankcard/"
+  },
+  {
+    "name": "zm.OcrYouTuBC",
+    "desc": "优图名片OCR",
+    "sig": "结果 = zm.OcrYouTuBC([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutubc/"
+  },
+  {
+    "name": "zm.OcrYouTuBusiness",
+    "desc": "优图营业执照OCR",
+    "sig": "结果 = zm.OcrYouTuBusiness([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutubusiness/"
+  },
+  {
+    "name": "zm.OcrYouTuDriverLicense",
+    "desc": "优图行驶证驾驶证OCR",
+    "sig": "结果 = zm.OcrYouTuDriverLicense(类型, [x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutudriverlicense/"
+  },
+  {
+    "name": "zm.OcrYouTuHandWriting",
+    "desc": "优图手写OCR",
+    "sig": "结果 = zm.OcrYouTuHandWriting([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutuhandwriting/"
+  },
+  {
+    "name": "zm.OcrYouTuIDCard",
+    "desc": "优图身份证OCR",
+    "sig": "结果 = zm.OcrYouTuIDCard(正反面, [x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutuidcard/"
+  },
+  {
+    "name": "zm.OcrYouTuInit",
+    "desc": "初始化优图OCR",
+    "sig": "结果 = zm.OcrYouTuInit(AppID, AppKey)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutuinit/"
+  },
+  {
+    "name": "zm.OcrYouTuPlate",
+    "desc": "优图车牌OCR",
+    "sig": "结果 = zm.OcrYouTuPlate([x1, y1, x2, y2][图片路径][, 返回json])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.ocryoutuplate/"
+  },
+  {
+    "name": "zm.OpenURL",
+    "desc": "打开网页",
+    "sig": "结果 = zm.OpenURL(网址[, 自动补全])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.openurl/"
+  },
+  {
+    "name": "zm.PCall",
+    "desc": "保护执行函数",
+    "sig": "结果 = zm.PCall(执行函数名[, 任意数量参数][, 错误处理函数名[, 任意数量参数][, 必定执行函数名[, 任意数量参数] ] ])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.pcall/"
+  },
+  {
+    "name": "zm.PosExclude",
+    "desc": "排除指定范围坐标",
+    "sig": "结果 = zm.PosExclude(原坐标数组, x1, y1[, 半径或x2[, y2]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.posexclude/"
+  },
+  {
+    "name": "zm.PosInclude",
+    "desc": "获取包含范围坐标",
+    "sig": "结果 = zm.PosInclude(原坐标数组, x1, y1[, 半径或x2[, y2]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.posinclude/"
+  },
+  {
+    "name": "zm.PosSort",
+    "desc": "坐标排序",
+    "sig": "结果 = zm.PosSort(坐标数组[, x, y][, 是否降序])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.possort/"
+  },
+  {
+    "name": "zm.RegExMatch",
+    "desc": "正则匹配",
+    "sig": "结果 = zm.RegExMatch(源字符串, 正则表达式[, 返回表])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.regexmatch/"
+  },
+  {
+    "name": "zm.RegExMatchEx",
+    "desc": "正则子匹配",
+    "sig": "结果 = zm.RegExMatchEx(源字符串, 正则表达式[, 返回表])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.regexmatchex/"
+  },
+  {
+    "name": "zm.RegExMatchExSingle",
+    "desc": "单个正则子匹配",
+    "sig": "结果 = zm.RegExMatchExSingle(源字符串, 正则表达式[, 序号])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.regexmatchexsingle/"
+  },
+  {
+    "name": "zm.RegExMatchSingle",
+    "desc": "单个正则匹配",
+    "sig": "结果 = zm.RegExMatchSingle(源字符串, 正则表达式[, 序号])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.regexmatchsingle/"
+  },
+  {
+    "name": "zm.RegExReplace",
+    "desc": "正则替换",
+    "sig": "结果 = zm.RegExReplace(源字符串, 正则表达式, 替换内容[, 替换次数])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.regexreplace/"
+  },
+  {
+    "name": "zm.ResetScreenScale",
+    "desc": "取消超级缩放",
+    "sig": "结果 = zm.ResetScreenScale()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.resetscreenscale/"
+  },
+  {
+    "name": "zm.RGBToBGR",
+    "desc": "RGB转BGR",
+    "sig": "结果 = zm.RGBToBGR(RGB)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rgbtobgr/"
+  },
+  {
+    "name": "zm.RGBToColor",
+    "desc": "合成RGB颜色",
+    "sig": "结果 = zm.RGBToColor(r, g, b)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rgbtocolor/"
+  },
+  {
+    "name": "zm.RGBToHSV",
+    "desc": "RGB转HSV",
+    "sig": "结果 = zm.RGBToHSV(RGB[, 是否BGR])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rgbtohsv/"
+  },
+  {
+    "name": "zm.RndArrElement",
+    "desc": "随机数组元素",
+    "sig": "结果 = zm.RndArrElement(一维数组[, 起始下标[, 终止下标]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rndarrelement/"
+  },
+  {
+    "name": "zm.RndInitSeed",
+    "desc": "初始化随机种子",
+    "sig": "结果 = zm.RndInitSeed([种子])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rndinitseed/"
+  },
+  {
+    "name": "zm.RndInitSeedNet",
+    "desc": "初始化随机种子网络版",
+    "sig": "结果 = zm.RndInitSeedNet([接口])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rndinitseednet/"
+  },
+  {
+    "name": "zm.RndName",
+    "desc": "随机取姓名",
+    "sig": "结果 = zm.RndName([性别])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rndname/"
+  },
+  {
+    "name": "zm.RndNum",
+    "desc": "随机整数",
+    "sig": "结果 = zm.RndNum(m, n)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rndnum/"
+  },
+  {
+    "name": "zm.RndPos",
+    "desc": "随机坐标",
+    "sig": "结果 = zm.RndPos([x,y,...][坐标数组,...])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rndpos/"
+  },
+  {
+    "name": "zm.RndStr",
+    "desc": "随机字符串",
+    "sig": "结果 = zm.RndStr(个数[, 随机池[, 模式]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rndstr/"
+  },
+  {
+    "name": "zm.RndUniqueArr",
+    "desc": "不重复随机数",
+    "sig": "结果 = zm.RndUniqueArr([数组,][ 最小值, 最大值,] 个数)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rnduniquearr/"
+  },
+  {
+    "name": "zm.RTrim",
+    "desc": "删除后导字符",
+    "sig": "结果 = zm.RTrim(原字符串[, 后导字符])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.rtrim/"
+  },
+  {
+    "name": "zm.SetCmpColorEx",
+    "desc": "设置CmpColorEx默认参数",
+    "sig": "默认值 = zm.SetCmpColorEx(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setcmpcolorex/"
+  },
+  {
+    "name": "zm.SetDelay",
+    "desc": "设置超级延时",
+    "sig": "结果 = zm.SetDelay(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setdelay/"
+  },
+  {
+    "name": "zm.SetFindColor",
+    "desc": "设置FindColor默认参数",
+    "sig": "默认值 = zm.SetFindColor(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setfindcolor/"
+  },
+  {
+    "name": "zm.SetFindMultiColor",
+    "desc": "设置FindMultiColor默认参数",
+    "sig": "默认值 = zm.SetFindMultiColor(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setfindmulticolor/"
+  },
+  {
+    "name": "zm.SetFindPic",
+    "desc": "设置FindPic默认参数",
+    "sig": "默认值 = zm.SetFindPic(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setfindpic/"
+  },
+  {
+    "name": "zm.SetFindStr",
+    "desc": "设置FindStr默认参数",
+    "sig": "默认值 = zm.SetFindStr(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setfindstr/"
+  },
+  {
+    "name": "zm.SetKeyPress",
+    "desc": "设置超级按键",
+    "sig": "结果 = zm.SetKeyPress(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setkeypress/"
+  },
+  {
+    "name": "zm.SetPCall",
+    "desc": "设置保护执行日志路径",
+    "sig": "结果 = zm.SetPCall(日志路径)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setpcall/"
+  },
+  {
+    "name": "zm.SetScreenScale",
+    "desc": "超级缩放",
+    "sig": "结果 = zm.SetScreenScale(开发宽度, 开发高度[, 输出缩放])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setscreenscale/"
+  },
+  {
+    "name": "zm.SetShowLog",
+    "desc": "设置日志输出",
+    "sig": "默认值 = zm.SetShowLog(显示隐藏)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.setshowlog/"
+  },
+  {
+    "name": "zm.SetTap",
+    "desc": "设置超级点击",
+    "sig": "结果 = zm.SetTap(属性表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.settap/"
+  },
+  {
+    "name": "zm.ShowMessage",
+    "desc": "超级浮窗",
+    "sig": "结果 = zm.ShowMessage(信息[, 显示时长][, x, y][, 倒计间隔])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.showmessage/"
+  },
+  {
+    "name": "zm.SnapShot",
+    "desc": "无限截图",
+    "sig": "结果 = zm.SnapShot(截图目录[, 文件名规则][, x1, y1, x2, y2][, 压缩比率])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.snapshot/"
+  },
+  {
+    "name": "zm.SpeechSsYouTu",
+    "desc": "优图语音合成播放",
+    "sig": "结果 = zm.SpeechSsYouTu(文本内容[, 是否播放[, 是否删除]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.speechssyoutu/"
+  },
+  {
+    "name": "zm.SpeechSsYouTuInit",
+    "desc": "初始化优图语音合成",
+    "sig": "结果 = zm.SpeechSsYouTuInit([高级属性][AppID, AppKey])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.speechssyoutuinit/"
+  },
+  {
+    "name": "zm.Split",
+    "desc": "超级分割",
+    "sig": "结果 = zm.Split(原内容, 分隔符[, 模式匹配[, 转数值型] ])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.split/"
+  },
+  {
+    "name": "zm.SQLiteAddField",
+    "desc": "追加SQLite3字段",
+    "sig": "结果 = zm.SQLiteAddField(数据库路径, 表名, 字段名)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqliteaddfield/"
+  },
+  {
+    "name": "zm.SQLiteCreateTbl",
+    "desc": "创建SQLite3数据表",
+    "sig": "结果 = zm.SQLiteCreateTbl(数据库路径, 表名, 字段[, 扩展])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqlitecreatetbl/"
+  },
+  {
+    "name": "zm.SQLiteDelete",
+    "desc": "删除SQLite3数据",
+    "sig": "结果 = zm.SQLiteDelete(数据库路径, 数据表名, 条件[, 数量])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqlitedelete/"
+  },
+  {
+    "name": "zm.SQLiteDropTbl",
+    "desc": "删除SQLite3数据表",
+    "sig": "结果 = zm.SQLiteDropTbl(数据库路径, 表名[, 扩展])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqlitedroptbl/"
+  },
+  {
+    "name": "zm.SQLiteExecute",
+    "desc": "执行SQL语句",
+    "sig": "结果 = zm.SQLiteExecute(数据库路径, SQL语句)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqliteexecute/"
+  },
+  {
+    "name": "zm.SQLiteInsert",
+    "desc": "插入SQLite3数据",
+    "sig": "结果 = zm.SQLiteInsert(数据库路径, 数据表名, 数据[, 值])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqliteinsert/"
+  },
+  {
+    "name": "zm.SQLiteSelect",
+    "desc": "查询SQLite3数据",
+    "sig": "结果 = zm.SQLiteSelect(数据库路径, 数据表名, 字段[, 条件][, 数量[, 序号]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqliteselect/"
+  },
+  {
+    "name": "zm.SQLiteUpdate",
+    "desc": "更新SQLite3数据",
+    "sig": "结果 = zm.SQLiteUpdate(数据库路径, 数据表名, 数据, 条件)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqliteupdate/"
+  },
+  {
+    "name": "zm.SQLiteVersion",
+    "desc": "获取SQLite版本",
+    "sig": "结果 = zm.SQLiteVersion()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.sqliteversion/"
+  },
+  {
+    "name": "zm.Swipe",
+    "desc": "超级划动",
+    "sig": "结果 = zm.Swipe(横坐标x1, 纵坐标y1, 横坐标x2, 纵坐标y2[, 划动耗时[, 轨迹次数]][, 按住时间][, 模式][, 禁用轨迹])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.swipe/"
+  },
+  {
+    "name": "zm.SwipeEx",
+    "desc": "多次划动",
+    "sig": "结果 = zm.SwipeEx([xy, ...][, 偏移量][, 划动耗时[, 轨迹次数]][, 按住时间][, 模式][, 禁用轨迹])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.swipeex/"
+  },
+  {
+    "name": "zm.TableClear",
+    "desc": "清空表",
+    "sig": "结果 = zm.TableClear(表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tableclear/"
+  },
+  {
+    "name": "zm.TableIsEmpty",
+    "desc": "Table是否为空",
+    "sig": "结果 = zm.TableIsEmpty(任意表)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tableisempty/"
+  },
+  {
+    "name": "zm.TableIsSame",
+    "desc": "表成员是否相同",
+    "sig": "结果 = zm.TableIsSame(表1, 表2)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tableissame/"
+  },
+  {
+    "name": "zm.TableUnpack",
+    "desc": "数组解包",
+    "sig": "结果 = zm.TableUnpack([数组, ...][, 起始[, 终止]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tableunpack/"
+  },
+  {
+    "name": "zm.Tap",
+    "desc": "超级点击",
+    "sig": "结果 = zm.Tap([对象,][坐标字符串][,x, y][, rx, ry][, 延时毫秒][, 禁用随机][, 显示日志][, 输出行号][, 备注])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tap/"
+  },
+  {
+    "name": "zm.TCPClose",
+    "desc": "关闭TCP连接",
+    "sig": "结果 = zm.TCPClose()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tcpclose/"
+  },
+  {
+    "name": "zm.TCPConnect",
+    "desc": "连接TCP服务端",
+    "sig": "结果 = zm.TCPConnect(目标IP, 目标端口[, 超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tcpconnect/"
+  },
+  {
+    "name": "zm.TCPReceive",
+    "desc": "接收TCP数据",
+    "sig": "结果 = zm.TCPReceive([超时时间[, 接收模式]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tcpreceive/"
+  },
+  {
+    "name": "zm.TCPSend",
+    "desc": "发送TCP数据",
+    "sig": "结果 = zm.TCPSend(数据[, 超时时间[, 追加换行符]])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.tcpsend/"
+  },
+  {
+    "name": "zm.ThreadStatus",
+    "desc": "获取线程状态",
+    "sig": "结果 = zm.ThreadStatus(线程ID)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.threadstatus/"
+  },
+  {
+    "name": "zm.ThreadWait",
+    "desc": "等待线程",
+    "sig": "结果 = zm.ThreadWait(线程ID[, 超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.threadwait/"
+  },
+  {
+    "name": "zm.TimeAdd",
+    "desc": "时间计算",
+    "sig": "结果 = zm.TimeAdd([时间, ]数值[, 单位])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.timeadd/"
+  },
+  {
+    "name": "zm.TimeDiff",
+    "desc": "计算时间差",
+    "sig": "结果 = zm.TimeDiff(时间1[, 时间2][, 单位][, 是否取整])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.timediff/"
+  },
+  {
+    "name": "zm.Timestamp",
+    "desc": "转时间戳",
+    "sig": "结果 = zm.Timestamp([时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.timestamp/"
+  },
+  {
+    "name": "zm.TracePrint",
+    "desc": "超级调试输出",
+    "sig": "结果 = zm.TracePrint(...)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.traceprint/"
+  },
+  {
+    "name": "zm.TranslateError",
+    "desc": "翻译错误",
+    "sig": "结果 = zm.TranslateError(错误文本)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.translateerror/"
+  },
+  {
+    "name": "zm.Trim",
+    "desc": "删除前后导字符",
+    "sig": "结果 = zm.Trim(原字符串[, 前后导字符])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.trim/"
+  },
+  {
+    "name": "zm.Type",
+    "desc": "获取数据类型",
+    "sig": "结果 = zm.Type(数据)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.type/"
+  },
+  {
+    "name": "zm.UDPBind",
+    "desc": "绑定UDP",
+    "sig": "结果 = zm.UDPBind(IP, 端口[, 超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.udpbind/"
+  },
+  {
+    "name": "zm.UDPClose",
+    "desc": "关闭UDP",
+    "sig": "结果 = zm.UDPClose()",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.udpclose/"
+  },
+  {
+    "name": "zm.UDPReceive",
+    "desc": "接收UDP数据",
+    "sig": "结果 = zm.UDPReceive([超时时间])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.udpreceive/"
+  },
+  {
+    "name": "zm.UDPSend",
+    "desc": "发送UDP数据",
+    "sig": "结果 = zm.UDPSend(数据, IP, 端口)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.udpsend/"
+  },
+  {
+    "name": "zm.UUID",
+    "desc": "生成UUID",
+    "sig": "结果 = zm.UUID([格式])",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.uuid/"
+  },
+  {
+    "name": "zm.VarInfo",
+    "desc": "获取参数信息",
+    "sig": "结果 = zm.VarInfo(...)",
+    "group": "紫猫 zm",
+    "url": "https://zimaoxy.com/docs/mqscript/zm.varinfo/"
+  },
+  {
+    "name": "zmFile.Bytes",
+    "desc": "获取文件字节大小",
+    "sig": "结果 = zmFile.Bytes(文件路径)",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.bytes/"
+  },
+  {
+    "name": "zmFile.Create",
+    "desc": "创建文件",
+    "sig": "结果 = zmFile.Create([文件路径])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.create/"
+  },
+  {
+    "name": "zmFile.DeleteLine",
+    "desc": "删除指定行",
+    "sig": "结果 = zmFile.DeleteLine(文件路径, 指定行)",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.deleteline/"
+  },
+  {
+    "name": "zmFile.GetEncoding",
+    "desc": "获取读写编码",
+    "sig": "结果 = zmFile.GetEncoding([文件路径])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.getencoding/"
+  },
+  {
+    "name": "zmFile.LinesNumber",
+    "desc": "获取文件总行数",
+    "sig": "结果 = zmFile.LinesNumber(文件路径)",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.linesnumber/"
+  },
+  {
+    "name": "zmFile.Read",
+    "desc": "读取文本文件",
+    "sig": "结果 = zmFile.Read(文件路径[, 文件编码])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.read/"
+  },
+  {
+    "name": "zmFile.ReadBinary",
+    "desc": "读取二进制文件",
+    "sig": "结果 = zmFile.ReadBinary(文件路径[, 读取长度][, 返回十六进制数组])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.readbinary/"
+  },
+  {
+    "name": "zmFile.ReadForm",
+    "desc": "读取文本表格",
+    "sig": "结果 = zmFile.ReadForm(文件路径, 分隔符[, 文件编码])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.readform/"
+  },
+  {
+    "name": "zmFile.ReadLine",
+    "desc": "读取指定行",
+    "sig": "结果 = zmFile.ReadLine(文件路径, 指定行[, 文件编码])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.readline/"
+  },
+  {
+    "name": "zmFile.ReadLines",
+    "desc": "读取文件到数组",
+    "sig": "结果 = zmFile.ReadLines(文件路径[, 文件编码])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.readlines/"
+  },
+  {
+    "name": "zmFile.ReplaceLine",
+    "desc": "替换指定行",
+    "sig": "结果 = zmFile.ReplaceLine(文件路径, 指定行, 内容[, ...])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.replaceline/"
+  },
+  {
+    "name": "zmFile.SetEncoding",
+    "desc": "设置读写编码",
+    "sig": "结果 = zmFile.SetEncoding(文件编码[, 文件路径])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.setencoding/"
+  },
+  {
+    "name": "zmFile.Write",
+    "desc": "覆盖写入文本",
+    "sig": "结果 = zmFile.Write(文件路径, 内容[, ...])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.write/"
+  },
+  {
+    "name": "zmFile.WriteAppend",
+    "desc": "追加写入文本",
+    "sig": "结果 = zmFile.WriteAppend(文件路径, 内容[, ...])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.writeappend/"
+  },
+  {
+    "name": "zmFile.WriteBinary",
+    "desc": "覆盖写入二进制",
+    "sig": "结果 = zmFile.WriteBinary(文件路径, 二进制文本)",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.writebinary/"
+  },
+  {
+    "name": "zmFile.WriteForm",
+    "desc": "以表格方式写入",
+    "sig": "结果 = zmFile.WriteForm(文件路径, 二维数组, 分隔符)",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.writeform/"
+  },
+  {
+    "name": "zmFile.WriteLine",
+    "desc": "插入指定行",
+    "sig": "结果 = zmFile.WriteLine(文件路径, 指定行, 内容[, ...])",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.writeline/"
+  },
+  {
+    "name": "zmFile.WriteLines",
+    "desc": "覆盖写入文本数组",
+    "sig": "结果 = zmFile.WriteLines(文件路径, 内容数组)",
+    "group": "紫猫 zmFile",
+    "url": "https://zimaoxy.com/docs/mqscript/zmfile.writelines/"
+  },
+  {
+    "name": "Sys.AppPackName",
+    "desc": "当前平台应用包名",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "xyRotateEx",
+    "desc": "扩展坐标转换",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Acc.EnableAccessibilityService",
+    "desc": "启用无障碍",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Acc.EnableSnapShotService",
+    "desc": "启用截屏服务",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Acc.GetAccessibilityServiceState",
+    "desc": "查询无障碍开关",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Acc.GetSnapShotServiceState",
+    "desc": "查询截屏服务状态",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "InstallApp",
+    "desc": "安装应用",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "SnapShotGIF",
+    "desc": "录制GIF截图",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "GetAppSharedPath",
+    "desc": "iOS共享目录",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "iOSElement.setSwitch",
+    "desc": "iOS开关控件",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Device.AddVPN",
+    "desc": "iOS新增VPN",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Device.GetVPNList",
+    "desc": "iOS列出VPN",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Device.SelectVPN",
+    "desc": "iOS选择VPN",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Device.DeleteVPN",
+    "desc": "iOS移除VPN",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "iOSElement.cache",
+    "desc": "iOS元素缓存",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "ocrEx",
+    "desc": "增强文字识别",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "sys.execute",
+    "desc": "执行命令",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "iOSElement.SetTimeout",
+    "desc": "iOS元素查询时限",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "sys.readPlist",
+    "desc": "iOS读取属性列表",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "sys.writePlist",
+    "desc": "iOS写入属性列表",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "sys.getAppList",
+    "desc": "iOS应用清单",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "ML.SetModel",
+    "desc": "iOS指定模型",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "ML.RunCoreMl",
+    "desc": "iOS运行模型",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "OpenCV.FindImgBest",
+    "desc": "最佳图像匹配",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "OpenCV.FindImgAll",
+    "desc": "全部图像匹配",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "yolo.runModel",
+    "desc": "目标检测",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "url.Request",
+    "desc": "发起HTTP请求",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Url.Upload",
+    "desc": "上传文件",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Url.Download",
+    "desc": "下载文件",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Sys.GetFrontProcess",
+    "desc": "前台进程名",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "GetBatteryLevel",
+    "desc": "电池余量",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Xml.GetAllText",
+    "desc": "XML处理",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Xml.GetTag",
+    "desc": "XML处理",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Xml.GetText",
+    "desc": "XML处理",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Xml.SetTag",
+    "desc": "XML处理",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Xml.SetText",
+    "desc": "XML处理",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "Xml.ToString",
+    "desc": "XML处理",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTime.ParseTime",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTime.TimeAdd",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTime.TimeDiff",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTime.WeekOfMonth",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTime.WeekOfYear",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTimeEx.ParseTime",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTimeEx.TimeAdd",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTimeEx.TimeDiff",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTimeEx.WeekOfMonth",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  },
+  {
+    "name": "DateTimeEx.WeekOfYear",
+    "desc": "日期时间",
+    "group": "官网更新日志",
+    "sig": "",
+    "url": "https://m.anjian.com/log.shtml"
+  }
+]
