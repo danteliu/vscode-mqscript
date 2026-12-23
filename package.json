@@ -1,7 +1,7 @@
 {
   "name": "mqscript-mobile-cn",
   "publisher": "local-mqtools",
-  "version": "0.15.1",
+  "version": "0.15.2",
   "displayName": "按键精灵移动脚本助手",
   "description": "在 VS Code 中编写按键精灵手机版 MQScript 脚本。支持紫猫命令、中文补全、参数提示、图色模板和保存格式化。非官方扩展。",
   "engines": {

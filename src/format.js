@@ -138,7 +138,11 @@ function format(lines, options) {
       continue
     }
     const call = !protectedStart && /^call\s+[\p{L}_]/u.test(code)
-    const separate = call && afterRoutine && !pending && !stack.length
+    const opener = code.match(
+      /^(?:(?:public|private|global)\s+)?(function|sub|do|for|while)(?=\s|$|\()/,
+    )
+    const routine = opener?.[1] === 'function' || opener?.[1] === 'sub'
+    const separate = (call || routine) && afterRoutine && !pending && !stack.length
     afterRoutine = !!end && ['function', 'sub'].includes(end[1])
     const boundary =
       end || branch || isCase || /^(loop|next|wend)(?=\s|$)/.test(code)
@@ -159,9 +163,6 @@ function format(lines, options) {
     else if (/^next(?:\s|$)/.test(code)) close('for')
     else if (/^wend(?:\s|$)/.test(code)) close('while')
     const depth = stack.length
-    const opener = code.match(
-      /^(?:(?:public|private|global)\s+)?(function|sub|do|for|while)(?=\s|$|\()/,
-    )
     const beforeOpen = stack.length
     if (opener) stack.push(opener[1])
     else if (/^select\s+case(?:\s|$)/.test(code)) stack.push('select')

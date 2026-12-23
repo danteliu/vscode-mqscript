@@ -87,3 +87,23 @@ test('局部变量和形参只在函数体内可见', () => {
   assert.deepEqual([...scope(2).keys()], ['x', '图色', 'y'])
   assert.equal(scope(4).size, 0)
 })
+
+test('相邻函数和子程序之间恰好空一行，连续调用保持相邻', () => {
+  const run = (text) =>
+    format(text.split('\n'), { insertSpaces: true, tabSize: 4 })
+      .filter((line) => line !== null)
+      .join('\n')
+  const blocks = [
+    'Function time(x)\n    zm.Delay(x * 1000)\nEnd Function',
+    'Function main()\nEnd Function',
+    'Sub 甲()\nEnd Sub',
+    'Sub 乙()\nEnd Sub',
+    'Function 结束()\nEnd Function',
+    'Call main()\nCall main()',
+  ]
+  const expected = blocks.join('\n\n')
+  for (const gap of ['\n', '\n\n', '\n   \n\n\n']) {
+    assert.equal(run(blocks.join(gap)), expected)
+  }
+  assert.equal(run(run(expected)), expected)
+})
