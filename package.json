@@ -92,10 +92,10 @@
   "bugs": {
     "url": "https://github.com/danteliu/vscode-mqscript/issues"
   },
-  "license": "UNLICENSED",
+  "license": "MIT",
   "scripts": {
     "test": "node --test",
-    "package": "npm test && vsce package --no-dependencies --skip-license -o downloads/vscode-mqscript.vsix"
+    "package": "npm test && vsce package --no-dependencies -o downloads/vscode-mqscript.vsix"
   },
   "devDependencies": {
     "@vscode/vsce": "4.1.1"
