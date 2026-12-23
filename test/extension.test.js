@@ -107,3 +107,36 @@ test('相邻函数和子程序之间恰好空一行，连续调用保持相邻',
   }
   assert.equal(run(run(expected)), expected)
 })
+
+test('函数前的注释跟随函数，空行放到注释组前', () => {
+  const run = (s) =>
+    format(s.split('\n'), { insertSpaces: true, tabSize: 4 })
+      .filter((line) => line !== null)
+      .join('\n')
+  const first = 'Function time(x)\n    zm.Delay(x * 1000)\nEnd Function'
+  for (const comment of [
+    '//高手',
+    '//说明\n//高手',
+    "'说明",
+    'Rem 说明',
+    '/*说明\n\n结束*/',
+  ]) {
+    for (const next of [
+      'Function main()\nEnd Function',
+      'Sub 主程序()\nEnd Sub',
+      'Call main()',
+    ]) {
+      const expected = first + '\n\n' + comment + '\n' + next
+      for (const gap of ['\n', '\n\n', '\n\n\n']) {
+        assert.equal(run(first + gap + comment + '\n' + next), expected)
+      }
+      assert.equal(run(expected), expected)
+    }
+  }
+  const tail = first + '\n//末尾注释'
+  assert.equal(run(tail), tail)
+  assert.equal(
+    run(first + '\n//高手\n\nFunction main()'),
+    first + '\n\n//高手\nFunction main()',
+  )
+})

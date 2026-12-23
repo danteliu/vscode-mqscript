@@ -127,7 +127,7 @@ function format(lines, options) {
   const edits = []
   let pending = 0,
     afterHeader = true,
-    afterRoutine = false
+    routineEnd = -1
   for (const line of lines) {
     const { code, out, protectedStart } = scan(line, state)
     const end = code.match(/^end\s*(if|select|function|sub|while)(?=\s|$)/)
@@ -142,12 +142,17 @@ function format(lines, options) {
       /^(?:(?:public|private|global)\s+)?(function|sub|do|for|while)(?=\s|$|\()/,
     )
     const routine = opener?.[1] === 'function' || opener?.[1] === 'sub'
-    const separate = (call || routine) && afterRoutine && !pending && !stack.length
-    afterRoutine = !!end && ['function', 'sub'].includes(end[1])
+    // Delay separation until we know whether the comments introduce a routine.
+    const followsRoutine = routineEnd >= 0 && !stack.length && (routine || call)
+    const withComments = followsRoutine && edits.length > routineEnd + 1
+    if (withComments && edits[routineEnd + 1] !== '') {
+      edits[routineEnd + 1] = '\n' + edits[routineEnd + 1]
+    }
+    const separate = followsRoutine && !withComments && !pending
     const boundary =
       end || branch || isCase || /^(loop|next|wend)(?=\s|$)/.test(code)
     if (pending) {
-      if (!afterHeader && !boundary) {
+      if (!afterHeader && !boundary && !withComments) {
         edits.push('')
         pending--
       }
@@ -155,6 +160,10 @@ function format(lines, options) {
         edits.push(null)
         pending--
       }
+    }
+    if (code) {
+      routineEnd =
+        end && ['function', 'sub'].includes(end[1]) ? edits.length : -1
     }
     if (end) close(end[1])
     else if (branch) close('if')
